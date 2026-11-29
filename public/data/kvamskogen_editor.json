@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T00:00:00Z",
+  "generated_at": "2026-11-29",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør ledes av fersk skiføre-/anleggssak, med en blanding av egne saker og relevante medieklipp. Eldre trafikk- og planstoff kan brukes som støtte, men ikke som hovedsak når ferskere vinterstoff finnes.",
-  "rotation_seed": 20261128,
+  "summary": "Hovedsak er fersk og relevant for Kvamskogen, med støtte fra en egen sak om medlemskampanje og en trafikkorientert mediesak om skisesong og føre. Eldre trafikk- og værstoff er tonet ned fordi det finnes ferskere og mer relevante saker.",
+  "rotation_seed": 20261129,
   "lead_story": {
     "id": "",
     "title": "Gjer klart til skisesong på Kvamskogen: – Det er gambling",
     "url": "https://www.hf.no/nyhende/det-er-gambling/396453",
     "source": "hf.no",
-    "reason": "Ferskeste og mest relevante sak for prioriterte tema er skisesong/føre på Kvamskogen. Den er også lokalt vinklet og gir en tydelig vinterstart-ramme.",
-    "angle": "Skisesong og snøproduksjon på Kvamskogen",
-    "lede": "Eikedalen Skisenter håper å åpne 5. desember, men snøproduksjonen koster dyrt.",
+    "reason": "Fersk mediesak fra 23. november og direkte relevant for prioriterte tema som vær/føre og løyper/friluft. Den er nyere enn de fleste andre eksterne klipp og mer aktuell enn eldre trafikkstoff.",
+    "angle": "Snøproduksjon, åpningstid og usikkerhet rundt oppstarten av skisesongen på Kvamskogen.",
+    "lede": "Eikedalen Skisenter bruker mye strøm på snøproduksjon, og målet er å åpne 5. desember.",
     "priority_score": 5
   },
   "featured_stories": [
@@ -20,57 +20,57 @@
       "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Fersk egen sak som bør løftes når den fortsatt er aktuell, og den passer godt som lokal dugnads-/informasjonssak.",
-      "angle": "Lokal støtteaksjon for broprosjekt",
+      "reason": "Fersk egen sak fra 25. november som bør løftes, og den gir lokal forankring og innsamlingsinformasjon som er relevant for leserne.",
+      "angle": "Lokalt initiativ for broprosjektet ved Jonshøgdi og medlemsvekst i Kvamskogen Vel.",
       "lede": "",
       "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Snøkanon-føre: Nå åpner skibakkene i Sør-Norge",
-      "url": "https://www.nettavisen.no/nyheter/snokanon-fore-na-apner-skibakkene-i-sor-norge/s/80-95-285731",
-      "source": "nettavisen.no",
-      "reason": "Fersk eksternt klipp med klar Kvamskogen-relevans og god sesongtiming.",
-      "angle": "Tidlig skisesong i regionen, med Kvamskogen nevnt",
-      "lede": "Artikkelen omtaler at Eikedalen Skisenter på Kvamskogen går mot rekordtidlig åpning.",
-      "priority_score": 4
     },
     {
       "id": "julegaten-i-norheimsund-2026",
       "title": "Julegaten åpner i Norheimsund søndag 29. november",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Fersk egen sak som gir god lokal bredde og et tilbud-/arrangementselement ved siden av vinterstoffet.",
-      "angle": "Lokalt arrangement i regionen",
+      "reason": "Fersk egen sak som passer prioriterte lokale arrangement og tilbud, og bidrar til god miks av egne saker og medieklipp.",
+      "angle": "Sesongåpning og handelstilbud i nærheten av Kvamskogen.",
       "lede": "",
-      "priority_score": 4
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Trafikk- og førestoff, men eldre enn 7 dager. Brukes kun som støtte fordi temaet er relevant for området.",
+      "angle": "Advarsel om glatte forhold og trafikksikkerhet på Kvamskogen.",
+      "lede": "Politiet kommer med en klar oppfordring etter at to biler skal ha sklidd av veien.",
+      "priority_score": 3
     },
     {
       "id": "",
       "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
       "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
       "source": "bt.no",
-      "reason": "Relevant trafikk-/veistoff, men eldre enn en uke og derfor best som støtte, ikke hovedsak.",
-      "angle": "Viktig veimelding for reisende til og fra Kvamskogen",
-      "lede": "BT skriver at arbeidet starter i november og at det blir flere nattestengninger i desember.",
+      "reason": "Relevant vei- og trafikkstoff, men eldre enn 7 dager. Kan fungere som bakgrunn for reisende til og fra Kvamskogen.",
+      "angle": "Nattestengninger og reiseavvik i regionen.",
+      "lede": "Arbeidet med tunnelen starter i november, og i desember blir det flere nattestengninger.",
       "priority_score": 3
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonelt",
-      "title": "Egen sak bør prioriteres i rotasjon",
-      "text": "Bro-saken er fersk og lokal, og kan godt brukes som egen sak på forsiden ved siden av vinteroppdateringene."
+      "label": "Redaksjonelt grep",
+      "title": "God balanse mellom egenprodusert stoff og klipp",
+      "text": "Forsiden bør ha minst to egne saker i denne runden, siden begge er ferske og relevante for lokalt publikum."
     },
     {
-      "label": "Vær/føre",
-      "title": "Hold fokus på skisesong og snøproduksjon",
-      "text": "Vinter-/førestoffet er mest relevant i dag, så det bør dominere forsiden over eldre trafikk- og planstoff."
+      "label": "Prioritering",
+      "title": "Unngå eldre trafikkstoff som hovedsak",
+      "text": "Trafikkklippene fra 11. november er nyttige som støtte, men bør ikke løfte forbi den ferske skisesong-saken."
     },
     {
-      "label": "Trafikk",
-      "title": "Tunnelen kan brukes som servicepunkt",
-      "text": "Nattestengningene er nyttige for reisende, men bør plasseres lavere enn de ferskeste føre- og anleggssakene."
+      "label": "Utvalg",
+      "title": "Dropp eiendomsstoff og salgsoppgaver",
+      "text": "Hyttesalg og eiendomsannonser er ikke valgt, i tråd med redaksjonslinjen."
     }
   ]
 }

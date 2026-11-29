@@ -32,6 +32,16 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
+### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
+- Kilde: nrk.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
+
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
 - Feed: Google News RSS
@@ -42,28 +52,8 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
-### (+) Store gap på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-09-20T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
-- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
 
 ## Siste saker
-
-### Snøkanon-føre: Nå åpner skibakkene i Sør-Norge
-- Kilde: nettavisen.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-11-28T05:15:07+00:00
-- Lenke: https://www.nettavisen.no/nyheter/snokanon-fore-na-apner-skibakkene-i-sor-norge/s/80-95-285731
-- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1795761425000/nettav/2026/11/27/6/Trysil+er+blant+alpinanleggene+som+pner+denne+helgen.+De+har+mttet+ty+til+kunstig+sn+for++pne.bin?chk=A6AF59
-- Kort sammendrag/snippet: Også i Myrkdalen på Voss åpner skianlegget denne helgen, skriver Bergensavisen. Ved Eikedalen Skisenter i Kvamskogen går det mot rekordtidlig ...
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for nettavisen.no
 
 ### Gjer klart til skisesong på Kvamskogen: – Det er gambling
 - Kilde: hf.no
@@ -84,6 +74,16 @@
 - Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### Slik var vêret i oktober
+- Kilde: hf.no
+- Feed: Hordaland Folkeblad forside
+- Publisert: 2026-11-18T10:20:00+00:00
+- Lenke: https://www.hf.no/nyhende/oktober-var-varm/394469
+- Bilde: https://image.hf.no/394500.jpg?imageId=394500&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Ifylgje den klimatologiske månadsoppsummeringa frå Meteorologisk institutt var oktober varmare enn n ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen
 - Kilde: ba.no
@@ -115,6 +115,26 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
+### (+) Svar til Kjell Øvrevik
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-02T08:00:00+00:00
+- Lenke: https://www.hf.no/fritt-ord/svar-til-kjell-ovrevik/393919
+- Bilde: https://image.hf.no/393928.jpg?imageId=393928&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Jeg vil beklage at jeg fornærmet Kjell Øvrevik, med min uttalelse på informasjonsmøte om cruise. Det ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
+- Kilde: nrk.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
+
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
 - Feed: Google News RSS
@@ -144,6 +164,16 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### (+) Desse eigedomane i Kvam fekk ny eigar i september
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-10-08T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
+- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### (+) – Feil forståing av arbeidet
 - Kilde: hf.no
