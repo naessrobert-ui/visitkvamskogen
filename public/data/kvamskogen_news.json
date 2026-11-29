@@ -1,5 +1,18 @@
 [
   {
+    "title": "(+) Køyrde i skilt på Kvamskogen",
+    "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
+    "source": "hf.no",
+    "snippet": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...",
+    "image_url": "https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png",
+    "found_date": "2026-11-29",
+    "published_at": "2026-11-29T16:48:00+00:00",
+    "source_group": "core",
+    "feed_source": "Google News RSS",
+    "importance_score": 6,
+    "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
+  },
+  {
     "title": "Gjer klart til skisesong på Kvamskogen: – Det er gambling",
     "url": "https://www.hf.no/nyhende/det-er-gambling/396453",
     "source": "hf.no",
@@ -24,19 +37,6 @@
     "feed_source": "Google News RSS",
     "importance_score": 6,
     "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
-  },
-  {
-    "title": "Slik var vêret i oktober",
-    "url": "https://www.hf.no/nyhende/oktober-var-varm/394469",
-    "source": "hf.no",
-    "snippet": "Ifylgje den klimatologiske månadsoppsummeringa frå Meteorologisk institutt var oktober varmare enn n ...",
-    "image_url": "https://image.hf.no/394500.jpg?imageId=394500&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "found_date": "2026-11-29",
-    "published_at": "2026-11-18T10:20:00+00:00",
-    "source_group": "core",
-    "feed_source": "Hordaland Folkeblad forside",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for hf.no"
   },
   {
     "title": "Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen",
@@ -91,19 +91,6 @@
     "importance_reason": "Kildescore 5 for hf.no"
   },
   {
-    "title": "Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen",
-    "url": "https://www.nrk.no/artikkel/den-siste-roturen-1530102",
-    "source": "nrk.no",
-    "snippet": "Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK",
-    "image_url": "",
-    "found_date": "2026-11-29",
-    "published_at": "2026-10-24T07:00:00+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 6,
-    "importance_reason": "Kildescore 5 for nrk.no; Temaord: Tokagjelet"
-  },
-  {
     "title": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med",
     "url": "https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med",
     "source": "bt.no",
@@ -141,19 +128,6 @@
     "feed_source": "Google News RSS",
     "importance_score": 5,
     "importance_reason": "Kildescore 5 for bt.no"
-  },
-  {
-    "title": "(+) Desse eigedomane i Kvam fekk ny eigar i september",
-    "url": "https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532",
-    "source": "hf.no",
-    "snippet": "Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...",
-    "image_url": "https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "found_date": "2026-11-29",
-    "published_at": "2026-10-08T07:00:00+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 6,
-    "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
   },
   {
     "title": "(+) – Feil forståing av arbeidet",
