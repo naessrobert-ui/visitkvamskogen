@@ -55,6 +55,26 @@
 
 ## Siste saker
 
+### (+) Bil køyrde i grøfta på Kvamskogen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-30T09:30:32+00:00
+- Lenke: https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Trafikk: Samnanger, Fv 49 Bjørkheim
+- Kilde: politiet.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-11-30T01:18:40+00:00
+- Lenke: https://www.politiet.no/politiloggen/hendelse/26qwbb/vest-politidistrikt-trafikk-samnanger-fv-49-bjorkheim
+- Bilde: https://www.politiet.no/globalassets/forside-admin/politiet.png
+- Kort sammendrag/snippet: 11:15. Det er meldt om stedvis svært glatt veibane i området Bjørkheim mot Kvamskogen . Vegtrafikksentralen har varslet entreprenør og salting ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for politiet.no; Temaord: vei, veg
+
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
