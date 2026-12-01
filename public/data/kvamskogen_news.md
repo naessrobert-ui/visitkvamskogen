@@ -2,6 +2,16 @@
 
 ## Viktig nå
 
+### Forslag om fjerning av veglys
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-11-30T21:38:49+00:00
+- Lenke: https://www.hf.no/fritt-ord/forslag-om-fjerning-av-veglys/397526
+- Bilde: https://image.hf.no/350678.jpg?imageId=350678&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Bil køyrde i grøfta på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,18 +52,38 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
-
 
 ## Siste saker
+
+### Forslag om fjerning av veglys
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-11-30T21:38:49+00:00
+- Lenke: https://www.hf.no/fritt-ord/forslag-om-fjerning-av-veglys/397526
+- Bilde: https://image.hf.no/350678.jpg?imageId=350678&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Bil køyrde i grøfta på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### Bil køyrde i grøfta i Jondal
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-11-30T13:59:05+00:00
+- Lenke: https://www.hf.no/nyhende/bil-koyrde-i-grofta-i-jondal/397768
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Bil køyrde i grøfta på Kvamskogen · Bil køyrde i grøfta. Annonse. «Eg trur fleire enn meg undrar seg over at huset absolutt skal rivast og at det skal ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Bed om permisjon frå verv
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-11-30T10:05:54+00:00
+- Lenke: https://www.hf.no/nyhende/bed-om-permisjon-fra-verv/397572
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Køyrde i skilt på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### (+) Bil køyrde i grøfta på Kvamskogen
 - Kilde: hf.no
@@ -65,16 +95,6 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Trafikk: Samnanger, Fv 49 Bjørkheim
-- Kilde: politiet.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-11-30T01:18:40+00:00
-- Lenke: https://www.politiet.no/politiloggen/hendelse/26qwbb/vest-politidistrikt-trafikk-samnanger-fv-49-bjorkheim
-- Bilde: https://www.politiet.no/globalassets/forside-admin/politiet.png
-- Kort sammendrag/snippet: 11:15. Det er meldt om stedvis svært glatt veibane i området Bjørkheim mot Kvamskogen . Vegtrafikksentralen har varslet entreprenør og salting ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for politiet.no; Temaord: vei, veg
-
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -84,16 +104,6 @@
 - Kort sammendrag/snippet: Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
-### Gjer klart til skisesong på Kvamskogen: – Det er gambling
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-11-23T10:14:00+00:00
-- Lenke: https://www.hf.no/nyhende/det-er-gambling/396453
-- Bilde: https://image.hf.no/396469.jpg?imageId=396469&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Det seier dagleg leiar Fredrik Tønjum om at Eikedalen Skisenter svir av 25 000 kroner i døgnet på straum til snøproduksjon. Vona er å opna 5. desember.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
@@ -135,6 +145,16 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
+### (+) Desse eigedomane i Kvam har fått ny eigar
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-04T08:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/393909
+- Bilde: https://image.hf.no/394264.jpg?imageId=394264&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Andel av Hjeltelia 47 (Gnr 25, bnr 61) er overdregen frå Odd Løvset til Tomas Løvset (01.10.2026)Hje ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
 ### (+) Svar til Kjell Øvrevik
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -144,6 +164,26 @@
 - Kort sammendrag/snippet: Jeg vil beklage at jeg fornærmet Kjell Øvrevik, med min uttalelse på informasjonsmøte om cruise. Det ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
+- Kilde: nrk.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
+- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
+
+### Nå er framtiden usikker
+- Kilde: studvest.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918
+- Bilde: https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
+- Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
 
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
@@ -174,6 +214,16 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### (+) Desse eigedomane i Kvam fekk ny eigar i september
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-10-08T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
+- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### (+) – Feil forståing av arbeidet
 - Kilde: hf.no
