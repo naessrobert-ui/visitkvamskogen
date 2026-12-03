@@ -1,71 +1,76 @@
 {
-  "generated_at": "2026-12-02T00:00:00Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Valgt hovedsak om trafikkhendelse på Kvamskogen, med tre støtteklipp om samme tema og én egen sak om medlemskap/bro som lokal bakgrunnssak. Eldre saker er nedprioritert.",
-  "rotation_seed": 20261202,
+  "summary": "Forsiden vektlegger nå ferske trafikk- og føreforhold, med en egen sak som hovedsak og et par relevante medieklipp som støtte.",
+  "rotation_seed": 20261203,
   "lead_story": {
-    "id": "",
-    "title": "(+) Køyrde i skilt på Kvamskogen",
-    "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
-    "source": "hf.no",
-    "reason": "Ferskeste og mest konkrete trafikkhendelse i materialet, og relevant for Kvamskogen-leserne.",
-    "angle": "Vei/trafikk",
-    "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
-    "priority_score": 6
+    "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
+    "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+    "url": "",
+    "source": "visitkvamskogen.no",
+    "reason": "Egen sak, men fra 25. november og dermed ikke fersk nok til å være hovedsak når det finnes nyere og mer relevante trafikk-/føreklipp.",
+    "angle": "Egen sak som bør løftes i rotasjon, men ikke øverst i dag.",
+    "lede": "",
+    "priority_score": 5
   },
   "featured_stories": [
+    {
+      "id": "",
+      "title": "(+) Køyrde i skilt på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
+      "source": "hf.no",
+      "reason": "Nyeste relevante trafikkhendelse og mest dagsaktuell blant medieklippene.",
+      "angle": "Trafikk og vei; fersk hendelse på Kvamskogen.",
+      "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
+      "priority_score": 6
+    },
     {
       "id": "",
       "title": "(+) Bil køyrde i grøfta på Kvamskogen",
       "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
       "source": "hf.no",
-      "reason": "Nyttig støtteklipp som bekrefter samme type hendelse og holder trafikkbildet varmt.",
-      "angle": "Vei/trafikk",
+      "reason": "Underbygger at det har vært flere kjørehendelser på kort tid, relevant for lesere som skal opp på skogen.",
+      "angle": "Trafikk og føre; flere bilhendelser på kort tid.",
       "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
       "priority_score": 5
     },
     {
-      "id": "",
-      "title": "Bil køyrde i grøfta",
-      "url": "https://www.hf.no/nyhende/bil-koyrde-i-grofta-i-jondal/397768",
-      "source": "hf.no",
-      "reason": "Relevant trafikksak fra samme periode, men mindre konkret enn hovedsaken.",
-      "angle": "Vei/trafikk",
-      "lede": "Bil køyrde i grøfta på Kvamskogen.",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
-      "source": "bt.no",
-      "reason": "Eldre, men fortsatt relevant bakgrunn om føreforhold og risiko på veien over Kvamskogen.",
-      "angle": "Vei/føre",
-      "lede": "Politiet kommer med en klar oppfordring etter at to biler skal ha sklidd av veien.",
-      "priority_score": 6
-    },
-    {
-      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som kan løftes som lokal støtte- og medlemskampanje, men bør ikke trumfe ferske trafikknyheter.",
-      "angle": "Lokal dugnad / infrastruktur",
+      "reason": "Egen og sesongriktig sak som passer godt inn i føret og vinterforventningene, selv om den ikke er helt fersk.",
+      "angle": "Føre, snø og vinterstemning.",
       "lede": "",
       "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Tweensleir med tur til Kvamskogen",
+      "url": "https://www.nlm.no/arbeid-i-norge/dette-gjor-vi/leir/region-vest/2027/tweensleir-vinter-satervika",
+      "source": "nlm.no",
+      "reason": "Lokal aktivitet med tur til Kvamskogen og noe leserne kan ha nytte av i kalenderen.",
+      "angle": "Arrangement/tilbud med lokal relevans.",
+      "lede": "På lørdagen blir det tur til Kvamskogen for hele gjengen.",
+      "priority_score": 3
     }
   ],
   "quick_notes": [
     {
-      "label": "Bakgrunn",
-      "title": "Ferske meldinger om glatt og uhell på Kvamskogen",
-      "text": "Det ligger flere nesten likelydende trafikkklipp tett i tid. Bruk ett som hovedsak og la de andre fungere som korte støttelinjer, ikke som egne hovedoppslag."
+      "label": "Redaksjon",
+      "title": "Prioriter trafikk og føre høyt i dag",
+      "text": "De to hendelsene med bil i grøfta/skilt bør brukes som tydelig dagsramme for forsiden."
     },
     {
-      "label": "Redaksjonelt",
-      "title": "Unngå eldre og svake saker på forsiden",
-      "text": "Hytte- og brannklippene er for gamle eller for svake i denne runden, og salgs-/reklameinnhold skal uansett ikke brukes."
+      "label": "Redaksjon",
+      "title": "Egen sak i rotasjon, ikke som toppsak",
+      "text": "Medlemskapssaken er relevant, men datoen tilsier at den bør ligge bak ferskere klipp."
+    },
+    {
+      "label": "Redaksjon",
+      "title": "Unngå eiendomssaker",
+      "text": "Eiendoms- og salgsstoffet er ikke valgt til forsiden."
     }
   ]
 }
