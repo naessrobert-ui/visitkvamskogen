@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-04T07:44:15Z",
+  "oppdatert": "2026-12-04T20:40:03Z",
   "annonser": [
     {
       "finnkode": "481854643",
@@ -482,22 +482,6 @@
       "updated_at": "2026-10-16T09:09:00Z"
     },
     {
-      "finnkode": "370360899",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Koselig og moderne hytte tilgjengelig for maks 9 personer",
-      "address": "Norge, Vestland, Kvam, Norheimsund",
-      "price": 2600,
-      "price_text": "Fra 2600 kr pr. natt",
-      "size": null,
-      "lat": 60.3781994,
-      "lon": 6.0190828,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/370360899/private/2abf4c8cf3131103f7219b3c494180d8fab01c3658b7b0c1b832b6263447b745_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=370360899",
-      "description": "4 soverom • 9 sengeplasser",
-      "updated_at": "2026-04-30T10:50:00Z"
-    },
-    {
       "finnkode": "227417942",
       "source": "finn",
       "type": "hytteleie",
@@ -512,6 +496,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=227417942",
       "description": "3 soverom • 6 sengeplasser",
       "updated_at": "2026-02-04T20:42:00Z"
+    },
+    {
+      "finnkode": "370360899",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Koselig og moderne hytte tilgjengelig for maks 9 personer",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
+      "price": 2600,
+      "price_text": "Fra 2600 kr pr. natt",
+      "size": null,
+      "lat": 60.3781994,
+      "lon": 6.0190828,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/370360899/private/2abf4c8cf3131103f7219b3c494180d8fab01c3658b7b0c1b832b6263447b745_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=370360899",
+      "description": "4 soverom • 9 sengeplasser",
+      "updated_at": "2026-04-30T10:50:00Z"
     },
     {
       "finnkode": "318075624",
@@ -1127,8 +1127,8 @@
       "type": "torget",
       "title": "Kjøkkenvask i rustfritt stål med ekstra kum.  Leveres  fra Kvamskogen.",
       "address": "",
-      "price": 900,
-      "price_text": "900 kr",
+      "price": 600,
+      "price_text": "600 kr",
       "size": null,
       "lat": null,
       "lon": null,
@@ -1444,20 +1444,6 @@
       "url": "https://www.finn.no/recommerce/forsale/item/479093739"
     },
     {
-      "finnkode": "355145521",
-      "source": "finn",
-      "type": "torget",
-      "title": "Minigraver til utleige",
-      "address": "",
-      "price": 1500,
-      "price_text": "1 500 kr",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/default/2024/5/vertical-0/30/1/355/145/521_658ecd60-d7e3-409c-a510-6263a4a5f8ce.jpg",
-      "url": "https://www.finn.no/recommerce/forsale/item/355145521"
-    },
-    {
       "finnkode": "417448370",
       "source": "finn",
       "type": "torget",
@@ -1470,6 +1456,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/13/13c1c084-ac82-4fea-8634-e0806d778d40",
       "url": "https://www.finn.no/recommerce/forsale/item/417448370"
+    },
+    {
+      "finnkode": "355145521",
+      "source": "finn",
+      "type": "torget",
+      "title": "Minigraver til utleige",
+      "address": "",
+      "price": 1500,
+      "price_text": "1 500 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/2024/5/vertical-0/30/1/355/145/521_658ecd60-d7e3-409c-a510-6263a4a5f8ce.jpg",
+      "url": "https://www.finn.no/recommerce/forsale/item/355145521"
     },
     {
       "finnkode": "470511572",
@@ -1556,20 +1556,6 @@
       "url": "https://www.finn.no/recommerce/forsale/item/66601821"
     },
     {
-      "finnkode": "448304117",
-      "source": "finn",
-      "type": "torget",
-      "title": "Honda HSS 970 AEDT 2025",
-      "address": "",
-      "price": 64000,
-      "price_text": "64 000 kr",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/default/item/448304117/9bd6b5dc-9dea-4e38-a93f-9698465dce19",
-      "url": "https://www.finn.no/recommerce/forsale/item/448304117"
-    },
-    {
       "finnkode": "449741041",
       "source": "finn",
       "type": "torget",
@@ -1582,6 +1568,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/449741041/ef8d2599-3f1e-4b2b-87cb-adc396698d04",
       "url": "https://www.finn.no/recommerce/forsale/item/449741041"
+    },
+    {
+      "finnkode": "448304117",
+      "source": "finn",
+      "type": "torget",
+      "title": "Honda HSS 970 AEDT 2025",
+      "address": "",
+      "price": 64000,
+      "price_text": "64 000 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/448304117/9bd6b5dc-9dea-4e38-a93f-9698465dce19",
+      "url": "https://www.finn.no/recommerce/forsale/item/448304117"
     },
     {
       "finnkode": "87140489",
@@ -2112,22 +2112,6 @@
       "published_at": "2026-10-01T12:32:33Z"
     },
     {
-      "finnkode": "6aa04118f6a56cee1d00c4eb",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "VIKØY | Sjarmerende landsted/bolig i Hardanger med låve og stor frodig hage med frukttrær og bærbusker - ingen boplikt!",
-      "address": "Vikøyvegen 330, 5600 Norheimsund",
-      "price": 2614840,
-      "price_text": "",
-      "size": 203,
-      "lat": 60.347154,
-      "lon": 6.182922,
-      "image": "https://image.hjem.no/property-resized/A7B98A3C91E5ED3A1DE4BBE2770977EC15CE4883A056C1FA2CACD84103C62D59/2026_09_05__02_12_49/large/41A359F81350E01D39A98F24B85E52237D88416B7340B0486B29FFBF84E19773.webp",
-      "url": "https://hjem.no/property/000515/6aa04118f6a56cee1d00c4eb",
-      "created_at": "2026-09-05T00:37:21Z",
-      "published_at": "2026-09-08T15:08:44Z"
-    },
-    {
       "finnkode": "9000000000000006a7645dea",
       "source": "hjemno",
       "type": "fritidsbolig",
@@ -2142,6 +2126,22 @@
       "url": "https://hjem.no/property/000515/9000000000000006a7645dea",
       "created_at": "2026-11-10T08:53:52Z",
       "published_at": "2026-11-10T08:58:30Z"
+    },
+    {
+      "finnkode": "6aa04118f6a56cee1d00c4eb",
+      "source": "hjemno",
+      "type": "fritidsbolig",
+      "title": "VIKØY | Sjarmerende landsted/bolig i Hardanger med låve og stor frodig hage med frukttrær og bærbusker - ingen boplikt!",
+      "address": "Vikøyvegen 330, 5600 Norheimsund",
+      "price": 2314840,
+      "price_text": "",
+      "size": 203,
+      "lat": 60.347154,
+      "lon": 6.182922,
+      "image": "https://image.hjem.no/property-resized/A7B98A3C91E5ED3A1DE4BBE2770977EC15CE4883A056C1FA2CACD84103C62D59/2026_09_05__02_12_49/large/41A359F81350E01D39A98F24B85E52237D88416B7340B0486B29FFBF84E19773.webp",
+      "url": "https://hjem.no/property/000515/6aa04118f6a56cee1d00c4eb",
+      "created_at": "2026-09-05T00:37:21Z",
+      "published_at": "2026-09-08T15:08:44Z"
     },
     {
       "finnkode": "90000000000000063dbb3e52",
