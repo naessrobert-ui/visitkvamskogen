@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-04T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger vei/trafikk med ferskeste og mest relevante medieklipp, supplert av en egen sak om medlemskap og broprosjekt samt en lokal juleoppdatering. Eldre saker om snø og plan/hytteutvikling er ikke prioritert fordi det finnes ferskere trafikkstoff.",
+  "summary": "Forsiden prioriterer fersk trafikk- og førefokus fra Kvamskogen, med en lokal egen sak som støttesak og flere korte medieklipp om vei/ulykker som bakgrunn.",
   "rotation_seed": 20261204,
   "lead_story": {
     "id": "",
     "title": "Kjærleiken førte Ole frå Øystese til Nesttun",
     "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
     "source": "hf.no",
-    "reason": "Ferskeste relevante sak i utvalget og tydelig lokal tilknytning til Kvamskogen gjennom ferdsel over området. Passer godt som hovedsak på en dag med tydelig trafikk- og vegfokus.",
-    "angle": "Kulturhistorie med lokal ferdsel over Kvamskogen som inngangsvinkel.",
+    "reason": "Ferskeste relevante sak med Kvamskogen som del av handlingen; ligger innenfor prioriterte tema og er publisert i går.",
+    "angle": "Menneskeleg og lokal vinkling med Kvamskogen som rute, ikke som hovedtema.",
     "lede": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun.",
     "priority_score": 7
   },
   "featured_stories": [
     {
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak er fersk og relevant for føre/friluft; løfter lokal egenproduksjon i en periode med værinteresse.",
+      "angle": "Føre og forventning om snø som passer målgruppen på Kvamskogen.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
       "id": "",
       "title": "(+) Køyrde i skilt på Kvamskogen",
       "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
       "source": "hf.no",
-      "reason": "Nylig trafikkhendelse på Kvamskogen og mer direkte nytt enn de andre trafikkklippene fra samme kilde.",
-      "angle": "Kort og konkret trafikkmelding fra området.",
+      "reason": "Nyhetsnært trafikkillegg med klar lokal relevans og fersk nok til å gi forsiden aktualitet.",
+      "angle": "Trafikkhendelse på Kvamskogen som støtter hovedlinjen om vei/føre.",
       "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
       "priority_score": 6
     },
     {
-      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som bør løftes når den fortsatt er aktuell, og som gir fin balanse mot medieklippene.",
-      "angle": "Medlemskap og lokalt dugnadsprosjekt.",
-      "lede": "",
+      "id": "",
+      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
+      "source": "hf.no",
+      "reason": "Enda en fersk trafikkmelding som styrker frontens fokus på vei og føre uten å overdrive en enkelt hendelse.",
+      "angle": "Viser at forholdene på Kvamskogen har gitt utfordringer i trafikken.",
+      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
-      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
       "source": "bt.no",
-      "reason": "Relevans for vei og framkommelighet, selv om saken er eldre enn de ferskeste trafikkklippene.",
-      "angle": "Arbeid i tunnel kan påvirke trafikken over tid.",
-      "lede": "Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.",
-      "priority_score": 6
-    },
-    {
-      "id": "julegaten-i-norheimsund-2026",
-      "title": "Julegaten åpner i Norheimsund søndag 29. november",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Lokal sesongsak som gir et bredere og mer servicepreget frontvalg ved siden av trafikkstoffet.",
-      "angle": "Lokal førjulsinformasjon.",
-      "lede": "",
-      "priority_score": 5
+      "reason": "Relevante trafikkforhold, men eldre enn de ferskeste lokale klippene; fungerer best som kort støtte.",
+      "angle": "Kort, nyttig trafikkvarsel med samme tematiske tyngde som de lokale sakene.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Trafikk",
-      "title": "Glattføre og utforkjøringer på Kvamskogen",
-      "text": "BT- og BA-klippene om glatte forhold og to ulykker på rappen kan brukes som bakgrunnsstoff hvis dere vil ha en trafikkboks."
+      "label": "Redaksjonen",
+      "title": "Hovedsak valgt etter ferskhet og tema",
+      "text": "Trafikk/vei er sterkest i dagens input. Den lokale egen saken om snø og Såta er brukt som støtte for å sikre en blanding av egne saker og medieklipp."
     },
     {
-      "label": "Plan",
-      "title": "Kommunedelplan og gangvei-strid",
-      "text": "Saken om mekling i planarbeidet er eldre, men kan tas opp igjen hvis dere vil ha en egen planvinkling senere."
+      "label": "Redaksjonen",
+      "title": "Unngått",
+      "text": "Eiendomsannonsen/hyttesalget er ikke valgt. Eldre saker om tunnel, brann og hytteutvikling ble nedprioritert fordi ferskere trafikkstoff finnes."
     },
     {
-      "label": "Friluft",
-      "title": "Snø i sikte på Kvamskogen",
-      "text": "Egen sak om snøprognoser kan vurderes når været blir mer styrende for trafikken til fjells."
+      "label": "Redaksjonen",
+      "title": "Forsidestrategi",
+      "text": "Hold fronten stram: én menneskelig hovedsak, én egen lokal sak og to-tre korte trafikkklipp som understøtter føre- og veitemaet."
     }
   ]
 }
