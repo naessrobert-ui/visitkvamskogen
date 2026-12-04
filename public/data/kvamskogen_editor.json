@@ -1,76 +1,71 @@
 {
-  "generated_at": "2026-12-04T00:00:00Z",
+  "generated_at": "2026-12-04T23:57:16+00:00",
   "model": "gpt-5.4-mini",
-  "source": "openai",
-  "summary": "Forsiden prioriterer fersk trafikk- og førefokus fra Kvamskogen, med en lokal egen sak som støttesak og flere korte medieklipp om vei/ulykker som bakgrunn.",
-  "rotation_seed": 20261204,
+  "source": "fallback etter API-feil",
+  "summary": "Redaktørfilen er laget fra kilde, dato og viktighetsscore. Legg inn OPENAI_API_KEY for språk- og vinklingsvurdering.",
+  "rotation_seed": 2026338,
   "lead_story": {
     "id": "",
     "title": "Kjærleiken førte Ole frå Øystese til Nesttun",
     "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
     "source": "hf.no",
-    "reason": "Ferskeste relevante sak med Kvamskogen som del av handlingen; ligger innenfor prioriterte tema og er publisert i går.",
-    "angle": "Menneskeleg og lokal vinkling med Kvamskogen som rute, ikke som hovedtema.",
-    "lede": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun.",
+    "reason": "Kildescore 5 for hf.no; Temaord: vei, veg",
+    "angle": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...",
+    "lede": "",
     "priority_score": 7
   },
   "featured_stories": [
-    {
-      "id": "saata-sno-potensielle-vinnere-2026",
-      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak er fersk og relevant for føre/friluft; løfter lokal egenproduksjon i en periode med værinteresse.",
-      "angle": "Føre og forventning om snø som passer målgruppen på Kvamskogen.",
-      "lede": "",
-      "priority_score": 5
-    },
     {
       "id": "",
       "title": "(+) Køyrde i skilt på Kvamskogen",
       "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
       "source": "hf.no",
-      "reason": "Nyhetsnært trafikkillegg med klar lokal relevans og fersk nok til å gi forsiden aktualitet.",
-      "angle": "Trafikkhendelse på Kvamskogen som støtter hovedlinjen om vei/føre.",
-      "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
+      "reason": "Kildescore 5 for hf.no; Temaord: veg",
+      "angle": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...",
+      "lede": "",
       "priority_score": 6
+    },
+    {
+      "id": "",
+      "title": "Ordskifte «Her må man gå i seg selv» Kaare M. Krane",
+      "url": "https://www.hf.no/fritt-ord/forslag-om-fjerning-av-veglys/397526",
+      "source": "hf.no",
+      "reason": "Kildescore 5 for hf.no",
+      "angle": "Bil køyrde i grøfta på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Folkevald får truleg permisjon frå verv",
+      "url": "https://www.hf.no/nyhende/bed-om-permisjon-fra-verv/397572",
+      "source": "hf.no",
+      "reason": "Kildescore 5 for hf.no",
+      "angle": "Køyrde i skilt på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...",
+      "lede": "",
+      "priority_score": 5
     },
     {
       "id": "",
       "title": "(+) Bil køyrde i grøfta på Kvamskogen",
       "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
       "source": "hf.no",
-      "reason": "Enda en fersk trafikkmelding som styrker frontens fokus på vei og føre uten å overdrive en enkelt hendelse.",
-      "angle": "Viser at forholdene på Kvamskogen har gitt utfordringer i trafikken.",
-      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
+      "reason": "Kildescore 5 for hf.no",
+      "angle": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...",
+      "lede": "",
       "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
-      "source": "bt.no",
-      "reason": "Relevante trafikkforhold, men eldre enn de ferskeste lokale klippene; fungerer best som kort støtte.",
-      "angle": "Kort, nyttig trafikkvarsel med samme tematiske tyngde som de lokale sakene.",
-      "lede": "Politiet med klar oppfordring.",
-      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonen",
-      "title": "Hovedsak valgt etter ferskhet og tema",
-      "text": "Trafikk/vei er sterkest i dagens input. Den lokale egen saken om snø og Såta er brukt som støtte for å sikre en blanding av egne saker og medieklipp."
+      "label": "Redaksjon",
+      "title": "Kildekontroll først",
+      "text": "Eksterne saker vises med lenke til originalkilden og bør ikke omskrives som egne fakta uten kontroll."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Unngått",
-      "text": "Eiendomsannonsen/hyttesalget er ikke valgt. Eldre saker om tunnel, brann og hytteutvikling ble nedprioritert fordi ferskere trafikkstoff finnes."
-    },
-    {
-      "label": "Redaksjonen",
-      "title": "Forsidestrategi",
-      "text": "Hold fronten stram: én menneskelig hovedsak, én egen lokal sak og to-tre korte trafikkklipp som understøtter føre- og veitemaet."
+      "label": "Rullering",
+      "title": "Forsiden får daglig variasjon",
+      "text": "Når flere saker har lik score, brukes dagens dato som rotasjon slik at mindre saker ikke alltid havner nederst."
     }
   ]
 }
