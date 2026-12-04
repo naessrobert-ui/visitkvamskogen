@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03T00:00:00Z",
+  "generated_at": "2026-12-04",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger nå ferske trafikk- og føreforhold, med en egen sak som hovedsak og et par relevante medieklipp som støtte.",
-  "rotation_seed": 20261203,
+  "summary": "Forsiden vektlegger vei/trafikk med ferskeste og mest relevante medieklipp, supplert av en egen sak om medlemskap og broprosjekt samt en lokal juleoppdatering. Eldre saker om snø og plan/hytteutvikling er ikke prioritert fordi det finnes ferskere trafikkstoff.",
+  "rotation_seed": 20261204,
   "lead_story": {
-    "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-    "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Egen sak, men fra 25. november og dermed ikke fersk nok til å være hovedsak når det finnes nyere og mer relevante trafikk-/føreklipp.",
-    "angle": "Egen sak som bør løftes i rotasjon, men ikke øverst i dag.",
-    "lede": "",
-    "priority_score": 5
+    "id": "",
+    "title": "Kjærleiken førte Ole frå Øystese til Nesttun",
+    "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
+    "source": "hf.no",
+    "reason": "Ferskeste relevante sak i utvalget og tydelig lokal tilknytning til Kvamskogen gjennom ferdsel over området. Passer godt som hovedsak på en dag med tydelig trafikk- og vegfokus.",
+    "angle": "Kulturhistorie med lokal ferdsel over Kvamskogen som inngangsvinkel.",
+    "lede": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun.",
+    "priority_score": 7
   },
   "featured_stories": [
     {
@@ -20,57 +20,57 @@
       "title": "(+) Køyrde i skilt på Kvamskogen",
       "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
       "source": "hf.no",
-      "reason": "Nyeste relevante trafikkhendelse og mest dagsaktuell blant medieklippene.",
-      "angle": "Trafikk og vei; fersk hendelse på Kvamskogen.",
+      "reason": "Nylig trafikkhendelse på Kvamskogen og mer direkte nytt enn de andre trafikkklippene fra samme kilde.",
+      "angle": "Kort og konkret trafikkmelding fra området.",
       "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
       "priority_score": 6
     },
     {
-      "id": "",
-      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
-      "source": "hf.no",
-      "reason": "Underbygger at det har vært flere kjørehendelser på kort tid, relevant for lesere som skal opp på skogen.",
-      "angle": "Trafikk og føre; flere bilhendelser på kort tid.",
-      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
-      "priority_score": 5
-    },
-    {
-      "id": "saata-sno-potensielle-vinnere-2026",
-      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
+      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen og sesongriktig sak som passer godt inn i føret og vinterforventningene, selv om den ikke er helt fersk.",
-      "angle": "Føre, snø og vinterstemning.",
+      "reason": "Egen sak som bør løftes når den fortsatt er aktuell, og som gir fin balanse mot medieklippene.",
+      "angle": "Medlemskap og lokalt dugnadsprosjekt.",
       "lede": "",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "Tweensleir med tur til Kvamskogen",
-      "url": "https://www.nlm.no/arbeid-i-norge/dette-gjor-vi/leir/region-vest/2027/tweensleir-vinter-satervika",
-      "source": "nlm.no",
-      "reason": "Lokal aktivitet med tur til Kvamskogen og noe leserne kan ha nytte av i kalenderen.",
-      "angle": "Arrangement/tilbud med lokal relevans.",
-      "lede": "På lørdagen blir det tur til Kvamskogen for hele gjengen.",
-      "priority_score": 3
+      "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
+      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
+      "source": "bt.no",
+      "reason": "Relevans for vei og framkommelighet, selv om saken er eldre enn de ferskeste trafikkklippene.",
+      "angle": "Arbeid i tunnel kan påvirke trafikken over tid.",
+      "lede": "Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.",
+      "priority_score": 6
+    },
+    {
+      "id": "julegaten-i-norheimsund-2026",
+      "title": "Julegaten åpner i Norheimsund søndag 29. november",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Lokal sesongsak som gir et bredere og mer servicepreget frontvalg ved siden av trafikkstoffet.",
+      "angle": "Lokal førjulsinformasjon.",
+      "lede": "",
+      "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjon",
-      "title": "Prioriter trafikk og føre høyt i dag",
-      "text": "De to hendelsene med bil i grøfta/skilt bør brukes som tydelig dagsramme for forsiden."
+      "label": "Trafikk",
+      "title": "Glattføre og utforkjøringer på Kvamskogen",
+      "text": "BT- og BA-klippene om glatte forhold og to ulykker på rappen kan brukes som bakgrunnsstoff hvis dere vil ha en trafikkboks."
     },
     {
-      "label": "Redaksjon",
-      "title": "Egen sak i rotasjon, ikke som toppsak",
-      "text": "Medlemskapssaken er relevant, men datoen tilsier at den bør ligge bak ferskere klipp."
+      "label": "Plan",
+      "title": "Kommunedelplan og gangvei-strid",
+      "text": "Saken om mekling i planarbeidet er eldre, men kan tas opp igjen hvis dere vil ha en egen planvinkling senere."
     },
     {
-      "label": "Redaksjon",
-      "title": "Unngå eiendomssaker",
-      "text": "Eiendoms- og salgsstoffet er ikke valgt til forsiden."
+      "label": "Friluft",
+      "title": "Snø i sikte på Kvamskogen",
+      "text": "Egen sak om snøprognoser kan vurderes når været blir mer styrende for trafikken til fjells."
     }
   ]
 }
