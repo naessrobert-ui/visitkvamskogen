@@ -2,75 +2,75 @@
   "generated_at": "2026-12-05T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer ferske og relevante trafikk-/føreklipp, med én egen sak løftet inn for balanse.",
+  "summary": "Forsidevalg med tydelig vekt på vær/føre og trafikk, supplert med én egen sak og en lokal arrangementssak. De ferskeste og mest relevante sakene om snøforhold, skiåpning og en planlagt strømstans er prioritert, mens eldre trafikkstoff brukes som bakgrunnsnoter hvis nødvendig.",
   "rotation_seed": 20261205,
   "lead_story": {
     "id": "",
-    "title": "07.12.2026- Planlagt straumutkobling på Kvamskogen",
-    "url": "https://www.haringnett.no/driftsmeldingar/07122026-planlagt-straumutkobling-p-kvamskogen",
-    "source": "haringnett.no",
-    "reason": "Fersk driftsmelding med konkret konsekvens for mange på Kvamskogen; relevant og tidssensitiv.",
-    "angle": "Planlagt straumavbrott i et avgrenset område mandag 7. desember.",
-    "lede": "Grunna nødvendig arbeid i straumnettet blir straumen kopla ut i området frå Røyrlid og nordvestover til Måvåssleite på Kvamskogen måndag 7. desember.",
-    "priority_score": 3
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-05&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskeste og mest allmenne saken; vær/føre er høyest prioritert og viktigst for leserne i dag.",
+    "angle": "Vær og føre på Kvamskogen i dag, med snøskredfare og mildt regn.",
+    "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 5. desember. Lett regn. 4°. Føles som 2°.",
+    "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
-      "source": "hf.no",
-      "reason": "Fersk trafikkmelding fra lokalavis om hendelse på Kvamskogen; høy nyhetsverdi for lokallese­re.",
-      "angle": "Trafikkhending på Kvamskogen med bil i grøfta.",
-      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
-      "priority_score": 5
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Fersk lokal sak om skiåpning som ble utsatt; passer godt som støtte til vær/føre og aktivitet på fjellet.",
+      "angle": "Planlagt skiåpning i Furudalen ble avlyst av været.",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
+      "priority_score": 4
     },
     {
       "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
       "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak bør løftes når den er fersk, og den gir tydelig lokal nytte og involvering.",
-      "angle": "Egen medlemskapskampanje knytt til konkret lokalt tiltak.",
+      "reason": "Egen sak bør løftes når den er fersk, og dette er en lokal dugnadssak med tydelig Kvamskogen-nytte.",
+      "angle": "Egen medlemskampanje til støtte for broprosjektet ved Jonshøgdi.",
       "lede": "",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "(+) Køyrde i skilt på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
-      "source": "hf.no",
-      "reason": "Enda en fersk trafikkmelding som styrker den pågående føre-/veitematikken.",
-      "angle": "Bil ute av veien og traff skilt ved Kleivaplassen.",
-      "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
-      "priority_score": 4
+      "title": "07.12.2026- Planlagt straumutkobling på Kvamskogen",
+      "url": "https://www.haringnett.no/driftsmeldingar/07122026-planlagt-straumutkobling-p-kvamskogen",
+      "source": "haringnett.no",
+      "reason": "Praktisk varselsak med direkte betydning for hytteeiere og besøkende.",
+      "angle": "Varsel om planlagt strømbrudd i deler av Kvamskogen mandag 7. desember.",
+      "lede": "Grunna nødvendig arbeid i straumnettet vil straumen bli utkobla i område fra Røyrlid og nordvestover til Måvåssleite på Kvamskogen mandag 07.12.26.",
+      "priority_score": 3
     },
     {
       "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
-      "source": "bt.no",
-      "reason": "Relevans til føre og trafikk, men eldre enn de ferskeste HF-sakene.",
-      "angle": "Glatt føre og flere biler av veien.",
-      "lede": "Politiet med klar oppfordring.",
-      "priority_score": 4
+      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
+      "source": "hf.no",
+      "reason": "Relevant trafikkhendelse, men eldre enn ferskere vær- og føreforhold og derfor nedprioritert.",
+      "angle": "Trafikkuhell på Kvamskogen omtalt i lokalavisen.",
+      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
+      "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Vær/føre",
-      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
-      "text": "Egen sak som kan passe i en egen modul for vinterstemning og føreinteresse."
+      "label": "Bakgrunn",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "text": "Eldre trafikkoppslag som kan brukes som bakgrunn hvis det trengs mer veistoff."
     },
     {
-      "label": "Løyper/friluft",
-      "title": "– Greidde ikkje å gje slepp på historia",
-      "text": "Kulturklipp med Kvamskogen som del av fortellingen, men ikke en hovedvinkel for forsiden."
+      "label": "Bakgrunn",
+      "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
+      "text": "Kan nevnes i trafikkdekningen som regionalt bakteppe for reiser over/forbi området."
     },
     {
-      "label": "Plan og hytteutvikling",
-      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
-      "text": "Kan brukes i bakgrunnsdekning dersom dere vil ha en plan-/utviklingssak i perioder med færre ferske hendelser."
+      "label": "Bakgrunn",
+      "title": "Julegaten åpner i Norheimsund søndag 29. november",
+      "text": "Egen lokal arrangementsak som kan egne seg dersom forsiden skal ha mer sesong- og handelsstoff."
     }
   ]
 }

@@ -46,14 +46,44 @@
 - Kilde: nrk.no
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCX3hQZVVYUTV6MlpZb1lnR0ZzcW1YSndqT1ZiSGFGQ3pxSGpZNUdHOVpmS0VzTTZxSmd0T2dXQWVXUXlYcVFXT1NNYmNzYklFWnhEMXlDSlVWMGpPcjNGYXFISQ?oc=5
-- Bilde: Mangler bilde fra kilde
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
 
 
 ## Siste saker
+
+### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
+- Kilde: ba.no
+- Feed: Google News RSS
+- Publisert: 2026-12-05T16:18:05+00:00
+- Lenke: https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104
+- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1796483231000/bergen/2026/12/5/15/IMG_0714.jpg?chk=7E97ED
+- Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
+
+### Furedalen Alpin Bunn webkamera
+- Kilde: xn--vindn-qra.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-05T12:55:28+00:00
+- Lenke: https://xn--vindn-qra.no/webkamera/vestland/kvam/norheimsund-furedalen-alpin-bunn-c39bb4
+- Bilde: https://xn--vindn-qra.no/r/v2/img/fb/fb-min.png
+- Kort sammendrag/snippet: Live værdata KVAMSKOGEN - JONSHØGDI 2.0 km unna. Vind og kast i m/s · siste målinger. Tid, Vindm/s, Kastm/s, Retning ...
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for xn--vindn-qra.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-05T09:30:57+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-05&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/partly-cloudy-night.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 5. desember. Lett regn. 4°. Føles som 2°.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### – Greidde ikkje å gje slepp på historia
 - Kilde: hf.no
@@ -149,8 +179,8 @@
 - Kilde: nrk.no
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCX3hQZVVYUTV6MlpZb1lnR0ZzcW1YSndqT1ZiSGFGQ3pxSGpZNUdHOVpmS0VzTTZxSmd0T2dXQWVXUXlYcVFXT1NNYmNzYklFWnhEMXlDSlVWMGpPcjNGYXFISQ?oc=5
-- Bilde: Mangler bilde fra kilde
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
@@ -184,16 +214,6 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
-### (+) Desse eigedomane i Kvam fekk ny eigar i september
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-10-08T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
-- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### (+) Bekymringsmelding sette søkjelys på bubilparkering
 - Kilde: hf.no
