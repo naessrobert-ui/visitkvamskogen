@@ -2,9 +2,9 @@
 
 ## Viktig nå
 
-### Kjærleiken førte Ole frå Øystese til Nesttun
+### – Greidde ikkje å gje slepp på historia
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-03T23:32:48+00:00
 - Lenke: https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191
 - Bilde: https://image.hf.no/398239.jpg?imageId=398239&x=0&y=11.07&cropw=100&croph=30.71&panox=0&panoy=11.07&panow=100&panoh=30.71&width=1200&height=683
@@ -46,8 +46,8 @@
 - Kilde: nrk.no
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
+- Lenke: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCX3hQZVVYUTV6MlpZb1lnR0ZzcW1YSndqT1ZiSGFGQ3pxSGpZNUdHOVpmS0VzTTZxSmd0T2dXQWVXUXlYcVFXT1NNYmNzYklFWnhEMXlDSlVWMGpPcjNGYXFISQ?oc=5
+- Bilde: Mangler bilde fra kilde
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
@@ -55,15 +55,25 @@
 
 ## Siste saker
 
-### Kjærleiken førte Ole frå Øystese til Nesttun
+### – Greidde ikkje å gje slepp på historia
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-03T23:32:48+00:00
 - Lenke: https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191
 - Bilde: https://image.hf.no/398239.jpg?imageId=398239&x=0&y=11.07&cropw=100&croph=30.71&panox=0&panoy=11.07&panow=100&panoh=30.71&width=1200&height=683
 - Kort sammendrag/snippet: I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+
+### 07.12.2026- Planlagt straumutkobling på Kvamskogen
+- Kilde: haringnett.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-03T17:16:36+00:00
+- Lenke: https://www.haringnett.no/driftsmeldingar/07122026-planlagt-straumutkobling-p-kvamskogen
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Grunna nødvendig arbeid i straumnettet vil straumen bli utkobla i område fra Røyrlid og nordvestover til Måvåssleite på Kvamskogen mandag 07.12.26 ...
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for haringnett.no
 
 ### Ordskifte «Her må man gå i seg selv» Kaare M. Krane
 - Kilde: hf.no
@@ -139,8 +149,8 @@
 - Kilde: nrk.no
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
+- Lenke: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCX3hQZVVYUTV6MlpZb1lnR0ZzcW1YSndqT1ZiSGFGQ3pxSGpZNUdHOVpmS0VzTTZxSmd0T2dXQWVXUXlYcVFXT1NNYmNzYklFWnhEMXlDSlVWMGpPcjNGYXFISQ?oc=5
+- Bilde: Mangler bilde fra kilde
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
@@ -175,6 +185,16 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
+### (+) Desse eigedomane i Kvam fekk ny eigar i september
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-10-08T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
+- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
 ### (+) Bekymringsmelding sette søkjelys på bubilparkering
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -184,23 +204,3 @@
 - Kort sammendrag/snippet: I romjula i fjor fekk Kvam herad inn ei bekymringsmelding om at eit område på Kvamskogen vert nytta til bubilparkering.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
-### (+) – Feil forståing av arbeidet
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-09-27T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/matte-stoppa-arbeid-pa-kvamskogen/388958
-- Bilde: https://image.hf.no/389506.jpg?imageId=389506&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Kvam herad har stansa arbeidet med ein planlagd ladestasjon på Jonshøgdi. Johan Skeie AS meiner pålegget byggjer på feil forståing av arbeidet.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
-### (+) Store gap på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-09-20T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
-- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg

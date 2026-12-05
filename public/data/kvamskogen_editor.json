@@ -1,71 +1,76 @@
 {
-  "generated_at": "2026-12-04T23:57:16+00:00",
+  "generated_at": "2026-12-05T00:00:00Z",
   "model": "gpt-5.4-mini",
-  "source": "fallback etter API-feil",
-  "summary": "Redaktørfilen er laget fra kilde, dato og viktighetsscore. Legg inn OPENAI_API_KEY for språk- og vinklingsvurdering.",
-  "rotation_seed": 2026338,
+  "source": "openai",
+  "summary": "Forsiden prioriterer ferske og relevante trafikk-/føreklipp, med én egen sak løftet inn for balanse.",
+  "rotation_seed": 20261205,
   "lead_story": {
     "id": "",
-    "title": "Kjærleiken førte Ole frå Øystese til Nesttun",
-    "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
-    "source": "hf.no",
-    "reason": "Kildescore 5 for hf.no; Temaord: vei, veg",
-    "angle": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...",
-    "lede": "",
-    "priority_score": 7
+    "title": "07.12.2026- Planlagt straumutkobling på Kvamskogen",
+    "url": "https://www.haringnett.no/driftsmeldingar/07122026-planlagt-straumutkobling-p-kvamskogen",
+    "source": "haringnett.no",
+    "reason": "Fersk driftsmelding med konkret konsekvens for mange på Kvamskogen; relevant og tidssensitiv.",
+    "angle": "Planlagt straumavbrott i et avgrenset område mandag 7. desember.",
+    "lede": "Grunna nødvendig arbeid i straumnettet blir straumen kopla ut i området frå Røyrlid og nordvestover til Måvåssleite på Kvamskogen måndag 7. desember.",
+    "priority_score": 3
   },
   "featured_stories": [
-    {
-      "id": "",
-      "title": "(+) Køyrde i skilt på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
-      "source": "hf.no",
-      "reason": "Kildescore 5 for hf.no; Temaord: veg",
-      "angle": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...",
-      "lede": "",
-      "priority_score": 6
-    },
-    {
-      "id": "",
-      "title": "Ordskifte «Her må man gå i seg selv» Kaare M. Krane",
-      "url": "https://www.hf.no/fritt-ord/forslag-om-fjerning-av-veglys/397526",
-      "source": "hf.no",
-      "reason": "Kildescore 5 for hf.no",
-      "angle": "Bil køyrde i grøfta på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...",
-      "lede": "",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Folkevald får truleg permisjon frå verv",
-      "url": "https://www.hf.no/nyhende/bed-om-permisjon-fra-verv/397572",
-      "source": "hf.no",
-      "reason": "Kildescore 5 for hf.no",
-      "angle": "Køyrde i skilt på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...",
-      "lede": "",
-      "priority_score": 5
-    },
     {
       "id": "",
       "title": "(+) Bil køyrde i grøfta på Kvamskogen",
       "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
       "source": "hf.no",
-      "reason": "Kildescore 5 for hf.no",
-      "angle": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...",
+      "reason": "Fersk trafikkmelding fra lokalavis om hendelse på Kvamskogen; høy nyhetsverdi for lokallese­re.",
+      "angle": "Trafikkhending på Kvamskogen med bil i grøfta.",
+      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
+      "priority_score": 5
+    },
+    {
+      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
+      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak bør løftes når den er fersk, og den gir tydelig lokal nytte og involvering.",
+      "angle": "Egen medlemskapskampanje knytt til konkret lokalt tiltak.",
       "lede": "",
       "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "(+) Køyrde i skilt på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
+      "source": "hf.no",
+      "reason": "Enda en fersk trafikkmelding som styrker den pågående føre-/veitematikken.",
+      "angle": "Bil ute av veien og traff skilt ved Kleivaplassen.",
+      "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
+      "priority_score": 4
+    },
+    {
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Relevans til føre og trafikk, men eldre enn de ferskeste HF-sakene.",
+      "angle": "Glatt føre og flere biler av veien.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjon",
-      "title": "Kildekontroll først",
-      "text": "Eksterne saker vises med lenke til originalkilden og bør ikke omskrives som egne fakta uten kontroll."
+      "label": "Vær/føre",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "text": "Egen sak som kan passe i en egen modul for vinterstemning og føreinteresse."
     },
     {
-      "label": "Rullering",
-      "title": "Forsiden får daglig variasjon",
-      "text": "Når flere saker har lik score, brukes dagens dato som rotasjon slik at mindre saker ikke alltid havner nederst."
+      "label": "Løyper/friluft",
+      "title": "– Greidde ikkje å gje slepp på historia",
+      "text": "Kulturklipp med Kvamskogen som del av fortellingen, men ikke en hovedvinkel for forsiden."
+    },
+    {
+      "label": "Plan og hytteutvikling",
+      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
+      "text": "Kan brukes i bakgrunnsdekning dersom dere vil ha en plan-/utviklingssak i perioder med færre ferske hendelser."
     }
   ]
 }
