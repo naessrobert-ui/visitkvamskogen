@@ -42,18 +42,28 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
-- Kilde: nrk.no
+### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
+- Kilde: bt.no
 - Feed: Google News RSS
-- Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
-- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
+- Publisert: 2026-10-19T07:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
 - Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 
 ## Siste saker
+
+### (+) Grønt lys for ladestasjon
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-12-06T10:12:00+00:00
+- Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
+- Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Kvam herad har godkjent planane om ein ladestasjon med 16 ladeplassar på Jonshøgdi. Planane om lading av tungtransport er lagde bort.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
 - Kilde: ba.no
@@ -94,16 +104,6 @@
 - Kort sammendrag/snippet: I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
-
-### 07.12.2026- Planlagt straumutkobling på Kvamskogen
-- Kilde: haringnett.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-03T17:16:36+00:00
-- Lenke: https://www.haringnett.no/driftsmeldingar/07122026-planlagt-straumutkobling-p-kvamskogen
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Grunna nødvendig arbeid i straumnettet vil straumen bli utkobla i område fra Røyrlid og nordvestover til Måvåssleite på Kvamskogen mandag 07.12.26 ...
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for haringnett.no
 
 ### Ordskifte «Her må man gå i seg selv» Kaare M. Krane
 - Kilde: hf.no
@@ -175,16 +175,6 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
-- Kilde: nrk.no
-- Feed: Google News RSS
-- Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://gfx.nrk.no/Z6RQ7BMVQFBObRcnDk1CCwMuK9uUghLf81qm2Fojq0Vg
-- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
-
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
 - Feed: Google News RSS
@@ -215,12 +205,12 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
-### (+) Bekymringsmelding sette søkjelys på bubilparkering
+### (+) – Feil forståing av arbeidet
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-09-27T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/bubilparkering-pa-kvamskogen/357880
-- Bilde: https://image.hf.no/389530.jpg?imageId=389530&x=0&y=7.19&cropw=100&croph=85.63&panox=0&panoy=7.19&panow=100&panoh=85.63&width=1200&height=683
-- Kort sammendrag/snippet: I romjula i fjor fekk Kvam herad inn ei bekymringsmelding om at eit område på Kvamskogen vert nytta til bubilparkering.
+- Lenke: https://www.hf.no/nyhende/matte-stoppa-arbeid-pa-kvamskogen/388958
+- Bilde: https://image.hf.no/389506.jpg?imageId=389506&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Kvam herad har stansa arbeidet med ein planlagd ladestasjon på Jonshøgdi. Johan Skeie AS meiner pålegget byggjer på feil forståing av arbeidet.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
