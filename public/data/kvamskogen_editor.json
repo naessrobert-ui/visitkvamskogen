@@ -2,17 +2,17 @@
   "generated_at": "2026-12-06T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger ferske saker om vær/føre, trafikksikkerhet og en lokal plan-/utviklingssak, med en egen sak som toppsak for å balansere lokale og eksterne kilder.",
+  "summary": "Forsiden vektlegger ferskt vær- og førestoff, samt dagens lokale plan- og trafikknyheter. Det er også tatt inn en egen redaksjonell sak for å holde balanse mellom egne saker og medieklipp.",
   "rotation_seed": 20261206,
   "lead_story": {
-    "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-    "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Egen redaksjonell sak med lokal relevans og tydelig Kvamskogen-tilknytning. Selv om den ikke er ferskest i listen, løftes egne saker når de er aktuelle, og dette gir god balanse på forsiden.",
-    "angle": "Lokalt engasjement og konkret dugnad for infrastruktur ved Jonshøgdi.",
-    "lede": "",
-    "priority_score": 5
+    "id": "",
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-06&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskeste relevante sak og mest i tråd med prioriteringen vær/føre. Inneholder også snøskredfare, som er viktig for publikum på Kvamskogen.",
+    "angle": "Føre og trygghet først: værvarsel med skredfare bør ligge øverst.",
+    "lede": "Kvamskogen er omtalt med snøskredfare i værvarselet for 6. desember.",
+    "priority_score": 95
   },
   "featured_stories": [
     {
@@ -20,57 +20,57 @@
       "title": "(+) Grønt lys for ladestasjon",
       "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
       "source": "hf.no",
-      "reason": "Ferskeste og mest relevante nyhetssak i utvalget. Treffer prioriteringen plan og hytteutvikling, og har tydelig lokal betydning for området.",
-      "angle": "Kommunal plan- og utviklingssak med direkte betydning for Kvamskogen-området.",
+      "reason": "Fersk lokal plansak fra i dag, relevant for utvikling og trafikk/transport i området.",
+      "angle": "Planvedtak som berører infrastruktur på Kvamskogen-aksen.",
       "lede": "Kvam herad har godkjent planane om ein ladestasjon med 16 ladeplassar på Jonshøgdi.",
-      "priority_score": 5
+      "priority_score": 88
     },
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-05&warning=true",
-      "source": "tv2.no",
-      "reason": "Fersk vær- og føremelding, som er en av de viktigste prioriterte sakstypene for målområdet. Inkluderer også varslet snøskredfare.",
-      "angle": "Vær og føre som er nyttig for folk som skal til eller i Kvamskogen.",
-      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge.",
-      "priority_score": 5
+      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
+      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak skal løftes når den er fersk, og den passer godt inn som lokal utviklingssak.",
+      "angle": "Egen sak som støtter lokalt engasjement og infrastruktur.",
+      "lede": "",
+      "priority_score": 80
     },
     {
       "id": "",
       "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
       "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
       "source": "ba.no",
-      "reason": "Fersk sak om skiåpning og værforhold, klart innenfor løyper/friluft og vær/føre. Gir lokal vinterstemning og praktisk informasjon.",
-      "angle": "Sesongstart for alpint påvirkes av vær og føre.",
+      "reason": "Relevant fersk sak om føre og aktivitet i området, selv om åpningen ble utsatt.",
+      "angle": "Skisesong og føre påvirker besøket direkte.",
       "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
-      "priority_score": 4
+      "priority_score": 74
     },
     {
       "id": "",
-      "title": "– Greidde ikkje å gje slepp på historia",
-      "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
+      "title": "(+) Køyrde i skilt på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696",
       "source": "hf.no",
-      "reason": "Kulturstoff med Kvamskogen som del av fortellingen. Mindre prioritert enn vær/vei, men gir variasjon i stoffmiksen.",
-      "angle": "Menneskelig og historisk vinkling med en lokal trasé over Kvamskogen.",
-      "lede": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun.",
-      "priority_score": 3
+      "reason": "Trafikkhendelse med lokal relevans, og ferskere enn de eldre ulykkene. Passer prioriteringen vei/trafikk.",
+      "angle": "Trafikk og veistatus på Kvamskogen.",
+      "lede": "Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.",
+      "priority_score": 66
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonen",
-      "title": "Hold øye med trafikk og føre",
-      "text": "Trafikksaker om skilt/køyring i grøfta er eldre, men bør vurderes hvis det kommer nye hendelser eller oppdateringer i dag."
+      "label": "Trafikk",
+      "title": "Glattføre og hendelser på Kvamskogen",
+      "text": "Det finnes flere trafikkrelaterte klipp om avkjørsler og glatt vei, men de ferskeste og mest relevante er prioritert høyere i hovedlisten."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Egen sak kan brukes som toppsak",
-      "text": "Medlemskap-kampanjen er ikke fersk, men fungerer godt som lokal toppsak når vi vil vekte egenprodusert innhold høyere."
+      "label": "Lokal utvikling",
+      "title": "Fokus på Jonshøgdi",
+      "text": "Både ladestasjonssaken og medlemskampanjen peker mot pågående utvikling og dugnad i området."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Unngå reklame og salgsinnhold",
-      "text": "Webkamera, annonsepreget stoff og rene reklameinnslag er ikke valgt til forsiden."
+      "label": "Ski og føre",
+      "title": "Skisesongen avhenger av været",
+      "text": "Både TV 2s værvarsel og BA-saken om utsatt åpning understreker at føre og snø er styrende for helgeinteressen."
     }
   ]
 }

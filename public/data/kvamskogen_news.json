@@ -13,6 +13,32 @@
     "importance_reason": "Kildescore 5 for hf.no"
   },
   {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-06&warning=true",
+    "source": "tv2.no",
+    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 6. desember. Skyet. 3°. Føles som 0°. 2 (3) ...",
+    "image_url": "https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg",
+    "found_date": "2026-12-06",
+    "published_at": "2026-12-06T09:28:19+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
+  },
+  {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/vaer/323479?date=2026-12-09",
+    "source": "tv2.no",
+    "snippet": "... tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Hordaland, Norge. Visning: Været nå. 6. desember. Delvis skyet. 2°. Føles som −1°. 2 (4) ...",
+    "image_url": "https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg",
+    "found_date": "2026-12-06",
+    "published_at": "2026-12-05T23:06:06+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
+  },
+  {
     "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
     "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
     "source": "ba.no",
@@ -24,32 +50,6 @@
     "feed_source": "Google News RSS",
     "importance_score": 4,
     "importance_reason": "Kildescore 4 for ba.no"
-  },
-  {
-    "title": "Furedalen Alpin Bunn webkamera",
-    "url": "https://xn--vindn-qra.no/webkamera/vestland/kvam/norheimsund-furedalen-alpin-bunn-c39bb4",
-    "source": "xn--vindn-qra.no",
-    "snippet": "Live værdata KVAMSKOGEN - JONSHØGDI 2.0 km unna. Vind og kast i m/s · siste målinger. Tid, Vindm/s, Kastm/s, Retning ...",
-    "image_url": "https://xn--vindn-qra.no/r/v2/img/fb/fb-min.png",
-    "found_date": "2026-12-06",
-    "published_at": "2026-12-05T12:55:28+00:00",
-    "source_group": "other",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 3,
-    "importance_reason": "Kildescore 3 for xn--vindn-qra.no"
-  },
-  {
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-05&warning=true",
-    "source": "tv2.no",
-    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 5. desember. Lett regn. 4°. Føles som 2°.",
-    "image_url": "https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/partly-cloudy-night.svg",
-    "found_date": "2026-12-06",
-    "published_at": "2026-12-05T09:30:57+00:00",
-    "source_group": "bonus",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for tv2.no"
   },
   {
     "title": "– Greidde ikkje å gje slepp på historia",
@@ -206,5 +206,18 @@
     "feed_source": "Google News RSS",
     "importance_score": 5,
     "importance_reason": "Kildescore 5 for hf.no"
+  },
+  {
+    "title": "(+) Store gap på Kvamskogen",
+    "url": "https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857",
+    "source": "hf.no",
+    "snippet": "Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.",
+    "image_url": "https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "found_date": "2026-12-06",
+    "published_at": "2026-09-20T07:00:00+00:00",
+    "source_group": "core",
+    "feed_source": "Google News RSS",
+    "importance_score": 6,
+    "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
   }
 ]

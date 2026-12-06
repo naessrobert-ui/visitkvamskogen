@@ -65,6 +65,26 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-06T09:28:19+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-06&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 6. desember. Skyet. 3°. Føles som 0°. 2 (3) ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-05T23:06:06+00:00
+- Lenke: https://www.tv2.no/vaer/vaer/323479?date=2026-12-09
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
+- Kort sammendrag/snippet: ... tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Hordaland, Norge. Visning: Været nå. 6. desember. Delvis skyet. 2°. Føles som −1°. 2 (4) ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
 ### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
 - Kilde: ba.no
 - Feed: Google News RSS
@@ -74,26 +94,6 @@
 - Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
-
-### Furedalen Alpin Bunn webkamera
-- Kilde: xn--vindn-qra.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-05T12:55:28+00:00
-- Lenke: https://xn--vindn-qra.no/webkamera/vestland/kvam/norheimsund-furedalen-alpin-bunn-c39bb4
-- Bilde: https://xn--vindn-qra.no/r/v2/img/fb/fb-min.png
-- Kort sammendrag/snippet: Live værdata KVAMSKOGEN - JONSHØGDI 2.0 km unna. Vind og kast i m/s · siste målinger. Tid, Vindm/s, Kastm/s, Retning ...
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for xn--vindn-qra.no
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-05T09:30:57+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-05&warning=true
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/partly-cloudy-night.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 5. desember. Lett regn. 4°. Føles som 2°.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### – Greidde ikkje å gje slepp på historia
 - Kilde: hf.no
@@ -214,3 +214,13 @@
 - Kort sammendrag/snippet: Kvam herad har stansa arbeidet med ein planlagd ladestasjon på Jonshøgdi. Johan Skeie AS meiner pålegget byggjer på feil forståing av arbeidet.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### (+) Store gap på Kvamskogen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-09-20T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
+- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
