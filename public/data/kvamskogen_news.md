@@ -12,6 +12,16 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
+### Grønt lys for ladestasjon
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-06T17:31:04+00:00
+- Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
+- Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: reguleringsplan
+
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,28 +52,28 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
-
 
 ## Siste saker
 
-### (+) Grønt lys for ladestasjon
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-07T09:26:59+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-07&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 7. desember. Sludd. 3°. Føles som 0°. 1 (2) ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Grønt lys for ladestasjon
 - Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-12-06T10:12:00+00:00
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-06T17:31:04+00:00
 - Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
 - Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Kvam herad har godkjent planane om ein ladestasjon med 16 ladeplassar på Jonshøgdi. Planane om lading av tungtransport er lagde bort.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+- Kort sammendrag/snippet: Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: reguleringsplan
 
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
@@ -104,26 +114,6 @@
 - Kort sammendrag/snippet: I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
-
-### Ordskifte «Her må man gå i seg selv» Kaare M. Krane
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-11-30T21:38:49+00:00
-- Lenke: https://www.hf.no/fritt-ord/forslag-om-fjerning-av-veglys/397526
-- Bilde: https://image.hf.no/350678.jpg?imageId=350678&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Bil køyrde i grøfta på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
-### Folkevald får truleg permisjon frå verv
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-11-30T10:05:54+00:00
-- Lenke: https://www.hf.no/nyhende/bed-om-permisjon-fra-verv/397572
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Køyrde i skilt på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg etter Ver ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### (+) Bil køyrde i grøfta på Kvamskogen
 - Kilde: hf.no
