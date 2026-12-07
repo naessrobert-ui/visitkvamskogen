@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-06T15:31:14Z",
+  "oppdatert": "2026-12-07T00:04:08Z",
   "annonser": [
     {
       "finnkode": "481854643",
@@ -588,7 +588,7 @@
       "size": null,
       "lat": 60.38641675,
       "lon": 5.8973632,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/474035206/private/73fe7329df2f0b340aa17fa3c6b5dbde84c23475e79de9aa9bdecb5f664d173f_jpg",
+      "image": "https://images.finncdn.no/dynamic/default/fhh/474035206/private/eb105691525381ae1045ba41bd4b577ac1157de54a058fe5da16c1d1788d382b_jpg",
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=474035206",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-08-20T20:32:00Z"
@@ -706,6 +706,22 @@
       "updated_at": "2024-09-29T21:54:00Z"
     },
     {
+      "finnkode": "300216983",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Tysse",
+      "address": "Norge, Tysse",
+      "price": 688,
+      "price_text": "Fra 688 kr pr. natt",
+      "size": null,
+      "lat": 60.39636,
+      "lon": 5.91483,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300216983/novasol/617668/2023_04_22T14_05_14Z_core_019_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300216983",
+      "description": "8 soverom • 21 sengeplasser",
+      "updated_at": "2026-10-26T06:48:00Z"
+    },
+    {
       "finnkode": "300289592",
       "source": "finn",
       "type": "hytteleie",
@@ -720,22 +736,6 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300289592",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-09-21T03:44:00Z"
-    },
-    {
-      "finnkode": "300238173",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1658,
-      "price_text": "Fra 1658 kr pr. natt",
-      "size": null,
-      "lat": 60.36796,
-      "lon": 6.025525,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-10-26T06:52:00Z"
     },
     {
       "finnkode": "300250731",
@@ -754,20 +754,20 @@
       "updated_at": "2026-10-26T06:54:00Z"
     },
     {
-      "finnkode": "300216983",
+      "finnkode": "300238173",
       "source": "finn",
       "type": "hytteleie",
-      "title": "Feriehjem - Tysse",
-      "address": "Norge, Tysse",
-      "price": 688,
-      "price_text": "Fra 688 kr pr. natt",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1658,
+      "price_text": "Fra 1658 kr pr. natt",
       "size": null,
-      "lat": 60.39636,
-      "lon": 5.91483,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300216983/novasol/617668/2023_04_22T14_05_14Z_core_019_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300216983",
-      "description": "8 soverom • 21 sengeplasser",
-      "updated_at": "2026-10-26T06:48:00Z"
+      "lat": 60.36796,
+      "lon": 6.025525,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-10-26T06:52:00Z"
     },
     {
       "finnkode": "169960059",
@@ -1122,6 +1122,20 @@
       "updated_at": "2026-05-20T06:24:00Z"
     },
     {
+      "finnkode": "437645159",
+      "source": "finn",
+      "type": "torget",
+      "title": "WADO SXC 1070HE / gratis levering til Voss/Kvamskogen",
+      "address": "",
+      "price": 79000,
+      "price_text": "79 000 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/2025/11/vertical-5/17/9/437/645/159_5445575d-f5ad-468f-a881-e13a596464da.png",
+      "url": "https://www.finn.no/recommerce/forsale/item/437645159"
+    },
+    {
       "finnkode": "437633471",
       "source": "finn",
       "type": "torget",
@@ -1148,20 +1162,6 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/482227308/2d49a9a0-5707-4102-a78e-d1b789acbc7d",
       "url": "https://www.finn.no/recommerce/forsale/item/482227308"
-    },
-    {
-      "finnkode": "437645159",
-      "source": "finn",
-      "type": "torget",
-      "title": "WADO SXC 1070HE / gratis levering til Voss/Kvamskogen",
-      "address": "",
-      "price": 79000,
-      "price_text": "79 000 kr",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/default/2025/11/vertical-5/17/9/437/645/159_5445575d-f5ad-468f-a881-e13a596464da.png",
-      "url": "https://www.finn.no/recommerce/forsale/item/437645159"
     },
     {
       "finnkode": "392369946",
@@ -1741,7 +1741,7 @@
       "finnkode": "360202522",
       "source": "finn",
       "type": "torget",
-      "title": "Høylåven loppemarked  holder åpent 5-6 desember",
+      "title": "Høylåven loppemarked",
       "address": "",
       "price": 50,
       "price_text": "50 kr",
@@ -2126,22 +2126,6 @@
       "url": "https://hjem.no/property/000515/9000000000000006a7645dea",
       "created_at": "2026-11-10T08:53:52Z",
       "published_at": "2026-11-10T08:58:30Z"
-    },
-    {
-      "finnkode": "6aa04118f6a56cee1d00c4eb",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "VIKØY | Sjarmerende landsted/bolig i Hardanger med låve og stor frodig hage med frukttrær og bærbusker - ingen boplikt!",
-      "address": "Vikøyvegen 330, 5600 Norheimsund",
-      "price": 2314840,
-      "price_text": "",
-      "size": 203,
-      "lat": 60.347154,
-      "lon": 6.182922,
-      "image": "https://image.hjem.no/property-resized/A7B98A3C91E5ED3A1DE4BBE2770977EC15CE4883A056C1FA2CACD84103C62D59/2026_09_05__02_12_49/large/41A359F81350E01D39A98F24B85E52237D88416B7340B0486B29FFBF84E19773.webp",
-      "url": "https://hjem.no/property/000515/6aa04118f6a56cee1d00c4eb",
-      "created_at": "2026-09-05T00:37:21Z",
-      "published_at": "2026-09-08T15:08:44Z"
     },
     {
       "finnkode": "90000000000000063dbb3e52",
