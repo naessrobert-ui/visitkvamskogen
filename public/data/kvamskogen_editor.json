@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-07T00:00:00+00:00",
+  "generated_at": "2026-12-08T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger ferske saker om vær/føre og hytte-/infrastrukturutvikling, med et par relevante trafikk- og kulturklipp. Egen redaksjonell sak brukes som støtte for å holde en lokal profil, men hovedsak er et ferskt eksternt klipp.",
-  "rotation_seed": 20261207,
+  "summary": "Forsiden prioriterer fersk og relevant plan-/infrastrukturstoff, supplert med vær og trafikk/sikkerhet. Jeg har valgt én egen sak for balanse, men hovedvekten ligger på eksterne klipp med tydelig Kvamskogen-relevans.",
+  "rotation_seed": 20261208,
   "lead_story": {
     "id": "",
     "title": "Grønt lys for ladestasjon",
     "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
     "source": "hf.no",
-    "reason": "Fersk sak fra i går om dispensasjon og rammeløyve for offentlig ladestasjon på Kvamskogen. Treffer temaet plan/hytteutvikling og er mer aktuell enn de eldre trafikksakene.",
-    "angle": "Plan og infrastruktur på Kvamskogen",
-    "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen.",
+    "reason": "Ferskeste relevante sak med tydelig plan/infrastruktur- og servicepreg; passer godt som hovedsak og er innenfor prioriterte tema.",
+    "angle": "Offentlig ladestasjon på Kvamskogen har fått dispensasjon og rammeløyve.",
+    "lede": "Rådmannen har gitt dispensasjon frå reguleringsplanen og rammeløyve til den offentleg tilgjengelege ladestasjonen på Kvamskogen.",
     "priority_score": 6
   },
   "featured_stories": [
+    {
+      "id": "strid-om-gangvei-kvamskogen-2026",
+      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen redaksjonell sak som fortsatt er relevant for plan- og hytteutvikling; gir lokal balanse på forsiden.",
+      "angle": "Kommunedelplan og konflikt om løsning for gang- og sykkelvei.",
+      "lede": "",
+      "priority_score": 5
+    },
     {
       "id": "",
       "title": "Værvarsel for Kvamskogen",
       "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-07&warning=true",
       "source": "tv2.no",
-      "reason": "Helt fersk og direkte relevant for føreforhold. Viktig som toppsak eller nær toppsak i en lokal vinterforside.",
-      "angle": "Vær og føre først",
-      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 7. desember. Sludd. 3°. Føles som 0°. 1 (2) ...",
+      "reason": "Fersk værmelding med snøskredfare er nyttig for leserne og passer topp prioriterte tema.",
+      "angle": "Vær og føre med varsling om snøskredfare.",
+      "lede": "Kvamskogen har sludd og snøskredfare ifølge værvarselet.",
       "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
+      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
+      "source": "bt.no",
+      "reason": "Relevante trafikkopplysninger som kan påvirke reisen til og fra Kvamskogen, selv om saken ikke er helt fersk.",
+      "angle": "Nattestengninger kan påvirke vintertrafikken over området.",
+      "lede": "Arbeidet med tunnelen starter i november, og i desember blir det flere nattestengninger.",
+      "priority_score": 6
     },
     {
       "id": "",
       "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
       "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
       "source": "ba.no",
-      "reason": "Relevant fersk vinternyhet om skiåpning som ikke ble noe av på grunn av været. Passer godt under føre og aktivitet.",
-      "angle": "Skisenter og vær i praksis",
+      "reason": "Aktuelt frilufts-/ski-stoff som følger opp vær- og føreforholdene i området.",
+      "angle": "Utsatt skiåpning i Eikedalen på grunn av vær og føre.",
       "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
       "priority_score": 4
-    },
-    {
-      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er relevant, og som gir forsiden en lokal og redaksjonell balanse mot medieklippene. Ikke ferskest, men fortsatt nyttig som medlemsløft.",
-      "angle": "Egen sak med lokal dugnadsvinkel",
-      "lede": "",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "– Greidde ikkje å gje slepp på historia",
-      "url": "https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191",
-      "source": "hf.no",
-      "reason": "Kulturstoff, men med Kvamskogen som del av fortellingen. Brukes som lett sekundærsak for bredde og menneskelig vinkling.",
-      "angle": "Kvamskogen som del av en reisehistorie",
-      "lede": "I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun.",
-      "priority_score": 7
     }
   ],
   "quick_notes": [
     {
-      "label": "Sortering",
-      "title": "Unngå gamle trafikkklipp høyt på forsiden",
-      "text": "Saker fra 11. november og tidligere er for gamle til å konkurrere med dagens vær- og ladestasjonssaker."
+      "label": "Trafikk/sikkerhet",
+      "title": "Glatt føre og avkjøringer på Kvamskogen",
+      "text": "Tidligere saker om biler som har sklidd av veien minner om at føret kan være krevende på Kvamskogen."
     },
     {
-      "label": "Balanse",
-      "title": "Hold minst én egen sak synlig",
-      "text": "Medlemskampanjen kan brukes som lokal forankring når forsiden ellers domineres av eksterne klipp."
+      "label": "Løype/friluft",
+      "title": "Snø i sikte på Kvamskogen",
+      "text": "Egen sak om snøutvikling og Såta kan brukes som vintervennlig støtte hvis dere vil løfte friluftstematikk."
     },
     {
-      "label": "Vintervinkel",
-      "title": "Føre bør prioriteres over enkelthendelser",
-      "text": "Værvarsel og skiåpning gir mer nytte for leserne enn eldre grøft/skilt-saker."
+      "label": "Arrangement",
+      "title": "Julegaten i Norheimsund",
+      "text": "Kan vurderes som lokal støtte hvis dere ønsker mer sesong- og tilbudsstoff i rotasjonen."
     }
   ]
 }

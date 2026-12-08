@@ -14,7 +14,7 @@
 
 ### Grønt lys for ladestasjon
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-06T17:31:04+00:00
 - Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
 - Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
@@ -67,33 +67,13 @@
 
 ### Grønt lys for ladestasjon
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-06T17:31:04+00:00
 - Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
 - Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
 - Kort sammendrag/snippet: Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: reguleringsplan
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-06T09:28:19+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-06&warning=true
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 6. desember. Skyet. 3°. Føles som 0°. 2 (3) ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-05T23:06:06+00:00
-- Lenke: https://www.tv2.no/vaer/vaer/323479?date=2026-12-09
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
-- Kort sammendrag/snippet: ... tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Hordaland, Norge. Visning: Været nå. 6. desember. Delvis skyet. 2°. Føles som −1°. 2 (4) ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
 - Kilde: ba.no
