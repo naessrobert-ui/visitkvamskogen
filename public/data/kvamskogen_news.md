@@ -25,10 +25,20 @@
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-11-29T16:48:00+00:00
+- Publisert: 2026-11-29T08:00:00+00:00
 - Lenke: https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-22T13:18:00+00:00
+- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
@@ -42,28 +52,8 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
 
-### Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-11-09T08:00:00+00:00
-- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
-- Bilde: https://premium.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&format=auto&h=813&w=1689&s=0c67284dbe77b12aa93dd8be8d4b00303aca4fa4
-- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
-
 
 ## Siste saker
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-07T09:26:59+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-07&warning=true
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/fog.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 7. desember. Sludd. 3°. Føles som 0°. 1 (2) ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Grønt lys for ladestasjon
 - Kilde: hf.no
@@ -79,9 +69,9 @@
 - Kilde: ba.no
 - Feed: Google News RSS
 - Publisert: 2026-12-05T16:18:05+00:00
-- Lenke: https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104
-- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1796483231000/bergen/2026/12/5/15/IMG_0714.jpg?chk=7E97ED
-- Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
+- Lenke: https://news.google.com/rss/articles/CBMikgFBVV95cUxNbG8wY2tlcEIwQXktYmNsWFVGNU5PSWlRWXdMNHUzaE1FdC0xV2xHc2huWXFMcGF2TFVMUXA1NUpTQmpXUmJJcmZJQl9ULUppbXkxTjE3OWttSTh1RjZzUk1fS1lnUThkUGFsc1pPellfb0xubG5JeDRFS0F3aW94c3RyZzJoMkFvMGNVUkphbGZLdw?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side Bergensavisen
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
 
@@ -98,7 +88,7 @@
 ### (+) Bil køyrde i grøfta på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-11-30T09:30:32+00:00
+- Publisert: 2026-11-30T08:00:00+00:00
 - Lenke: https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...
@@ -108,12 +98,32 @@
 ### (+) Køyrde i skilt på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-11-29T16:48:00+00:00
+- Publisert: 2026-11-29T08:00:00+00:00
 - Lenke: https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-22T13:18:00+00:00
+- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### (+) Nysnø utløyste sladdesjau
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-16T08:00:00+00:00
+- Lenke: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ITWVzRERLc1V0RWdPZlpGdDh5NHYzLThlX2txOS1KdTZUeld4OUpEcU4tSE5UUi1JeFRTa3ZkOVZLR2NWaklrMG9EeUpaSjBLYWZGTHJQM2hSNGVvN2ZnUWZtV1o2SGJv?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: (+) Nysnø utløyste sladdesjau Hordaland Folkeblad
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
@@ -189,8 +199,8 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-09-20T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
-- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+- Lenke: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3SWZTZFlhSVBQSkdadWN5R2I2NXJxdHl1Qm9FX01XaU9HOGg3eE8yeV9SM3BBeGVpZW9QOEZaU0UyQ0dJVS1TODBUU1FTeU9CMFBqek9wWjVaZnRoWjRIRVJVdHZRU1U?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: (+) Store gap på Kvamskogen Hordaland Folkeblad
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
