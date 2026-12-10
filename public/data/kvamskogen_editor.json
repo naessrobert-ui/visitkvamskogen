@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-09T00:00:00+00:00",
+  "generated_at": "2026-12-10T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør ledes av fersk vær- og føremelding for Kvamskogen, med en tydelig miks av trafikk, plan/utvikling og en lokal egen sak. Eldre saker uten klar ferskhetsverdi er nedprioritert, og reklame/eiendom er utelatt.",
-  "rotation_seed": 20261209,
+  "summary": "Forsiden bør vinkles mot vær/føre og trafikk, med en fersk egen sak som hovedsak hvis tilgjengelig. Blant eksterne klipp er ladestasjon og værvarsel mest relevante og ferske; trafikkoppslag og eldre saker brukes som støtte hvis de fortsatt er relevante.",
+  "rotation_seed": 20261210,
   "lead_story": {
     "id": "",
     "title": "Værvarsel for Kvamskogen",
     "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-09&warning=true",
     "source": "tv2.no",
-    "reason": "Ferskeste og mest relevante sak; vær/føre er høyeste prioritet og meldingen inneholder også snøskredfare.",
-    "angle": "Aktuelt vær og føre på Kvamskogen i dag, med oppmerksomhet på tåke og skredfare.",
-    "lede": "Kvamskogen har tåke og snøskredfare i dagens værvarsel.",
-    "priority_score": 10
+    "reason": "Ferskest relevante klipp med direkte nytteverdi for leserne; temaet er høyt prioritert og oppslaget omhandler vær/føre på Kvamskogen.",
+    "angle": "Vær og føre",
+    "lede": "Kvamskogen har snøskredfare og tåke, med rundt 2 grader i varselet for området.",
+    "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "Grønt lys for ladestasjon",
+      "title": "Klart for bygging, men noko måtte droppast",
       "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
       "source": "hf.no",
-      "reason": "Relevant plan/utviklingssak og fersk nok til forsiden; gir konkret framdrift på infrastruktur på Kvamskogen.",
-      "angle": "Lokal utvikling og tilrettelegging for elbilbruk på Kvamskogen.",
-      "lede": "Rådmannen har gitt dispensasjon og rammeløyve til en offentlig ladestasjon på Kvamskogen.",
-      "priority_score": 8
+      "reason": "Relevant plan- og utviklingssak fra 6. desember, fortsatt fersk nok og med lokal nytteverdi.",
+      "angle": "Plan og hytteutvikling",
+      "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen.",
+      "priority_score": 6
     },
     {
       "id": "",
       "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
       "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
       "source": "ba.no",
-      "reason": "God støtte til hovedsaken fordi den gjelder vær og føreforhold for friluft og aktivitet på Kvamskogen.",
-      "angle": "Avlyst eller utsatt skiåpning som følge av vær og føre.",
-      "lede": "Skisenteret fikk ikke åpnet som planlagt fordi været var for surt og bløtt.",
-      "priority_score": 7
+      "reason": "Passer godt til vær/føre og friluft; noe eldre, men fortsatt relevant som sesongsak.",
+      "angle": "Løyper og sesongstart",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen, fordi været var for surt og bløtt.",
+      "priority_score": 4
     },
     {
       "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
       "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er relevant som lokal dugnads- og medlemskampanje, og som gir balanse i forsiden.",
-      "angle": "Lokal støtteaksjon fra egen redaksjon.",
+      "reason": "Egen sak løftes for å gi forsiden en lokal og egenprodusert sak, selv om den ikke er ferskest.",
+      "angle": "Lokal dugnad og medlemsverving",
       "lede": "",
-      "priority_score": 6
+      "priority_score": 5
     },
     {
       "id": "",
       "title": "Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger",
       "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
       "source": "bt.no",
-      "reason": "Trafikksak med direkte betydning for reisende til og fra Kvamskogen; passer prioriteringslisten godt.",
-      "angle": "Veginformasjon og mulige konsekvenser for vintertrafikken.",
+      "reason": "Trafikk- og vegsak som kan berøre reisende til og fra Kvamskogen; eldre, men fortsatt aktuell i vintertrafikken.",
+      "angle": "Vei og trafikk",
       "lede": "Arbeidet med tunnelen starter i november, og i desember blir det flere nattestengninger.",
-      "priority_score": 7
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
-      "label": "Dropp",
-      "title": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med",
-      "text": "Eiendoms-/salgsinnhold skal ikke brukes på forsiden."
+      "label": "Til redaksjonen",
+      "title": "Vær og føre bør ha toppslotten",
+      "text": "Sett søkelys på snøskredfare, tåke og temperatur for lesere som skal opp på Kvamskogen i dag."
     },
     {
-      "label": "Dropp",
-      "title": "Brann i campingvogn på Kvamskogen",
-      "text": "For gammel sak til å løftes nå uten fersk aktualitet."
+      "label": "Til redaksjonen",
+      "title": "Hold ladestasjonssaken varm",
+      "text": "Denne er fersk nok til å brukes som sekundær sak og passer godt i plan/hytteutvikling-sporet."
     },
     {
-      "label": "Dropp",
-      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
-      "text": "Kan brukes senere, men ferskere saker om vær, trafikk og utvikling går foran i dag."
+      "label": "Til redaksjonen",
+      "title": "Unngå eiendomssalg og reklame",
+      "text": "Hyttesalg og rene kampanjer skal ikke inn på forsiden."
     }
   ]
 }

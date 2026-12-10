@@ -12,25 +12,15 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
-### Grønt lys for ladestasjon
+### Klart for bygging, men noko måtte droppast
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-06T17:31:04+00:00
 - Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
 - Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
 - Kort sammendrag/snippet: Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: reguleringsplan
-
-### (+) Køyrde i skilt på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-29T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
@@ -42,15 +32,25 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
-### (+) Nysnø utløyste sladdesjau
-- Kilde: hf.no
+### Glatt på Kvamskogen – to biler har sklidd av veien
+- Kilde: bt.no
 - Feed: Google News RSS
-- Publisert: 2026-11-16T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/sladdesjau-pa-kvamskogen/396017
-- Bilde: https://image.hf.no/396022.jpg?imageId=396022&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Politiet fekk fredag kveld fleire meldingar om vyrdlaus køyring og sladding på Kvamskogen og i Tokagjelet.
+- Publisert: 2026-11-11T08:00:00+00:00
+- Lenke: https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen
+- Bilde: https://premium.vgc.no/v2/images/26cf7c61-210c-3968-b53a-c489d6a5efa0?fit=crop&format=auto&h=691&w=1023&s=1d2ea843eccf03cfbf830a31b0db68472e9cfceb
+- Kort sammendrag/snippet: Politiet med klar oppfordring.
 - Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: Tokagjelet
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
+
+### Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-11-09T08:00:00+00:00
+- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
+- Bilde: https://premium.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&format=auto&h=813&w=1689&s=0c67284dbe77b12aa93dd8be8d4b00303aca4fa4
+- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
 
 ## Siste saker
@@ -65,19 +65,9 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-08T09:25:59+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-08&warning=true
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 8. desember. Skyet. −2°. Føles som −5°.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Grønt lys for ladestasjon
+### Klart for bygging, men noko måtte droppast
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-06T17:31:04+00:00
 - Lenke: https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298
 - Bilde: https://image.hf.no/389510.jpg?imageId=389510&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
@@ -105,16 +95,6 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
-### (+) Køyrde i skilt på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-29T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/bil-hamna-utfor-vegen/397696
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Ein bil køyrde utfor vegen og inn i eit skilt ved Kleivaplassen på Kvamskogen sundag ettermiddag.Det ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -124,16 +104,6 @@
 - Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
-### (+) Nysnø utløyste sladdesjau
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-16T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/sladdesjau-pa-kvamskogen/396017
-- Bilde: https://image.hf.no/396022.jpg?imageId=396022&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Politiet fekk fredag kveld fleire meldingar om vyrdlaus køyring og sladding på Kvamskogen og i Tokagjelet.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: Tokagjelet
 
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
