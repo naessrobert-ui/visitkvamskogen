@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-09T20:32:34Z",
+  "oppdatert": "2026-12-10T22:21:20Z",
   "annonser": [
     {
       "finnkode": "481854643",
@@ -28,20 +28,6 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/480w/2026/11/vertical-2/27/8/481/682/618_5a433f84-b1f3-4535-aa2b-a8aac9bd4ecb.png",
       "url": "https://www.finn.no/realestate/leisuresale/ad.html?finnkode=481682618"
-    },
-    {
-      "finnkode": "480427705",
-      "source": "finn",
-      "type": "fritidsbolig",
-      "title": "Finn roen på Kvamskogen - hytte med fri fjellutsikt, romslig terrasse og tre soverom",
-      "address": "Byrkjesetevegen 21, Norheimsund",
-      "price": 2348340,
-      "price_text": "",
-      "size": 70,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/480w/2026/11/vertical-2/07/5/480/427/705_af598d9f-f9fa-4412-b4e8-9a0fddcf708e.jpg",
-      "url": "https://www.finn.no/realestate/leisuresale/ad.html?finnkode=480427705"
     },
     {
       "finnkode": "479800641",
@@ -155,20 +141,6 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/480w/2026/9/vertical-2/02/7/475/353/527_afb761aa-4e96-4758-96bc-dd8cd96d4359.jpg",
       "url": "https://www.finn.no/realestate/leisuresale/ad.html?finnkode=475353527"
-    },
-    {
-      "finnkode": "473231254",
-      "source": "finn",
-      "type": "fritidsbolig",
-      "title": "KVAMSKOGEN | Attraktiv og velholdt hytte i Mødalen - Furedalen | Panoramautsikt. Ski-in/ski-out og gode solforhold!",
-      "address": "Mødalsvegen 227, Norheimsund",
-      "price": 4603340,
-      "price_text": "",
-      "size": 87,
-      "lat": 60.370082,
-      "lon": 5.97574,
-      "image": "https://images.finncdn.no/dynamic/480w/2026/11/vertical-2/23/4/473/231/254_df2f8460-733e-4d9f-8663-f143a5762ef6.jpg",
-      "url": "https://www.finn.no/realestate/leisuresale/ad.html?finnkode=473231254"
     },
     {
       "finnkode": "451931898",
@@ -590,10 +562,26 @@
       "size": null,
       "lat": 60.38641675,
       "lon": 5.8973632,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/474035206/private/eb105691525381ae1045ba41bd4b577ac1157de54a058fe5da16c1d1788d382b_jpg",
+      "image": "https://images.finncdn.no/dynamic/default/fhh/474035206/private/e6760cf1aba3453eed28455c4f1aa85d79ac3ef6f3d092edf502d5cac312f835_jpg",
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=474035206",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-08-20T20:32:00Z"
+    },
+    {
+      "finnkode": "476233649",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Koselig hytte på Kvamskogen",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
+      "price": 1800,
+      "price_text": "Fra 1800 kr pr. natt",
+      "size": null,
+      "lat": 60.3854455823449,
+      "lon": 5.9805989788232,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/476233649/private/58c86bc9d9956d8e58890c86a245f4438bb82dccdf445aa6d99f7b6722e93fc8_jpeg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=476233649",
+      "description": "3 soverom • 6 sengeplasser",
+      "updated_at": "2026-09-17T14:23:00Z"
     },
     {
       "finnkode": "280960911",
@@ -660,22 +648,6 @@
       "updated_at": "2026-08-19T09:02:00Z"
     },
     {
-      "finnkode": "476233649",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Koselig hytte på Kvamskogen",
-      "address": "Norge, Vestland, Kvam, Norheimsund",
-      "price": 1800,
-      "price_text": "Fra 1800 kr pr. natt",
-      "size": null,
-      "lat": 60.3854455823449,
-      "lon": 5.9805989788232,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/476233649/private/58c86bc9d9956d8e58890c86a245f4438bb82dccdf445aa6d99f7b6722e93fc8_jpeg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=476233649",
-      "description": "3 soverom • 6 sengeplasser",
-      "updated_at": "2026-09-17T14:23:00Z"
-    },
-    {
       "finnkode": "300216983",
       "source": "finn",
       "type": "hytteleie",
@@ -692,22 +664,6 @@
       "updated_at": "2026-10-26T06:48:00Z"
     },
     {
-      "finnkode": "300238173",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1658,
-      "price_text": "Fra 1658 kr pr. natt",
-      "size": null,
-      "lat": 60.36796,
-      "lon": 6.025525,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-10-26T06:52:00Z"
-    },
-    {
       "finnkode": "300250731",
       "source": "finn",
       "type": "hytteleie",
@@ -722,6 +678,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300250731",
       "description": "4 soverom • 10 sengeplasser",
       "updated_at": "2026-10-26T06:54:00Z"
+    },
+    {
+      "finnkode": "300238173",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1658,
+      "price_text": "Fra 1658 kr pr. natt",
+      "size": null,
+      "lat": 60.36796,
+      "lon": 6.025525,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-10-26T06:52:00Z"
     },
     {
       "finnkode": "300289592",
@@ -756,22 +728,6 @@
       "updated_at": "2025-05-21T18:11:00Z"
     },
     {
-      "finnkode": "88277245",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Stor hytte med tilhørende grillhytte. 11 senger.",
-      "address": "Norge, Vestland, Samnanger, Eikedalen",
-      "price": 1500,
-      "price_text": "Fra 1500 kr pr. natt",
-      "size": null,
-      "lat": 60.3889832510071,
-      "lon": 5.9074205160141,
-      "image": "https://images.finncdn.no/dynamic/default/2016/8/vertical-6/31/7/784/147/77_43388975.jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=88277245",
-      "description": "4 soverom • 11 sengeplasser",
-      "updated_at": "2026-05-24T06:55:00Z"
-    },
-    {
       "finnkode": "372975771",
       "source": "finn",
       "type": "hytteleie",
@@ -786,6 +742,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=372975771",
       "description": "3 soverom • 6 sengeplasser",
       "updated_at": "2024-09-29T21:54:00Z"
+    },
+    {
+      "finnkode": "88277245",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Stor hytte med tilhørende grillhytte. 11 senger.",
+      "address": "Norge, Vestland, Samnanger, Eikedalen",
+      "price": 1500,
+      "price_text": "Fra 1500 kr pr. natt",
+      "size": null,
+      "lat": 60.3889832510071,
+      "lon": 5.9074205160141,
+      "image": "https://images.finncdn.no/dynamic/default/2016/8/vertical-6/31/7/784/147/77_43388975.jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=88277245",
+      "description": "4 soverom • 11 sengeplasser",
+      "updated_at": "2026-05-24T06:55:00Z"
     },
     {
       "finnkode": "290778516",
@@ -1472,20 +1444,6 @@
       "url": "https://www.finn.no/recommerce/forsale/item/470511572"
     },
     {
-      "finnkode": "393787747",
-      "source": "finn",
-      "type": "torget",
-      "title": "Toppturstøvler: Fischer Travers GR Ice Grey/Rhino Grey",
-      "address": "",
-      "price": 3500,
-      "price_text": "3 500 kr",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/default/c2/c21e1c2d-0c48-4f6e-b3d7-07301fd3872c",
-      "url": "https://www.finn.no/recommerce/forsale/item/393787747"
-    },
-    {
       "finnkode": "474341450",
       "source": "finn",
       "type": "torget",
@@ -1498,6 +1456,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/474341450/3565ddbb-42b0-4a33-9466-d4fe00f54e55",
       "url": "https://www.finn.no/recommerce/forsale/item/474341450"
+    },
+    {
+      "finnkode": "393787747",
+      "source": "finn",
+      "type": "torget",
+      "title": "Toppturstøvler: Fischer Travers GR Ice Grey/Rhino Grey",
+      "address": "",
+      "price": 3500,
+      "price_text": "3 500 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/c2/c21e1c2d-0c48-4f6e-b3d7-07301fd3872c",
+      "url": "https://www.finn.no/recommerce/forsale/item/393787747"
     },
     {
       "finnkode": "448704661",
@@ -1954,22 +1926,6 @@
       "published_at": "2026-10-10T07:22:33Z"
     },
     {
-      "finnkode": "900000000000000305551bea",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "Finn roen på Kvamskogen – hytte med fri fjellutsikt, romslig terrasse og tre soverom",
-      "address": "Byrkjesetevegen 21, 5600 Norheimsund",
-      "price": 2348340,
-      "price_text": "",
-      "size": 70,
-      "lat": 60.370478,
-      "lon": 6.033219,
-      "image": "https://image.hjem.no/property-resized/121C09C6884606892122D163E7EAF902057894B06C7D80B45DC52B3CF7A7614C/2026_11_06__07_39_15/large/D273B0EC687A22A0818BECBCBFFD594001D4CC7E982A1DCB954C854F1D1EB76A.webp",
-      "url": "https://hjem.no/property/000362/900000000000000305551bea",
-      "created_at": "2026-11-07T06:08:52Z",
-      "published_at": "2026-11-07T10:33:29Z"
-    },
-    {
       "finnkode": "6a175cad927b42d40533134f",
       "source": "hjemno",
       "type": "fritidsbolig",
@@ -1984,22 +1940,6 @@
       "url": "https://hjem.no/property/000362/6a175cad927b42d40533134f",
       "created_at": "2026-05-25T18:38:56Z",
       "published_at": "2026-05-27T19:05:50Z"
-    },
-    {
-      "finnkode": "6a8e9bc576a9337bac0c5310",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "KVAMSKOGEN | Attraktiv og velholdt hytte i Mødalen - Furedalen | Panoramautsikt. Ski-in/ski-out og gode solforhold!",
-      "address": "Mødalsvegen 227, 5600 Norheimsund",
-      "price": 4263340,
-      "price_text": "",
-      "size": 87,
-      "lat": 60.370082,
-      "lon": 5.97574,
-      "image": "https://image.hjem.no/property-resized/6A5EF33358F5FFA4579279C51B4583D962DD79DD85960620E4198B74442EC472/2026_11_23__08_10_13/large/2925B0B548A599D9CCACD91EED19CC145EA02C5615C08098BC34F361F49EAB30.webp",
-      "url": "https://hjem.no/property/000362/6a8e9bc576a9337bac0c5310",
-      "created_at": "2026-08-13T19:22:32Z",
-      "published_at": "2026-11-18T08:16:37Z"
     },
     {
       "finnkode": "69e872ce088a4fec79d31bd9",
