@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-10T22:21:20Z",
+  "oppdatert": "2026-12-11T23:13:47Z",
   "annonser": [
     {
       "finnkode": "481854643",
@@ -296,6 +296,22 @@
       "updated_at": "2026-06-03T20:11:00Z"
     },
     {
+      "finnkode": "448843802",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Flott feriehytte",
+      "address": "Norge, Vestland, Kvam, Strandebarm",
+      "price": 1700,
+      "price_text": "Fra 1700 kr pr. natt",
+      "size": null,
+      "lat": 60.3034717835341,
+      "lon": 6.02142651048234,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/448843802/private/da07f433df0d2fa8485f2419f8ec81136ae30e19d7da966262d58a055c7fa711_jpeg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=448843802",
+      "description": "5 soverom • 12 sengeplasser",
+      "updated_at": "2026-02-01T21:55:00Z"
+    },
+    {
       "finnkode": "355013556",
       "source": "finn",
       "type": "hytteleie",
@@ -312,20 +328,20 @@
       "updated_at": "2026-05-12T21:31:00Z"
     },
     {
-      "finnkode": "448843802",
+      "finnkode": "345111476",
       "source": "finn",
       "type": "hytteleie",
-      "title": "Flott feriehytte",
-      "address": "Norge, Vestland, Kvam, Strandebarm",
+      "title": "Hytte m nydelig utsikt og solrik beliggenhet",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
       "price": 1700,
       "price_text": "Fra 1700 kr pr. natt",
       "size": null,
-      "lat": 60.3034717835341,
-      "lon": 6.02142651048234,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/448843802/private/da07f433df0d2fa8485f2419f8ec81136ae30e19d7da966262d58a055c7fa711_jpeg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=448843802",
-      "description": "5 soverom • 12 sengeplasser",
-      "updated_at": "2026-02-01T21:55:00Z"
+      "lat": 60.3887088,
+      "lon": 5.96289975,
+      "image": "https://images.finncdn.no/dynamic/default/2024/3/vertical-0/21/6/345/111/476_04b4aaef-8fd5-4429-b4c7-4f791bf8e053.png",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=345111476",
+      "description": "4 soverom • 6 sengeplasser",
+      "updated_at": "2026-03-16T19:48:00Z"
     },
     {
       "finnkode": "425455345",
@@ -406,6 +422,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=474295618",
       "description": "5 soverom • 12 sengeplasser",
       "updated_at": "2026-08-23T09:10:00Z"
+    },
+    {
+      "finnkode": "482727647",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Hytte på Kvamskogen i Hardanger",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
+      "price": 1500,
+      "price_text": "Fra 1500 kr pr. natt",
+      "size": null,
+      "lat": 60.3692181629504,
+      "lon": 5.98261964293371,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/482727647/private/04903adc465a8c5d72ecf97520651967cb74a9c87a2c8842599efcf6e2013f93_jpeg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=482727647",
+      "description": "3 soverom • 7 sengeplasser",
+      "updated_at": "2026-12-11T20:10:00Z"
     },
     {
       "finnkode": "91477440",
@@ -584,6 +616,22 @@
       "updated_at": "2026-09-17T14:23:00Z"
     },
     {
+      "finnkode": "177945864",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Stor og koselig hytte med 11 sengeplasser i Eikedalen",
+      "address": "Norge, Vestland, Samnanger, Tysse",
+      "price": 1599,
+      "price_text": "Fra 1599 kr pr. natt",
+      "size": null,
+      "lat": 60.3842390805624,
+      "lon": 5.89478016465199,
+      "image": "https://images.finncdn.no/dynamic/default/2020/5/vertical-0/25/4/177/945/864_253589782.jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=177945864",
+      "description": "5 soverom • 11 sengeplasser",
+      "updated_at": "2026-11-27T18:33:00Z"
+    },
+    {
       "finnkode": "280960911",
       "source": "finn",
       "type": "hytteleie",
@@ -616,36 +664,20 @@
       "updated_at": "2026-01-20T17:13:00Z"
     },
     {
-      "finnkode": "177945864",
+      "finnkode": "300238173",
       "source": "finn",
       "type": "hytteleie",
-      "title": "Stor og koselig hytte med 11 sengeplasser i Eikedalen",
-      "address": "Norge, Vestland, Samnanger, Tysse",
-      "price": 1599,
-      "price_text": "Fra 1599 kr pr. natt",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1658,
+      "price_text": "Fra 1658 kr pr. natt",
       "size": null,
-      "lat": 60.3842390805624,
-      "lon": 5.89478016465199,
-      "image": "https://images.finncdn.no/dynamic/default/2020/5/vertical-0/25/4/177/945/864_253589782.jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=177945864",
-      "description": "5 soverom • 11 sengeplasser",
-      "updated_at": "2026-11-27T18:33:00Z"
-    },
-    {
-      "finnkode": "473853843",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Stor hytte",
-      "address": "Norge, Vestland, Kvam, Norheimsund",
-      "price": 3000,
-      "price_text": "Fra 3000 kr pr. natt",
-      "size": null,
-      "lat": 60.3740996044396,
-      "lon": 6.01135828469947,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/473853843/private/b012dc50203d75cef61d334025ca940e22cea44a7b62092b5ec0f3a74944bc5c_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=473853843",
-      "description": "6 soverom • 14 sengeplasser",
-      "updated_at": "2026-08-19T09:02:00Z"
+      "lat": 60.36796,
+      "lon": 6.025525,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-10-26T06:52:00Z"
     },
     {
       "finnkode": "300216983",
@@ -680,22 +712,6 @@
       "updated_at": "2026-10-26T06:54:00Z"
     },
     {
-      "finnkode": "300238173",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1658,
-      "price_text": "Fra 1658 kr pr. natt",
-      "size": null,
-      "lat": 60.36796,
-      "lon": 6.025525,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300238173/novasol/61714100/2023_04_21T23_23_35Z_core_071_0718cafd_8a84_477b_a158_70cf02fd1a67_0718cafd_8a84_477b_a158_70cf02fd1a67_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-10-26T06:52:00Z"
-    },
-    {
       "finnkode": "300289592",
       "source": "finn",
       "type": "hytteleie",
@@ -710,6 +726,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300289592",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-09-21T03:44:00Z"
+    },
+    {
+      "finnkode": "473853843",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Stor hytte",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
+      "price": 3000,
+      "price_text": "Fra 3000 kr pr. natt",
+      "size": null,
+      "lat": 60.3740996044396,
+      "lon": 6.01135828469947,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/473853843/private/b012dc50203d75cef61d334025ca940e22cea44a7b62092b5ec0f3a74944bc5c_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=473853843",
+      "description": "6 soverom • 14 sengeplasser",
+      "updated_at": "2026-08-19T09:02:00Z"
     },
     {
       "finnkode": "392928921",
@@ -856,20 +888,20 @@
       "updated_at": "2026-02-02T18:08:00Z"
     },
     {
-      "finnkode": "345111476",
+      "finnkode": "451253356",
       "source": "finn",
       "type": "hytteleie",
-      "title": "Hytte m nydelig utsikt og solrik beliggenhet",
-      "address": "Norge, Vestland, Kvam, Norheimsund",
-      "price": 1700,
-      "price_text": "Fra 1700 kr pr. natt",
+      "title": "Tømmerhytte i Eikedalen/Kvamskogen med 8-10 sengeplasser",
+      "address": "Norge, Vestland, Samnanger, Eikedalen",
+      "price": 1999,
+      "price_text": "Fra 1999 kr pr. natt",
       "size": null,
-      "lat": 60.3887088,
-      "lon": 5.96289975,
-      "image": "https://images.finncdn.no/dynamic/default/2024/3/vertical-0/21/6/345/111/476_04b4aaef-8fd5-4429-b4c7-4f791bf8e053.png",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=345111476",
-      "description": "4 soverom • 6 sengeplasser",
-      "updated_at": "2026-03-16T19:48:00Z"
+      "lat": 60.390313,
+      "lon": 5.9064355,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/451253356/private/b5b38ef0a974e2e12407a9d404908b8d6a081a1c723d67184d554e114e5b1100_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=451253356",
+      "description": "4 soverom • 10 sengeplasser",
+      "updated_at": "2026-05-06T20:43:00Z"
     },
     {
       "finnkode": "296019371",
@@ -1046,22 +1078,6 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=387239506",
       "description": "3 soverom • 6 sengeplasser",
       "updated_at": "2025-05-30T08:02:00Z"
-    },
-    {
-      "finnkode": "451253356",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Tømmerhytte i Eikedalen/Kvamskogen med 8-10 sengeplasser",
-      "address": "Norge, Vestland, Samnanger, Eikedalen",
-      "price": 1999,
-      "price_text": "Fra 1999 kr pr. natt",
-      "size": null,
-      "lat": 60.390313,
-      "lon": 5.9064355,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/451253356/private/b5b38ef0a974e2e12407a9d404908b8d6a081a1c723d67184d554e114e5b1100_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=451253356",
-      "description": "4 soverom • 10 sengeplasser",
-      "updated_at": "2026-05-06T20:43:00Z"
     },
     {
       "finnkode": "303272432",
@@ -1358,6 +1374,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/478656725/5be2ae69-66ad-414d-9b88-aa932aadd390",
       "url": "https://www.finn.no/recommerce/forsale/item/478656725"
+    },
+    {
+      "finnkode": "482502266",
+      "source": "finn",
+      "type": "torget",
+      "title": "Tre pent brukte familiekøyer selges rimelig",
+      "address": "",
+      "price": 2500,
+      "price_text": "2 500 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/482502266/e207c3d3-43b9-496d-b377-fbb9267b90f8",
+      "url": "https://www.finn.no/recommerce/forsale/item/482502266"
     },
     {
       "finnkode": "446617277",
@@ -1979,7 +2009,7 @@
       "type": "fritidsbolig",
       "title": "Eventyrlig fjellhytte med sjel og særpreg | Tomt på 2,8 mål | Usjenert beliggenhet | 11 soveplasser | Bilvei helt frem |",
       "address": "Fureberghovden 82, 5600 Norheimsund",
-      "price": 2758340,
+      "price": 2756090,
       "price_text": "",
       "size": 143,
       "lat": 60.37064727175178,
@@ -2004,22 +2034,6 @@
       "url": "https://hjem.no/property/000515/699f1409bd5d4f866a284c93",
       "created_at": "2026-02-24T10:06:59Z",
       "published_at": "2026-02-25T14:23:54Z"
-    },
-    {
-      "finnkode": "9000000000000002d9613e8a",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "NORHEIMSUND | Renovert enebolig med stabbur og uthus like ved sentrum | Stor tomt med nydelig utsikt og gode solforhold",
-      "address": "Norheimsvegen 39, 5600 Norheimsund",
-      "price": 3900840,
-      "price_text": "",
-      "size": 251,
-      "lat": 60.374744,
-      "lon": 6.146948,
-      "image": "https://image.hjem.no/property-resized/B65D66F2A35410145AD98A830719ACD0DA699C9C3EE315EBE6455EACBECADF39/2026_10_01__14_02_46/large/DACB655CD9D4988270FC4E3B60936BEDA0DFD08A52A348E1F443D7BFB3081AC6.webp",
-      "url": "https://hjem.no/property/000515/9000000000000002d9613e8a",
-      "created_at": "2026-09-10T14:09:21Z",
-      "published_at": "2026-10-01T12:32:33Z"
     },
     {
       "finnkode": "9000000000000006a7645dea",
@@ -2059,7 +2073,7 @@
       "type": "fritidsbolig",
       "title": "Eksklusiv og påkostet 4-roms hjørneleilighet ved sjøkanten! Nydelig fjordutsikt, Jacuzzi og 35m2 terrasse!",
       "address": "Sandvenvegen 34 Snr. 5, 5600 Norheimsund",
-      "price": 8098590,
+      "price": 8498590,
       "price_text": "",
       "size": 107,
       "lat": 60.368501,
