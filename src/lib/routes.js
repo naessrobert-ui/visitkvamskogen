@@ -65,8 +65,8 @@ export const PAGES = {
   },
   loype: {
     path: '/loype',
-    title: 'Føremelding på Kvamskogen — siste nytt fra løypekjørerne',
-    description: 'Ferske føremeldinger fra løypekjørerne på Kvamskogen: preparering, snø og forhold i skiløypene.',
+    title: 'Er løypene kjørt? Prepareringskart og føremelding for Kvamskogen',
+    description: 'Se direkte når skiløypene på Kvamskogen sist ble preparert, og les ferske føremeldinger fra løypekjørerne.',
   },
   skiloyper: {
     path: '/skiloyper',

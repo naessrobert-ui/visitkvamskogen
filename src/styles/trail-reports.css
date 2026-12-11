@@ -1,6 +1,7 @@
 .trail-reports-page { padding-top: 4rem; }
 .trail-reports-header { max-width: 760px; margin-bottom: 2.5rem; }
-.trail-reports-header h1 { margin: .65rem 0 1rem; }
+.trail-reports-page { scroll-margin-top: 80px; }
+.trail-reports-header h2 { margin: .65rem 0 1rem; }
 .trail-reports-links { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; margin-top: 1.5rem; }
 .trail-report-card { max-width: 860px; padding: 2rem; margin-bottom: 1.5rem; border: 1px solid var(--color-border); background: var(--color-bg-elevated); border-radius: 16px; }
 .trail-report-card.latest { border-top: 4px solid var(--fjord-700); }
@@ -18,6 +19,7 @@
 .trail-report-card footer { border-top: 1px solid var(--color-border); padding-top: 1rem; font-size: .8rem; color: var(--color-fg-subtle); }
 .trail-report-age, .trail-report-notice { background: var(--sol-50); padding: .8rem 1rem; border-radius: 8px; color: var(--stein-700); }
 .trail-report-notice, .trail-report-empty { max-width: 860px; margin-bottom: 1.5rem; }
+.trail-report-empty h3 { margin: 0 0 .5rem; }
 .trail-report-empty { padding: 2rem; background: var(--fjord-100); border-radius: 16px; }
 @media (max-width: 600px) {
   .trail-reports-page { padding-top: 2rem; }

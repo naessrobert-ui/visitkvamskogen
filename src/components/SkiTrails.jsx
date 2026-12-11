@@ -103,7 +103,7 @@ const trailStatus = (props) => {
   return `Sist preparert: ${formatAge((Date.now() - date.getTime()) / 1000)} siden`;
 };
 
-const SkiTrails = () => {
+const SkiTrails = ({ embedded = false }) => {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const shellRef = useRef(null);
@@ -234,24 +234,30 @@ const SkiTrails = () => {
   }, []);
 
   const newestAge = stats?.newest_age_seconds;
-  const headline = Number.isFinite(newestAge)
-    ? `Siste løypeoppdatering: ${formatAge(newestAge)} siden`
-    : 'Direkte løypekart for Kvamskogen';
+  const seasonNotStarted = stats && (!stats.total_segments || !Number.isFinite(newestAge));
+  let headline = 'Direkte løypekart for Kvamskogen';
+  if (seasonNotStarted) headline = 'Ingen preparering registrert ennå denne sesongen';
+  else if (Number.isFinite(newestAge)) headline = `Sist preparert: ${formatAge(newestAge)} siden`;
+  const statusText = seasonNotStarted
+    ? 'Kartet oppdateres automatisk fra løypemaskinene. Så snart de første sporene er kjørt, dukker løypene opp her – ingen grunn til å ringe rundt.'
+    : 'Blå heltrukne linjer er preparert siste døgn. Oransje og brune streker er eldre spor. Både farge, mønster og linjetykkelse viser status.';
 
   return (
-    <section className="ski-trails-page">
+    <section className={`ski-trails-page${embedded ? ' is-embedded' : ''}`}>
       <div className="container">
         <div className="ski-trails-head">
           <div>
-            <div className="eyebrow winter"><span className="dot"/>Preparerte skiløyper</div>
-            <h1>Hva er kjørt akkurat nå?</h1>
+            <div className="eyebrow winter"><span className="dot"/>{embedded ? 'Løyper og føre' : 'Preparerte skiløyper'}</div>
+            <h1>{embedded ? 'Er løypene kjørt?' : 'Hva er kjørt akkurat nå?'}</h1>
             <p className="lede">
-              Finn de ferskeste sporene på Kvamskogen. Trykk på en løype for å se status og siste registrerte preparering.
+              {embedded
+                ? 'Prepareringskartet viser direkte når og hvor løypemaskinene har kjørt på Kvamskogen. Trykk på en løype for nøyaktig tidspunkt.'
+                : 'Finn de ferskeste sporene på Kvamskogen. Trykk på en løype for å se status og siste registrerte preparering.'}
             </p>
           </div>
-          <div className="ski-status-card">
+          <div className={`ski-status-card${seasonNotStarted ? ' is-waiting' : ''}`} aria-live="polite">
             <strong>{headline}</strong>
-            <span>Blå heltrukne linjer er preparert siste døgn. Oransje og brune streker er eldre spor. Både farge, mønster og linjetykkelse viser status.</span>
+            <span>{statusText}</span>
           </div>
         </div>
 
@@ -267,7 +273,9 @@ const SkiTrails = () => {
               ))}
             </ul>
             <p className="ski-map-help">Trykk på linjene for tekst med nøyaktig status. Registrert preparering er ikke en garanti for dagens føre.</p>
-            <Link className="btn btn-primary ski-report-link" to="/loype">Les føremeldingen</Link>
+            {embedded
+              ? <a className="btn btn-primary ski-report-link" href="#foremeldinger">Les føremeldingene</a>
+              : <Link className="btn btn-primary ski-report-link" to="/loype">Les føremeldingen</Link>}
             {stats && (
               <dl className="ski-trails-stats">
                 <div><dt>Segmenter</dt><dd>{stats.total_segments ?? '–'}</dd></div>

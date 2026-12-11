@@ -3,6 +3,13 @@ import Link from './Link.jsx';
 
 const SHORTCUTS = [
   {
+    icon: 'snowflake',
+    title: 'Er løypene kjørt?',
+    text: 'Direkte prepareringskart og siste føremeldinger fra løypekjørerne.',
+    action: 'Se løypestatus',
+    to: '/loype',
+  },
+  {
     icon: 'map',
     title: 'Turforslag',
     text: 'Lavlandsløypen, fjellturer, utsiktspunkt og korte turer i området.',
@@ -40,7 +47,7 @@ const HomeShortcuts = () => (
           <div className="eyebrow summer"><span className="dot"/>Start her</div>
           <h2>Velg det du kom for.</h2>
         </div>
-        <p>De viktigste inngangene for tur, vær, aktiviteter og lokale annonser.</p>
+        <p>De viktigste inngangene for skiløyper, tur, vær, aktiviteter og lokale annonser.</p>
       </div>
       <div className="home-shortcuts-grid">
         {SHORTCUTS.map((item) => (

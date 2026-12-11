@@ -19,3 +19,4 @@
   .ski-trails-page .ski-trails-map { height: 64vh; min-height: 430px; }
   .ski-map-toolbar > span { display: none; }
 }
+.ski-status-card.is-waiting { border-color: var(--sol-200); background: var(--sol-50); }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import Link from './Link.jsx';
+import SkiTrails from './SkiTrails.jsx';
 import { formatReportTime, loadTrailReports, reportImageUrl, reportIsOld } from '../lib/trailReports.js';
 import '../styles/trail-reports.css';
 
@@ -33,16 +34,18 @@ const TrailReports = () => {
   }, [attempt]);
 
   return (
-    <section className="section trail-reports-page">
+    <>
+    <SkiTrails embedded/>
+    <section className="section trail-reports-page" id="foremeldinger">
       <div className="container">
         <header className="trail-reports-header">
           <div className="eyebrow winter"><span className="dot"/>Fra løypekjørerne</div>
-          <h1>Hvordan er føret?</h1>
-          <p className="lede">Siste meldinger fra dem som preparerer løypene på Kvamskogen.</p>
+          <h2>Føremeldinger</h2>
+          <p className="lede">Meldinger fra dem som preparerer løypene på Kvamskogen.</p>
           <div className="trail-reports-links">
-            <Link className="btn btn-primary" to="/skiloyper">Se prepareringskartet</Link>
             <Link className="btn-ghost" to="/webkamera">Webkamera</Link>
             <Link className="btn-ghost" to="/vaer">Værvarsel</Link>
+            <Link className="btn-ghost" to="/snovarsel">Snøvarsel</Link>
           </div>
         </header>
 
@@ -53,8 +56,8 @@ const TrailReports = () => {
             <button className="btn-ghost" onClick={() => setAttempt((value) => value + 1)}>Prøv igjen</button>
           </div>}
           {!loading && !error && reports.length === 0 && <div className="trail-report-empty">
-            <h2>Ingen føremeldinger ennå</h2>
-            <p>Her kommer rapporter fra løypekjørerne. Se prepareringskartet for siste registrerte kjøring.</p>
+            <h3>Ingen føremeldinger ennå denne sesongen</h3>
+            <p>Når løypekjørerne melder om forholdene, kommer meldingen her. Prepareringskartet over viser uansett hva som er kjørt.</p>
           </div>}
 
           {reports.map((report, index) => (
@@ -81,6 +84,7 @@ const TrailReports = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 
