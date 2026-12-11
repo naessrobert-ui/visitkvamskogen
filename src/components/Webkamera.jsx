@@ -2,6 +2,11 @@ import { useEffect, useState } from 'react';
 import { loadWildlifeCameras, WILDLIFE_CAMERA_DEFINITIONS } from '../lib/wildlifeCameras.js';
 import Link from './Link.jsx';
 
+// Våre egne fjellkameraer er nede. Sett til false når de sender bilder igjen.
+const LOCAL_CAMERAS_PAUSED = true;
+
+const ROAD_CAMERA_URL = 'https://www.vegvesen.no/trafikk/vaerveikamera/1229056?lat=60.3878&lng=5.96621&zoom=12';
+
 const CAMERAS = [
   {
     group: 'Eikedalen Skisenter',
@@ -20,6 +25,15 @@ const CAMERAS = [
     cams: [
       { title: 'Furedalen Alpin · Topp', src: 'https://www.youtube.com/embed/EjymYkpcQCs?autoplay=1&mute=1&playsinline=1' },
       { title: 'Furedalen Alpin · Bunn', src: 'https://www.youtube.com/embed/FALtJZa6cBw?autoplay=1&mute=1&playsinline=1' },
+    ],
+  },
+  {
+    group: 'Statens vegvesen · fv. 49 over Kvamskogen',
+    eyebrowClass: 'summer',
+    note: 'Vegkamera fra Statens vegvesen — se føret på vegen før du kjører opp.',
+    link: { href: ROAD_CAMERA_URL, label: 'Åpne vegkameraet hos Statens vegvesen →' },
+    cams: [
+      { title: 'Vegkamera på Kvamskogen', src: 'https://webkamera.atlas.vegvesen.no/public/kamera?id=1229056' },
     ],
   },
 ];
@@ -173,15 +187,22 @@ const Webkamera = () => {
         Webkamera på Kvamskogen
       </h1>
       <p className="lede" style={{marginBottom:24}}>
-        Se selv hvordan det ser ut oppe før du kjører. Her finner du tre fjellkameraer: utsikt mot Såta, oversikt over Kvamskogen i retning Steinskvanndalen og utsikt fra Møddalen oppover mot Såta. I tillegg viser vi direktestrømmer fra skisentrene i Eikedalen og Furedalen.
+        {LOCAL_CAMERAS_PAUSED
+          ? 'Se selv hvordan det ser ut oppe før du kjører: direktestrømmer fra skisentrene i Eikedalen og Furedalen, og vegkameraet til Statens vegvesen.'
+          : 'Se selv hvordan det ser ut oppe før du kjører. Her finner du tre fjellkameraer: utsikt mot Såta, oversikt over Kvamskogen i retning Steinskvanndalen og utsikt fra Møddalen oppover mot Såta. I tillegg viser vi direktestrømmer fra skisentrene i Eikedalen og Furedalen.'}
       </p>
+      {LOCAL_CAMERAS_PAUSED && (
+        <p className="wildlife-camera-notice wildlife-camera-notice--page" role="status" style={{marginBottom:24}}>
+          <strong>Våre egne fjellkameraer er midlertidig ute av drift.</strong> Vi har tekniske problemer med kameraene, men jobber med saken og håper å ha dem oppe igjen snart.
+        </p>
+      )}
       <p style={{marginBottom:40, fontSize:14}}>
         <Link to="/vaer" className="btn-ghost" style={{padding:0, fontSize:14, fontWeight:600}}>
           Se også værvarsel for Kvamskogen →
         </Link>
       </p>
 
-      <section className="wildlife-camera-section" aria-labelledby="viltkamera-title">
+      {!LOCAL_CAMERAS_PAUSED && <section className="wildlife-camera-section" aria-labelledby="viltkamera-title">
         <div className="eyebrow summer"><span className="dot"/>Fjellkamera · siste bilder</div>
         <h2 id="viltkamera-title">Akkurat nå på Kvamskogen.</h2>
         <p className="lede">
@@ -193,20 +214,25 @@ const Webkamera = () => {
         <div className="wildlife-camera-grid">
           {wildlifeCameras.map((camera) => <WildlifeCamera key={camera.id} camera={camera}/>) }
         </div>
-      </section>
+      </section>}
 
       {CAMERAS.map((g, gi) => (
         <div key={gi} style={{marginBottom: gi === CAMERAS.length - 1 ? 0 : 56}}>
           <div className={'eyebrow ' + g.eyebrowClass} style={{marginBottom:6}}><span className="dot"/>{g.group}</div>
           <p style={{margin:'0 0 20px', color:'var(--color-fg-muted)', fontSize:15, lineHeight:1.5}}>{g.note}</p>
-          <div style={{display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap:20}}>
+          <div style={{display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap:20, maxWidth: g.cams.length === 1 ? 'min(100%, 600px)' : undefined}}>
             {g.cams.map((c, i) => <CamFrame key={i} cam={c}/>) }
           </div>
+          {g.link && (
+            <p style={{marginTop:12, fontSize:14}}>
+              <a href={g.link.href} target="_blank" rel="noopener" className="btn-ghost" style={{padding:0, fontSize:14, fontWeight:600}}>{g.link.label}</a>
+            </p>
+          )}
         </div>
       ))}
 
       <p style={{marginTop:48, fontSize:13, color:'var(--color-fg-subtle)', lineHeight:1.6}}>
-        Direktekameraene er hostet av <a href="https://furedalen.no/webkamera-1.html" target="_blank" rel="noopener" style={{color:'var(--color-fg-muted)', textDecoration:'underline'}}>Furedalen Alpin</a> og <a href="https://www.eikedalen.no/web-kamera/" target="_blank" rel="noopener" style={{color:'var(--color-fg-muted)', textDecoration:'underline'}}>Eikedalen Skisenter</a>. Visitkvamskogen kontrollerer ikke strømmene — er noe nede, er det hos dem.
+        Direktekameraene er hostet av <a href="https://furedalen.no/webkamera-1.html" target="_blank" rel="noopener" style={{color:'var(--color-fg-muted)', textDecoration:'underline'}}>Furedalen Alpin</a> og <a href="https://www.eikedalen.no/web-kamera/" target="_blank" rel="noopener" style={{color:'var(--color-fg-muted)', textDecoration:'underline'}}>Eikedalen Skisenter</a>, vegkameraet av <a href={ROAD_CAMERA_URL} target="_blank" rel="noopener" style={{color:'var(--color-fg-muted)', textDecoration:'underline'}}>Statens vegvesen</a>. Visitkvamskogen kontrollerer ikke strømmene — er noe nede, er det hos dem.
       </p>
     </div>
   </section>
