@@ -5,6 +5,7 @@
   --ok:#1f8a4c; --ok-soft:#e3f5ea; --warn:#b7791f; --warn-soft:#fdf3dc; --google:#7a52c7; --wn:#0d8a7e;
   --sun:#f4b400; --cloud:#c3ccd6; --cloud-dark:#8f9aa6; --moon:#9fb3d1;
   --obs:#1f3b57; --past:#f3f5f8; --nowline:#d64545;
+  --snow:#1f6fd1; --sleet:#d99a0b; --rainc:#d6453d; --snow-ghost:#e8f1fd;
 }.vd{color:var(--ink);font-size:15px;line-height:1.45}.vd *{box-sizing:border-box}.vd .wrap{margin:0 auto}.vd .card{background:var(--card);border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 1px 2px rgba(20,40,60,.06)}.vd h2{font-family:inherit;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:600}.vd .muted{color:var(--muted)}.vd .small{font-size:12.5px}
 /* Topp */
 .vd .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 14px;flex-wrap:wrap}.vd .place{font-size:26px;font-weight:700;margin:0}.vd .pills{display:flex;gap:6px}.vd .pill{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}.vd .pill.on{background:var(--ink);color:var(--card);border-color:var(--ink)}.vd .draft{font-size:12px;color:var(--muted)}.vd /* Nå + svar */
@@ -28,3 +29,37 @@ button.pill{font:inherit;font-size:13px}.vd .pill.sok{border-color:var(--ok);col
 .vd .top{justify-content:flex-end}
 .vd .pills{flex-wrap:wrap}
 .vd .card,.vd .ddetail,.vd [data-day]{scroll-margin-top:84px}
+
+/* Snø, sludd og regn i egne farger: snø er gull for skiføret, regn ødelegger. */
+.vd .f-sno{color:var(--snow);font-weight:700}.vd .f-sludd{color:var(--sleet);font-weight:700}.vd .f-regn{color:var(--rainc);font-weight:700}
+.vd .fase span+span{margin-left:6px}
+.vd .rain-tot .rb.rb-sno{background:var(--snow);border-radius:0}.vd .rain-tot .rb.rb-sludd{background:var(--sleet);border-radius:0}.vd .rain-tot .rb.rb-regn{background:var(--rainc);border-radius:0}
+.vd .rain-tot .note.fase{font-size:12px}
+.vd .dc-r{color:var(--ink)}
+.vd .snocard{background:linear-gradient(180deg,var(--snow-ghost),#fff 70%);border:1px solid #d5e5fa}
+.vd .snocard.darlig{background:linear-gradient(180deg,#fdecea,#fff 70%);border-color:#f5c9c5}
+.vd .snocard.usikker{background:linear-gradient(180deg,var(--warn-soft),#fff 70%);border-color:#f1dfb5}
+.vd .sno-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.vd .sno-head h2{margin-bottom:6px}
+.vd .sno-dom{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--snow)}
+.vd .snocard.darlig .sno-dom{color:var(--rainc)}.vd .snocard.usikker .sno-dom{color:var(--sleet)}.vd .snocard.tort .sno-dom{color:var(--muted)}
+.vd .sno-sum{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:4px 0 2px}
+.vd .sno-big{font-size:40px;font-weight:700;color:var(--snow);letter-spacing:-.02em;line-height:1.1}
+.vd .sno-big small{font-size:16px;font-weight:600}
+.vd .sno-big.zero{font-size:26px;color:var(--muted)}
+.vd .sno-sub{color:var(--muted);font-size:14px}
+.vd .sno-txt{margin:6px 0 0;max-width:62ch}
+.vd .sno-links{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.vd .sno-links a{color:var(--snow);text-decoration:none}.vd .sno-links a:hover{text-decoration:underline}
+.vd .sb-scroll{overflow-x:auto;margin-top:14px;padding-bottom:4px}
+.vd .sb{display:flex;gap:6px;min-width:max-content}
+.vd .sb-col{flex:1 0 52px;display:flex;flex-direction:column;align-items:center;cursor:pointer;border-radius:10px;padding:6px 2px}
+.vd .sb-col:hover,.vd .sb-col:focus-visible{background:rgba(31,111,209,.07);outline:none}
+.vd .sb-col.wn{opacity:.6}
+.vd .sb-val{height:22px;font-size:15px;color:var(--snow);white-space:nowrap}.vd .sb-val small{font-size:10.5px;margin-left:1px;font-weight:600}.vd .sb-0{color:var(--line)}
+.vd .sb-bar{width:26px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--line)}
+.vd .sb-seg{display:block;width:100%}.vd .sb-seg:first-child{border-radius:4px 4px 0 0}
+.vd .sb-sno{background:var(--snow)}.vd .sb-sludd{background:var(--sleet)}.vd .sb-regn{background:var(--rainc)}
+.vd .sb-day{font-size:12.5px;font-weight:600;margin-top:5px}.vd .sb-t{font-size:12px}
+@media (max-width:760px){.vd .sno-big{font-size:32px}.vd .sno-links{flex-direction:row;gap:14px}.vd .sb-col{flex-basis:44px}}
+.vd .rain-tot .v{color:var(--ink)}

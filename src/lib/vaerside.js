@@ -23,6 +23,9 @@ const markup = (API) => `<div class="wrap">
 
   <div class="card error" id="error" hidden></div>
 
+  <!-- 0. Snø først: på Kvamskogen er det snøen folk lurer på om vinteren -->
+  <section class="card snocard" id="snoCard" hidden></section>
+
   <!-- 1. Svarene først -->
   <section class="card" id="heroCard">
     <div class="vd-hero">
@@ -162,8 +165,8 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     sun:(x,y,r)=>{let s='';for(let i=0;i<8;i++){const a=i*Math.PI/4,x1=x+Math.cos(a)*(r+4),y1=y+Math.sin(a)*(r+4),x2=x+Math.cos(a)*(r+9),y2=y+Math.sin(a)*(r+9);s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--sun)" stroke-width="3.2" stroke-linecap="round"/>`}return s+`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--sun)"/>`},
     moon:(x,y,r)=>`<path d="M${x+r*.2},${y-r} A${r},${r} 0 1 0 ${x+r},${y+r*.35} A${r*.8},${r*.8} 0 0 1 ${x+r*.2},${y-r} Z" fill="var(--moon)"/>`,
     cloud:(dx=0,dy=0,s=1,dark=false)=>`<g transform="translate(${dx} ${dy}) scale(${s})"><path d="M16,48 H46 A10,10 0 0 0 46,28 A14,14 0 0 0 20,26 A11,11 0 0 0 16,48 Z" fill="var(${dark?'--cloud-dark':'--cloud'})"/></g>`,
-    drop:x=>`<line x1="${x+3}" y1="51" x2="${x-1}" y2="61" stroke="var(--blue)" stroke-width="3.2" stroke-linecap="round"/>`,
-    flake:x=>`<g stroke="var(--blue)" stroke-width="2.2" stroke-linecap="round"><line x1="${x-4}" y1="56" x2="${x+4}" y2="56"/><line x1="${x-2}" y1="52.5" x2="${x+2}" y2="59.5"/><line x1="${x+2}" y1="52.5" x2="${x-2}" y2="59.5"/></g>`,
+    drop:(x,c='var(--rainc)')=>`<line x1="${x+3}" y1="51" x2="${x-1}" y2="61" stroke="${c}" stroke-width="3.4" stroke-linecap="round"/>`,
+    flake:(x,c='var(--snow)')=>`<g stroke="${c}" stroke-width="2.4" stroke-linecap="round"><line x1="${x-5}" y1="56" x2="${x+5}" y2="56"/><line x1="${x-2.5}" y1="51.7" x2="${x+2.5}" y2="60.3"/><line x1="${x+2.5}" y1="51.7" x2="${x-2.5}" y2="60.3"/></g>`,
     bolt:()=>`<path d="M36 40 L28 54 H34 L30 63 L42 48 H35 L39 40 Z" fill="var(--sun)"/>`,
     fog:()=>[40,47,54].map((y,i)=>`<line x1="${10+i*3}" y1="${y}" x2="${54-i*3}" y2="${y}" stroke="var(--cloud-dark)" stroke-width="3.5" stroke-linecap="round"/>`).join('')
   };
@@ -181,7 +184,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
       const heavy=base.startsWith('heavy'), light=base.startsWith('light');
       const n = heavy?3:light?1:2, xs = n===1?[31]:n===2?[25,37]:[20,31,42];
       const kind = base.includes('sleet')?'sleet':base.includes('snow')?'snow':'rain';
-      const marks = xs.map((x,i)=> kind==='snow'?P.flake(x):kind==='sleet'?(i%2?P.flake(x):P.drop(x)):P.drop(x)).join('');
+      const marks = xs.map((x,i)=> kind==='snow'?P.flake(x):kind==='sleet'?(i%2?P.flake(x,'var(--sleet)'):P.drop(x,'var(--sleet)')):P.drop(x)).join('');
       const showers = base.includes('showers');
       s = (showers ? cel(20,16,9)+P.cloud(4,-2,.9,heavy) : P.cloud(0,-4,1,heavy)) + (base.includes('thunder')?P.bolt():marks);
     }
@@ -198,6 +201,84 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
   const $=id=>root.querySelector('#'+id);
   const DAYS_SHORT=['søn.','man.','tir.','ons.','tor.','fre.','lør.'];
   let DATA=null;
+
+  /* ---------- Snø, sludd eller regn ---------- */
+  // For skiføret er det fasen som teller: snø bygger, regn ødelegger, rundt null er det usikkert.
+  // Yr sitt symbol tar hensyn til høyden, så det går foran temperaturen når det finnes.
+  const FASE={sno:{c:'var(--snow)',navn:'Snø'},sludd:{c:'var(--sleet)',navn:'Sludd / usikkert'},regn:{c:'var(--rainc)',navn:'Regn'}};
+  function fase(symbol,temp){
+    const s=String(symbol||'');
+    if(s.includes('sleet')) return 'sludd';
+    if(s.includes('snow')) return temp!=null&&temp>2?'sludd':'sno';
+    if(s.includes('rain')) return temp!=null&&temp<=0.5?'sludd':'regn';
+    if(temp==null) return 'regn';
+    return temp<=0?'sno':temp<=1.5?'sludd':'regn';
+  }
+  const hourFase=h=>fase(h.past?null:h.symbol,h.past?h.obs_temp:h.temp);
+  function dagFordeling(d){
+    const out={sno:0,sludd:0,regn:0};
+    const mid=d.tmin!=null&&d.tmax!=null?(d.tmin+d.tmax)/2:null;
+    let sum=0;
+    (d.periods||[]).forEach(p=>{ const r=Number(p.rain)||0; if(r<=0) return;
+      out[fase(p.symbol,p.temp!=null?p.temp:mid)]+=r; sum+=r; });
+    // Målt nedbør tidligere i dag ligger bare i dagssummen.
+    const rest=(Number(d.rain)||0)-sum;
+    if(rest>=.1) out[fase(null,mid)]+=rest;
+    return out;
+  }
+  // Tommelfingerregel: 1 mm nedbør gir om lag 1 cm nysnø.
+  const cm=v=>Math.round(v);
+  function faseTekst(f,kort=false){
+    const deler=[];
+    if(f.sno>=.5) deler.push(`<span class="f-sno">❄ ${cm(f.sno)} cm</span>`);
+    if(f.sludd>=.2) deler.push(`<span class="f-sludd">${kort?'':'sludd '}${fmt1(f.sludd)} mm</span>`);
+    if(f.regn>=.2) deler.push(`<span class="f-regn">${kort?'':'regn '}${fmt1(f.regn)} mm</span>`);
+    return deler.join(' ');
+  }
+
+  function renderSno(){
+    const card=$('snoCard');
+    const D=(DATA.days||[]).filter(d=>d.tmin!=null);
+    if(!D.length){card.hidden=true;return}
+    const F=D.map(dagFordeling);
+    const uke=F.slice(0,7).reduce((a,f)=>({sno:a.sno+f.sno,sludd:a.sludd+f.sludd,regn:a.regn+f.regn}),{sno:0,sludd:0,regn:0});
+    const maks=Math.max(4,...F.map(f=>f.sno+f.sludd+f.regn));
+    const beste=F.slice(0,7).reduce((b,f,i)=>f.sno>(b?F[b.i].sno:0)?{i}:b,null);
+    const forsteRegn=F.slice(0,7).findIndex(f=>f.regn>=2);
+    let dom, cls;
+    if(uke.sno>=5&&uke.regn<uke.sno/3){cls='bra';dom='Snø i varselet';}
+    else if(uke.regn>=Math.max(3,uke.sno)){cls='darlig';dom='Regn i varselet';}
+    else if(uke.sno+uke.sludd+uke.regn<1){cls='tort';dom='Lite nedbør i varselet';}
+    else {cls='usikker';dom='Usikkert rundt null';}
+    const linjer=[];
+    if(beste&&F[beste.i].sno>=1) linjer.push(`Mest snø ${D[beste.i].label.toLowerCase()==='i dag'?'i dag':D[beste.i].label.toLowerCase()}: om lag <b>${cm(F[beste.i].sno)} cm</b>.`);
+    if(forsteRegn>=0) linjer.push(`Regn ${D[forsteRegn].label.toLowerCase()==='i dag'?'i dag':D[forsteRegn].label.toLowerCase()} kan ta noe av snøen (${fmt1(F[forsteRegn].regn)} mm).`);
+    if(uke.sludd>=1) linjer.push(`${fmt1(uke.sludd)} mm faller rundt nullgrensen og kan bli både snø og regn.`);
+    if(!linjer.length) linjer.push('Ingen nevneverdig nedbør de neste dagene.');
+    const H=96;
+    const kol=D.map((d,i)=>{const f=F[i], wn=d.source==='weathernext';
+      const seg=(v,k)=>v>0?`<span class="sb-seg sb-${k}" style="height:${Math.max(v>=.2?3:0,v/maks*H)}px" title="${FASE[k].navn}: ${fmt1(v)} mm"></span>`:'';
+      const dt=new Date(d.date+'T12:00:00');
+      const kort=DAYS_SHORT[dt.getDay()].replace('.',''), navn=d.label==='I dag'?'I dag':kort[0].toUpperCase()+kort.slice(1);
+      return `<div class="sb-col${wn?' wn':''}" data-goto="${d.date}" role="button" tabindex="0" title="${d.label}${wn?' (WeatherNext, usikkert)':''}">
+        <div class="sb-val">${f.sno>=.5?`<b>${cm(f.sno)}</b><small>cm</small>`:f.regn>=.5?`<b class="f-regn">${fmt(Math.round(f.regn*10)/10)}</b><small>mm</small>`:f.sludd>=.5?`<b class="f-sludd">${fmt(Math.round(f.sludd*10)/10)}</b><small>mm</small>`:'<span class="sb-0">–</span>'}</div>
+        <div class="sb-bar" style="height:${H}px">${seg(f.regn,'regn')}${seg(f.sludd,'sludd')}${seg(f.sno,'sno')}</div>
+        <div class="sb-day">${navn}</div><div class="sb-t"><span style="color:${tcol(d.tmax)}">${d.tmax}°</span></div></div>`}).join('');
+    card.className=`card snocard ${cls}`;
+    card.innerHTML=`<div class="sno-top">
+        <div class="sno-head"><h2>Snø og føre de neste dagene</h2>
+          <div class="sno-dom">${dom}</div>
+          <div class="sno-sum">${uke.sno>=.5?`<span class="sno-big">❄ ${cm(uke.sno)}<small> cm nysnø</small></span>`:'<span class="sno-big zero">Ingen nysnø</span>'}<span class="sno-sub">neste 7 døgn${uke.regn>=.2?` · <span class="f-regn">${fmt1(uke.regn)} mm regn</span>`:''}${uke.sludd>=.2?` · <span class="f-sludd">${fmt1(uke.sludd)} mm usikkert</span>`:''}</span></div>
+          <p class="sno-txt">${linjer.join(' ')}</p>
+        </div>
+        <div class="sno-links"><a href="/snovarsel">Snødybde og snøvarsel ›</a><a href="/loype">Er løypene kjørt? ›</a></div>
+      </div>
+      <div class="sb-scroll"><div class="sb">${kol}</div></div>
+      <div class="legend"><span><i style="background:var(--snow)"></i>Snø (1 mm ≈ 1 cm)</span><span><i style="background:var(--sleet)"></i>Sludd / rundt null</span><span><i style="background:var(--rainc)"></i>Regn</span><span class="muted">Nysnø er anslått fra nedbør og temperatur. Våt snø blir mindre, tørr snø mer.</span></div>`;
+    card.hidden=false;
+    card.querySelectorAll('[data-goto]').forEach(el=>{const go=()=>{OPEN_DAY=null;toggleDay(el.dataset.goto)};
+      el.addEventListener('click',go); el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+  }
 
   function umbrella(open){
     return open
@@ -395,20 +476,22 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
           if(h.obs_rain>0) s+=`<rect x="${x}" y="${rb-hh(h.obs_rain)}" width="${bw}" height="${hh(h.obs_rain)}" rx="2" fill="var(--obs)"/>`;
           if(h.ref_rain>0) s+=`<rect x="${x+1}" y="${rb-hh(h.ref_rain)}" width="${bw-2}" height="${hh(h.ref_rain)}" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-dasharray="3 2"/>`;
         }else{
-          if(h.rain_max>0) s+=`<rect x="${x}" y="${rb-hh(h.rain_max)}" width="${bw}" height="${hh(h.rain_max)}" rx="2" fill="var(--blue-soft)"/>`;
-          if(h.rain>0) s+=`<rect x="${x}" y="${rb-hh(h.rain)}" width="${bw}" height="${hh(h.rain)}" rx="2" fill="var(--blue)"/>`;
+          const fc=FASE[hourFase(h)].c;
+          if(h.rain_max>0) s+=`<rect x="${x}" y="${rb-hh(h.rain_max)}" width="${bw}" height="${hh(h.rain_max)}" rx="2" fill="${fc}" fill-opacity=".22"/>`;
+          if(h.rain>0) s+=`<rect x="${x}" y="${rb-hh(h.rain)}" width="${bw}" height="${hh(h.rain)}" rx="2" fill="${fc}"/>`;
         }
         if(showG&&h.g_rain>0){const gw=Math.max(2,bw*.35);s+=`<rect x="${cx(i)-gw/2}" y="${rb-hh(h.g_rain)}" width="${gw}" height="${hh(h.g_rain)}" fill="none" stroke="var(--google)" stroke-width="1.6"/>`}
         if(showG&&h.disagree) s+=`<circle cx="${cx(i)}" cy="${r0-4}" r="3.5" fill="var(--warn)"><title>Yr og Google er uenige denne timen</title></circle>`;
         if(step===1){
           const r=rainOf(h);
-          if(r!=null&&r>=.1) s+=`<text x="${cx(i)}" y="${mmY}" text-anchor="middle" font-size="11" font-weight="600" fill="${h.past?'var(--obs)':'var(--blue)'}">${fmt(r)}</text>`;
+          if(r!=null&&r>=.1) s+=`<text x="${cx(i)}" y="${mmY}" text-anchor="middle" font-size="11" font-weight="600" fill="${h.past?'var(--obs)':FASE[hourFase(h)].c}">${fmt(r)}</text>`;
           if(showG&&h.g_rain!=null&&h.g_rain>=.02) s+=`<text x="${cx(i)}" y="${gY}" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--google)">${fmtSmall(h.g_rain)}</text>`;
           if(!h.past&&h.pop!=null&&h.pop>=10) s+=`<text x="${cx(i)}" y="${popY}" text-anchor="middle" font-size="11" fill="var(--muted)">${Math.round(h.pop)}%</text>`;
         }
       });
       if(step>1) labeled.forEach((b,k)=>{ const e=k+1<labeled.length?labeled[k+1]:n, blk=H.slice(b,e), tot=blk.reduce((a,h)=>a+(rainOf(h)||0),0);
-        if(tot>=.1) s+=`<text x="${(cx(b)+cx(e-1))/2}" y="${mmY}" text-anchor="middle" font-size="11" font-weight="600" fill="${blk[0].past?'var(--obs)':'var(--blue)'}">${fmt(tot)}</text>`;});
+        if(tot>=.1){ const fs={sno:0,sludd:0,regn:0}; blk.forEach(h=>{fs[hourFase(h)]+=rainOf(h)||0}); const dom=Object.keys(fs).sort((a,b)=>fs[b]-fs[a])[0];
+          s+=`<text x="${(cx(b)+cx(e-1))/2}" y="${mmY}" text-anchor="middle" font-size="11" font-weight="600" fill="${blk[0].past?'var(--obs)':FASE[dom].c}">${fmt(tot)}</text>`;}});
     }
     labeled.forEach(i=>{ const h=H[i], x=cx(i), w=h.past?h.obs_wind:h.wind; if(w==null) return;
       s+=(h.past||h.wind_dir==null?'':`<g transform="translate(${x-9} ${wY-5}) rotate(${h.wind_dir+180} 0 0)"><path d="M0 -5 L3.5 4 L0 2 L-3.5 4 Z" fill="var(--muted)"/></g>`)
@@ -421,7 +504,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     const it=(style,txt)=>`<span><i style="${style}"></i>${txt}</span>`;
     let s='';
     if(o.hasPast) s+=it('background:var(--obs)','Målt')+it('border:2px dashed var(--blue);background:none','Yr varslet ved midnatt');
-    if(!o.dry) s+=it('background:var(--blue)','Yr')+it('background:var(--blue-soft)','Kan bli opptil');
+    if(!o.dry) s+=it('background:var(--snow)','Snø')+it('background:var(--sleet)','Sludd / rundt null')+it('background:var(--rainc)','Regn')+it('background:color-mix(in srgb,var(--snow) 22%,transparent)','Kan bli opptil');
     if(o.showG) s+=it('border:2px solid var(--google);background:none','Google')+it('background:var(--warn);border-radius:50%;width:8px;height:8px','Uenige');
     if(o.est) s+=it('background:repeating-linear-gradient(135deg,var(--line) 0 2px,transparent 2px 5px);border:1px solid var(--line)','Fordelt etter Google sin timeprofil');
     return s;
@@ -432,7 +515,8 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     strip.style.width=Wc+'px'; strip.innerHTML=r.svg;
     $('stripTitle').textContent=H.length>24?'I dag og i natt':'I dag';
     const future=H.filter(h=>!h.past), yr=future.reduce((a,h)=>a+(h.rain||0),0), g=future.reduce((a,h)=>a+(h.g_rain||0),0);
-    const rest=r.dry?'Ingen nedbør ventet resten av døgnet.':`Resten av døgnet: <b class="yrc">Yr ${fmt1(yr)} mm</b>${showG?` · <b class="gc">Google ${fmt1(g)} mm</b>`:''}.`;
+    const fs={sno:0,sludd:0,regn:0}; future.forEach(h=>{fs[hourFase(h)]+=h.rain||0});
+    const rest=r.dry?'Ingen nedbør ventet resten av døgnet.':`Resten av døgnet: <b class="yrc">Yr ${fmt1(yr)} mm</b> <span class="fase">${faseTekst(fs)}</span>${showG?` · <b class="gc">Google ${fmt1(g)} mm</b>`:''}.`;
     $('stripSum').innerHTML=(DATA.today_score?`<div class="score">${DATA.today_score.text}</div>`:'')+rest;
     $('stripLegend').innerHTML=legendHTML({...r,showG});
   }
@@ -507,7 +591,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
       let s=`<div class="dc-hdr"><span>Natt</span><span>Morg.</span><span>Ettm.</span><span>Kveld</span></div>`;
       D.forEach(d=>{
         const wind=d.wind_max==null?'':`${d.wind_max}${d.gust_max!=null&&d.gust_max>d.wind_max?` (${d.gust_max})`:''} m/s`;
-        const rain=d.rain>=.1?`${fmt1(d.rain)} mm${d.observed?` <span class="muted">(${fmt1(d.observed)} målt)</span>`:''}`:'';
+        const rain=d.rain>=.1?`${faseTekst(dagFordeling(d))||`${fmt1(d.rain)} mm`}${d.observed?` <span class="muted">(${fmt1(d.observed)} mm målt)</span>`:''}`:'';
         const g=d.g_rain!=null&&(d.g_rain>=.1||d.rain>=.1)?`<div class="dc-g">Google ${fmt1(d.g_rain)} mm</div>`:'';
         const wn=d.source==='weathernext';
         s+=`<div class="dc${OPEN_DAY===d.date?' open':''}${wn?' wn':''}" data-day="${d.date}" role="button" tabindex="0" aria-expanded="${OPEN_DAY===d.date}">
@@ -515,7 +599,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
           <div class="dc-t"><span style="color:${tcol(d.tmax)}">${d.tmax}°</span><span class="sl">/</span><span style="color:${tcol(d.tmin)}">${d.tmin}°</span></div>
           ${wn&&d.lo!=null?`<div class="dc-w" style="color:var(--wn)">80 %: ${d.lo}–${d.hi}°</div>`:''}
           ${rain?`<div class="dc-r">${rain}</div>`:''}${g}<div class="dc-w">${wind}</div></div>
-          <div class="dc-i">${d.periods.map(p=>`<div class="dc-p">${p.symbol?icon(p.symbol,44):'<span class="dash">–</span>'}<small>${p.symbol&&p.rain>=.1?fmt(p.rain):''}</small></div>`).join('')}</div></div>
+          <div class="dc-i">${d.periods.map(p=>`<div class="dc-p">${p.symbol?icon(p.symbol,44):'<span class="dash">–</span>'}<small style="color:${FASE[fase(p.symbol,p.temp)].c}">${p.symbol&&p.rain>=.1?fmt(p.rain):''}</small></div>`).join('')}</div></div>
           <div class="dc-more">${OPEN_DAY===d.date?'Skjul detaljer':'Vis detaljer'} ${chev(d)}</div>
           ${OPEN_DAY===d.date?dayDetail(d):''}</div>`;
       });
@@ -524,18 +608,21 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
       box.className='days';
       const lo=Math.min(...D.map(d=>d.tmin)), hi=Math.max(...D.map(d=>d.tmax)), span=Math.max(1,hi-lo);
       const rmax=Math.max(1,...D.map(d=>Math.max(d.rain,d.g_rain||0)));
-      let s=`<div class="hdr"></div><div class="hdr">Natt</div><div class="hdr">Morg.</div><div class="hdr">Ettm.</div><div class="hdr">Kveld</div><div class="hdr">Temp.</div><div class="hdr rain-h">Nedbør (mm)</div>`;
+      let s=`<div class="hdr"></div><div class="hdr">Natt</div><div class="hdr">Morg.</div><div class="hdr">Ettm.</div><div class="hdr">Kveld</div><div class="hdr">Temp.</div><div class="hdr rain-h">Nedbør: snø, sludd, regn (mm)</div>`;
       D.forEach(d=>{
         const open=OPEN_DAY===d.date, wn=d.source==='weathernext';
         s+=`<div class="drow${open?' open':''}${wn?' wn':''}" data-day="${d.date}" role="button" tabindex="0" aria-expanded="${open}"${wn?' title="Yr varsler ikke så langt frem. Tallene er fra WeatherNext og er usikre."':''}>`;
         s+=`<div class="cell dname">${d.label}${wn?'<span class="wn-tag">WeatherNext</span>':''}<span>${chev(d)} ${dayDate(d)}${d.wind_max!=null?` · ${d.wind_max} m/s`:''}</span></div>`;
         d.periods.forEach(p=>{
-          if(p.symbol) s+=`<div class="cell per">${icon(p.symbol,58)}<small>${p.rain>=.1?fmt(p.rain):''}</small></div>`;
+          if(p.symbol) s+=`<div class="cell per">${icon(p.symbol,58)}<small style="color:${FASE[fase(p.symbol,p.temp)].c}">${p.rain>=.1?fmt(p.rain):''}</small></div>`;
           else s+=`<div class="cell per past"><span class="dash">–</span></div>`;
         });
         const l=(d.tmin-lo)/span*100, w=(d.tmax-d.tmin)/span*100;
         s+=`<div class="cell"><div class="range"><span class="lo">${d.tmin}°</span><span class="track"><span class="fill" style="left:${l}%;width:${Math.max(w,3)}%"></span></span><span class="hi">${d.tmax}°</span>${wn&&d.lo!=null?`<span class="spenn">${d.lo}–${d.hi}°</span>`:''}</div></div>`;
-        let r=`<span class="track2">${d.rain>0?`<span class="rb${wn?' wn':''}" style="width:${Math.max(2,d.rain/rmax*100)}%"></span>`:''}</span><span class="v${d.rain>0?'':' dry'}">${d.rain>0?fmt1(d.rain):'0'}</span>`;
+        const fd=dagFordeling(d);
+        let left=0; const segs=['sno','sludd','regn'].map(k=>{const v=fd[k]; if(v<=0) return ''; const w=v/rmax*100, x=left; left+=w; return `<span class="rb rb-${k}${wn?' wn':''}" style="left:${x}%;width:${Math.max(1.5,w)}%"></span>`}).join('');
+        let r=`<span class="track2">${segs}</span><span class="v${d.rain>0?'':' dry'}">${d.rain>0?fmt1(d.rain):'0'}</span>`;
+        if(d.rain>=.1) r+=`<span class="note fase">${faseTekst(fd)}</span>`;
         if(d.g_rain!=null) r+=`<span class="track2 g">${d.g_rain>0?`<span class="rb g" style="width:${Math.max(2,d.g_rain/rmax*100)}%"></span>`:''}</span><span class="v g">${fmt1(d.g_rain)}</span>`;
         if(d.observed) r+=`<span class="note">Inkludert ${fmt1(d.observed)} mm målt i natt</span>`;
         s+=`<div class="cell"><div class="rain-tot">${r}</div></div></div>`;
@@ -723,7 +810,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
       const t=new Date(d.generated_at);
       $('updated').textContent=`Oppdatert ${t.toLocaleTimeString('nb-NO',{hour:'2-digit',minute:'2-digit'})}`;
       $('gToggle').hidden=!d.google_available;
-      renderNow(d); renderNowcast(d); renderAnswers(d); drawStrip(); renderDays(); renderTrust(d);
+      renderSno(); renderNow(d); renderNowcast(d); renderAnswers(d); drawStrip(); renderDays(); renderTrust(d);
       if($('radar').classList.contains('open')) renderNcTable(d);
       if(!$('sokCard').hidden) ensureSeries().then(renderSok).catch(()=>{});
     }catch(e){
