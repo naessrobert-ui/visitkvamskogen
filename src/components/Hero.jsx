@@ -28,6 +28,12 @@ const HEADLINES = {
   autumn: { eyebrow: 'Høst på Kvamskogen', title: 'Klar luft og rolig\nvann i Kjelen.', lede: 'Mose, lyng og de første rim­morgenene. Sopp i skogen, og kvelder som blir mørke nok til å se stjerner.' },
 };
 
+// Midlertidig: føremeldingen tar over hero til etter helgen, deretter kommer medlemskampanjen tilbake.
+const SNOW_TAKEOVER_UNTIL = new Date('2026-12-15T00:00:00+01:00');
+export const snowTakeoverActive = (now = new Date()) => now < SNOW_TAKEOVER_UNTIL;
+const SNOW_IMAGE = '/assets/photos/winter/kvamskogen-sol-desember-2026';
+const SNOW_STORY = '/aktuelt/sak/hvitt-men-for-lite-sno-desember-2026';
+
 const Hero = ({ season, weather }) => {
   const now = new Date();
   const seasonKey = HEADLINES[season] ? season : seasonFor(now);
@@ -35,10 +41,15 @@ const Hero = ({ season, weather }) => {
   const h = seasonKey === 'summer' && mood ? SUMMER_VARIANTS[mood] : HEADLINES[seasonKey];
 
   const [pick] = useState(() => pickHeroImage(now));
-  const src = heroSources(pick);
+  const snow = snowTakeoverActive(now);
+  const src = snow ? { avif: `${SNOW_IMAGE}.avif`, webp: `${SNOW_IMAGE}.webp` } : heroSources(pick);
 
   const campaignActive = now < new Date('2027-01-01T00:00:00+01:00');
-  const headline = campaignActive ? {
+  const headline = snow ? {
+    eyebrow: 'Føremelding · Kvamskogen',
+    title: 'Hvitt og fint.\nMen for lite snø til løypene.',
+    lede: 'Det blir nok ikke løypekjøring i dag eller i morgen. Mye snø er ventet utover søndagen, men regn kan ta mye av det mandag.',
+  } : campaignActive ? {
     eyebrow: 'Medlemskampanje · Kvamskogen Vel',
     title: 'Bli medlem for 99 kroner.\nStøtt ny bro ved Jonshøgdi.',
     lede: 'Medlemskapet gjelder ut 2026. Hele beløpet vi får inn gjennom kampanjen, går uavkortet til den nye broen.',
@@ -54,6 +65,7 @@ const Hero = ({ season, weather }) => {
             src={src.webp}
             alt=""
             decoding="async"
+            style={snow ? { objectPosition: 'center 55%' } : undefined}
           />
         </picture>
       </div>
@@ -62,14 +74,22 @@ const Hero = ({ season, weather }) => {
         <h1>{lines.map((l,i)=> <Fragment key={i}>{l}{i<lines.length-1 && <br/>}</Fragment>)}</h1>
         <p className="lede">{headline.lede}</p>
         <div className="hero-actions">
-          {campaignActive ? (
+          {snow ? (
+            <>
+              <Link className="btn btn-primary" to={SNOW_STORY}>Les saken</Link>
+              <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
+              <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>
+            </>
+          ) : campaignActive ? (
             <>
               <Link className="btn btn-primary" to="/bli-medlem">Meld deg inn for 99 kr</Link>
               <Link className="btn-ghost on-dark" to="/aktuelt/sak/medlemskap-99-kroner-bro-jonshogdi-2026">Les om kampanjen →</Link>
             </>
           ) : null}
-          <Link className={campaignActive ? 'btn-ghost on-dark' : 'btn btn-primary'} to="/turforslag">Se turforslag</Link>
-          <Link className="btn-ghost on-dark" to="/vaer">Vær og føreforhold →</Link>
+          {!snow && <>
+            <Link className={campaignActive ? 'btn-ghost on-dark' : 'btn btn-primary'} to="/turforslag">Se turforslag</Link>
+            <Link className="btn-ghost on-dark" to="/vaer">Vær og føreforhold →</Link>
+          </>}
         </div>
       </div>
     </section>
