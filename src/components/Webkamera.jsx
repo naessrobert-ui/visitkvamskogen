@@ -23,25 +23,39 @@ const CAMERAS = [
     eyebrowClass: 'winter',
     note: 'Direktestrømmer fra Furedalen — øvre og nedre del av anlegget.',
     cams: [
-      { title: 'Furedalen Alpin · Topp', src: 'https://www.youtube.com/embed/EjymYkpcQCs?autoplay=1&mute=1&playsinline=1' },
-      { title: 'Furedalen Alpin · Bunn', src: 'https://www.youtube.com/embed/FALtJZa6cBw?autoplay=1&mute=1&playsinline=1' },
+      { title: 'Furedalen Alpin · Topp', src: 'https://www.youtube.com/embed/wpTpGHFzB7s?autoplay=1&mute=1&playsinline=1' },
+      { title: 'Furedalen Alpin · Bunn', src: 'https://www.youtube.com/embed/nfmlMZvLWaE?autoplay=1&mute=1&playsinline=1' },
     ],
   },
   {
     group: 'Statens vegvesen · fv. 49 over Kvamskogen',
     eyebrowClass: 'summer',
-    note: 'Vegkamera fra Statens vegvesen — se føret på vegen før du kjører opp.',
-    link: { href: ROAD_CAMERA_URL, label: 'Åpne vegkameraet hos Statens vegvesen →' },
+    note: 'Vegkamera fra Statens vegvesen — se føret på vegen før du kjører opp. Bildene oppdateres automatisk.',
+    link: { href: ROAD_CAMERA_URL, label: 'Åpne vegkameraene hos Statens vegvesen →' },
     cams: [
-      { title: 'Vegkamera på Kvamskogen', src: 'https://webkamera.atlas.vegvesen.no/public/kamera?id=1229056' },
+      { title: 'Vegkamera · Jonshøgdi', image: 'https://kamera.atlas.vegvesen.no/api/images/1229056_1' },
+      { title: 'Vegkamera · Gullbotn', image: 'https://kamera.atlas.vegvesen.no/api/images/1229051_1' },
     ],
   },
 ];
 
+const RoadCamImage = ({ cam }) => {
+  const [stamp, setStamp] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = window.setInterval(() => setStamp(Date.now()), 5 * 60 * 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+  return (
+    <a href={ROAD_CAMERA_URL} target="_blank" rel="noopener" style={{position:'absolute', inset:0}}>
+      <img src={`${cam.image}?t=${stamp}`} alt={cam.title} loading="lazy" style={{width:'100%', height:'100%', objectFit:'cover'}}/>
+    </a>
+  );
+};
+
 const CamFrame = ({ cam }) => (
   <figure style={{margin:0}}>
     <div style={{position:'relative', width:'100%', aspectRatio:'16 / 9', background:'#000', borderRadius:8, overflow:'hidden'}}>
-      <iframe
+      {cam.image ? <RoadCamImage cam={cam}/> : <iframe
         src={cam.src}
         title={cam.title}
         loading="lazy"
@@ -49,7 +63,7 @@ const CamFrame = ({ cam }) => (
         allowFullScreen
         referrerPolicy="strict-origin-when-cross-origin"
         style={{position:'absolute', inset:0, width:'100%', height:'100%', border:0}}
-      />
+      />}
     </div>
     <figcaption style={{marginTop:8, fontSize:13, color:'var(--color-fg-muted)', letterSpacing:'0.01em'}}>{cam.title}</figcaption>
   </figure>
