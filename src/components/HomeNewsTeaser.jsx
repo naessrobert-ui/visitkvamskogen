@@ -4,7 +4,7 @@ import Link from './Link.jsx';
 import { SAK_PATH_PREFIX } from '../lib/aktueltFeed.js';
 
 // Styres med id slik at forsiden viser det redaksjonen velger, ikke bare nyeste sak.
-const TEASER_ID = 'strid-om-gangvei-kvamskogen-2026';
+const TEASER_ID = 'hvitt-men-for-lite-sno-desember-2026';
 
 const HomeNewsTeaser = () => {
   const story = EGNE_SAKER.find((item) => item.id === TEASER_ID);
