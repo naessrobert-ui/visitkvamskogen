@@ -21,10 +21,11 @@ const CAMERAS = [
   {
     group: 'Furedalen Alpin',
     eyebrowClass: 'winter',
-    note: 'Direktestrømmer fra Furedalen — øvre og nedre del av anlegget.',
+    note: 'Direktestrømmer og stillbilde fra Furedalen — øvre og nedre del av anlegget.',
     cams: [
       { title: 'Furedalen Alpin · Topp', src: 'https://www.youtube.com/embed/wpTpGHFzB7s?autoplay=1&mute=1&playsinline=1' },
       { title: 'Furedalen Alpin · Bunn', src: 'https://www.youtube.com/embed/nfmlMZvLWaE?autoplay=1&mute=1&playsinline=1' },
+      { title: 'Furedalen Alpin · Stillbilde bunn', image: 'https://furedalen-webcamera.no/bunn/bilde2.jpg', link: 'https://furedalen-webcamera.no/ny/webcam.html' },
     ],
   },
   {
@@ -33,29 +34,33 @@ const CAMERAS = [
     note: 'Vegkamera fra Statens vegvesen — se føret på vegen før du kjører opp. Bildene oppdateres automatisk.',
     link: { href: ROAD_CAMERA_URL, label: 'Åpne vegkameraene hos Statens vegvesen →' },
     cams: [
-      { title: 'Vegkamera · Jonshøgdi', image: 'https://kamera.atlas.vegvesen.no/api/images/1229056_1' },
-      { title: 'Vegkamera · Gullbotn', image: 'https://kamera.atlas.vegvesen.no/api/images/1229051_1' },
+      { title: 'Vegkamera · Jonshøgdi', image: 'https://kamera.atlas.vegvesen.no/api/images/1229056_1', link: ROAD_CAMERA_URL },
+      { title: 'Vegkamera · Gullbotn', image: 'https://kamera.atlas.vegvesen.no/api/images/1229051_1', link: ROAD_CAMERA_URL },
     ],
   },
 ];
 
-const RoadCamImage = ({ cam }) => {
+const StillCamImage = ({ cam, onFail }) => {
   const [stamp, setStamp] = useState(() => Date.now());
   useEffect(() => {
     const timer = window.setInterval(() => setStamp(Date.now()), 5 * 60 * 1000);
     return () => window.clearInterval(timer);
   }, []);
   return (
-    <a href={ROAD_CAMERA_URL} target="_blank" rel="noopener" style={{position:'absolute', inset:0}}>
-      <img src={`${cam.image}?t=${stamp}`} alt={cam.title} loading="lazy" style={{width:'100%', height:'100%', objectFit:'cover'}}/>
+    <a href={cam.link} target="_blank" rel="noopener" style={{position:'absolute', inset:0}}>
+      <img src={`${cam.image}?t=${stamp}`} alt={cam.title} loading="lazy" onError={onFail} style={{width:'100%', height:'100%', objectFit:'cover'}}/>
     </a>
   );
 };
 
-const CamFrame = ({ cam }) => (
+const CamFrame = ({ cam }) => {
+  // Kameraer som er nede hos eieren skjules i stedet for å vise et tomt felt.
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+  return (
   <figure style={{margin:0}}>
     <div style={{position:'relative', width:'100%', aspectRatio:'16 / 9', background:'#000', borderRadius:8, overflow:'hidden'}}>
-      {cam.image ? <RoadCamImage cam={cam}/> : <iframe
+      {cam.image ? <StillCamImage cam={cam} onFail={() => setFailed(true)}/> : <iframe
         src={cam.src}
         title={cam.title}
         loading="lazy"
@@ -67,7 +72,8 @@ const CamFrame = ({ cam }) => (
     </div>
     <figcaption style={{marginTop:8, fontSize:13, color:'var(--color-fg-muted)', letterSpacing:'0.01em'}}>{cam.title}</figcaption>
   </figure>
-);
+  );
+};
 
 const cameraPlaceholders = () => WILDLIFE_CAMERA_DEFINITIONS.map((camera) => ({
   ...camera,
