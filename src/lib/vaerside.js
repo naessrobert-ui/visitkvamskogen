@@ -201,6 +201,14 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
   const $=id=>root.querySelector('#'+id);
   const DAYS_SHORT=['søn.','man.','tir.','ons.','tor.','fre.','lør.'];
   let DATA=null;
+  let SNODYBDE=null;
+  // Snødybden kommer fra snøvarselet (Frost-måling og modell), som er tregt; snøkortet tegnes uten og fylles på.
+  function hentSnodybde(){
+    if(STED!=='kvamskogen') return;
+    fetch(`${API}/ver/api/snodybde/kvamskogen`,{signal:AbortSignal.timeout(45000)})
+      .then(r=>r.ok?r.json():null).then(d=>{ if(!alive||!d||d.error) return; SNODYBDE=d; if(DATA) renderSno(); })
+      .catch(()=>{});
+  }
 
   /* ---------- Snø, sludd eller regn ---------- */
   // For skiføret er det fasen som teller: snø bygger, regn ødelegger, rundt null er det usikkert.
@@ -236,6 +244,14 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     return deler.join(' ');
   }
 
+  function dybdeFor(dato){const d=SNODYBDE&&(SNODYBDE.dager||[]).find(x=>x.dato===dato); return d&&d.snodybde_cm!=null?Math.round(d.snodybde_cm):null}
+  function dybdeHTML(){
+    const s=SNODYBDE; if(!s) return '';
+    const nå=s.malt_cm!=null?s.malt_cm:s.start_cm; if(nå==null) return '';
+    const deler=[`<span class="dy-now"><b>${Math.round(nå)} cm</b> snødybde nå</span><span class="muted">${s.malt_cm!=null?`målt ved Kvamskogen${s.moh?`, ${Math.round(s.moh)} moh`:''}`:'anslått'}</span>`];
+    if(s.saata_cm!=null) deler.push(`<span class="dy-saata"><b>${s.saata_cm} cm</b> på Såta <span class="muted">(800 moh, seNorge)</span></span>`);
+    return `<div class="dybde">${deler.join('')}</div>`;
+  }
   function renderSno(){
     const card=$('snoCard');
     const D=(DATA.days||[]).filter(d=>d.tmin!=null);
@@ -263,18 +279,19 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
       return `<div class="sb-col${wn?' wn':''}" data-goto="${d.date}" role="button" tabindex="0" title="${d.label}${wn?' (WeatherNext, usikkert)':''}">
         <div class="sb-val">${f.sno>=.5?`<b>${cm(f.sno)}</b><small>cm</small>`:f.regn>=.5?`<b class="f-regn">${fmt(Math.round(f.regn*10)/10)}</b><small>mm</small>`:f.sludd>=.5?`<b class="f-sludd">${fmt(Math.round(f.sludd*10)/10)}</b><small>mm</small>`:'<span class="sb-0">–</span>'}</div>
         <div class="sb-bar" style="height:${H}px">${seg(f.regn,'regn')}${seg(f.sludd,'sludd')}${seg(f.sno,'sno')}</div>
-        <div class="sb-day">${navn}</div><div class="sb-t"><span style="color:${tcol(d.tmax)}">${d.tmax}°</span></div></div>`}).join('');
+        <div class="sb-day">${navn}</div><div class="sb-t"><span style="color:${tcol(d.tmax)}">${d.tmax}°</span></div>${SNODYBDE?`<div class="sb-dy" title="Anslått snødybde ved dagens slutt">${dybdeFor(d.date)!=null?dybdeFor(d.date)+' cm':''}</div>`:''}</div>`}).join('');
     card.className=`card snocard ${cls}`;
     card.innerHTML=`<div class="sno-top">
         <div class="sno-head"><h2>Snø og føre de neste dagene</h2>
           <div class="sno-dom">${dom}</div>
           <div class="sno-sum">${uke.sno>=.5?`<span class="sno-big">❄ ${cm(uke.sno)}<small> cm nysnø</small></span>`:'<span class="sno-big zero">Ingen nysnø</span>'}<span class="sno-sub">neste 7 døgn${uke.regn>=.2?` · <span class="f-regn">${fmt1(uke.regn)} mm regn</span>`:''}${uke.sludd>=.2?` · <span class="f-sludd">${fmt1(uke.sludd)} mm usikkert</span>`:''}</span></div>
+          ${dybdeHTML()}
           <p class="sno-txt">${linjer.join(' ')}</p>
         </div>
         <div class="sno-links"><a href="/snovarsel">Snødybde og snøvarsel ›</a><a href="/loype">Er løypene kjørt? ›</a></div>
       </div>
       <div class="sb-scroll"><div class="sb">${kol}</div></div>
-      <div class="legend"><span><i style="background:var(--snow)"></i>Snø (1 mm ≈ 1 cm)</span><span><i style="background:var(--sleet)"></i>Sludd / rundt null</span><span><i style="background:var(--rainc)"></i>Regn</span><span class="muted">Nysnø er anslått fra nedbør og temperatur. Våt snø blir mindre, tørr snø mer.</span></div>`;
+      <div class="legend"><span><i style="background:var(--snow)"></i>Snø (1 mm ≈ 1 cm)</span><span><i style="background:var(--sleet)"></i>Sludd / rundt null</span><span><i style="background:var(--rainc)"></i>Regn</span>${SNODYBDE?'<span><b>cm</b> under dagen: anslått snødybde ved Kvamskogen</span>':''}<span class="muted">Nysnø er anslått fra nedbør og temperatur. Våt snø blir mindre, tørr snø mer.</span></div>`;
     card.hidden=false;
     card.querySelectorAll('[data-goto]').forEach(el=>{const go=()=>{OPEN_DAY=null;toggleDay(el.dataset.goto)};
       el.addEventListener('click',go); el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
@@ -821,12 +838,15 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     }
   }
   load();
+  hentSnodybde();
   const _iv=setInterval(()=>{if(!document.hidden) load()},5*60*1000);
+  const _ivSno=setInterval(()=>{if(!document.hidden) hentSnodybde()},30*60*1000);
   on(document,'visibilitychange',()=>{if(!document.hidden&&DATA&&Date.now()-new Date(DATA.generated_at)>5*60*1000) load()});
 
   return () => {
     alive = false;
     clearInterval(_iv);
+    clearInterval(_ivSno);
     clearTimeout(_rs);
     avlyttere.forEach(([t, ev, fn, opts]) => t.removeEventListener(ev, fn, opts));
     root.innerHTML = '';

@@ -63,3 +63,6 @@ button.pill{font:inherit;font-size:13px}.vd .pill.sok{border-color:var(--ok);col
 .vd .sb-day{font-size:12.5px;font-weight:600;margin-top:5px}.vd .sb-t{font-size:12px}
 @media (max-width:760px){.vd .sno-big{font-size:32px}.vd .sno-links{flex-direction:row;gap:14px}.vd .sb-col{flex-basis:44px}}
 .vd .rain-tot .v{color:var(--ink)}
+.vd .dybde{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;margin:8px 0 2px;padding:8px 12px;background:#fff;border:1px solid #d5e5fa;border-radius:10px;width:fit-content;max-width:100%}
+.vd .dybde b{font-size:18px;color:var(--ink)}.vd .dybde .muted{font-size:12.5px;margin-left:4px}
+.vd .sb-dy{font-size:11.5px;color:var(--muted);height:15px;margin-top:2px;white-space:nowrap}
