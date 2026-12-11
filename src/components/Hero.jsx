@@ -48,7 +48,7 @@ const Hero = ({ season, weather }) => {
   const headline = snow ? {
     eyebrow: 'Føremelding · Kvamskogen',
     title: 'Hvitt og fint.\nMen for lite snø til løypene.',
-    lede: 'Det blir nok ikke løypekjøring i dag eller i morgen. Mye snø er ventet utover søndagen, men regn kan ta mye av det mandag.',
+    lede: 'Det blir nok ikke løypekjøring i dag eller i morgen. Vil du på ski, er Eikedalen åpent med 2 av 8 heiser. Mye snø er ventet utover søndagen, men regn kan ta mye av det mandag.',
   } : campaignActive ? {
     eyebrow: 'Medlemskampanje · Kvamskogen Vel',
     title: 'Bli medlem for 99 kroner.\nStøtt ny bro ved Jonshøgdi.',
@@ -78,6 +78,7 @@ const Hero = ({ season, weather }) => {
             <>
               <Link className="btn btn-primary" to={SNOW_STORY}>Les saken</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
+              <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>
             </>
           ) : campaignActive ? (
