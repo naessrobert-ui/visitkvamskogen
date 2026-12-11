@@ -1,66 +1,76 @@
 {
-  "generated_at": "2026-12-11T00:00:00+00:00",
+  "generated_at": "2026-12-11",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør ledes av fersk værmelding for Kvamskogen, med ladestasjonssaken og skiåpning som støttesaker. Unngå hyttesalg og eldre brann-/trafikksaker som er for gamle eller lite relevante nå.",
+  "summary": "Forsiden balanserer fersk egen løypestatus med aktuelle eksterne saker om vær og vei, samt en relevant hytte-/planvinkel. Eldre saker om salgspris og vinterføre brukes kun som støtte, mens rene boligsalgsoppslag holdes nede i prioritet.",
   "rotation_seed": 20261211,
   "lead_story": {
-    "id": "",
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-10&warning=true",
-    "source": "tv2.no",
-    "reason": "Ferskest og mest relevant for målgruppa; vær og skredfare påvirker ferdsel, ski og hyttebruk direkte.",
-    "angle": "Vær/føre og eventuell skredfare som førsteprioritet på forsiden.",
-    "lede": "Det er meldt snøskredfare og rundt 3 minusgrader på Kvamskogen.",
+    "id": "hvitt-men-for-lite-sno-desember-2026",
+    "title": "Hvitt og fint – men for lite snø til løypekjøring",
+    "url": "",
+    "source": "visitkvamskogen.no",
+    "reason": "Fersk egen sak samme dag; dekker løyper/friluft, som er et prioritert tema, og er mest relevant for besøkende akkurat nå.",
+    "angle": "Status på løypekjøring og hva folk kan gjøre i stedet i dag og i morgen.",
+    "lede": "",
     "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "Klart for bygging, men noko måtte droppast",
-      "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
-      "source": "hf.no",
-      "reason": "Ny og relevant plan-/utbyggingssak på Kvamskogen; god lokalnyhet med praktisk betydning.",
-      "angle": "Plan og hytteutvikling med konkret tiltak som angår trafikk og infrastruktur.",
-      "lede": "Rådmannen har gitt dispensasjon og rammeløyve til den offentleg tilgjengelege ladestasjonen på Kvamskogen, men noe måtte utelates.",
-      "priority_score": 6
+      "title": "Værvarsel for Kvamskogen - TV 2 Vær",
+      "url": "https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25",
+      "source": "tv2.no",
+      "reason": "Fersk værsak publisert i dag og direkte nyttig for publikum; passer godt sammen med løypestatusen.",
+      "angle": "Værutsiktene styrer både føre og aktivitetsvalg på Kvamskogen.",
+      "lede": "Værvarsel time for time og langtidsvarsel for Kvamskogen.",
+      "priority_score": 5
     },
     {
       "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Relevans for løyper/friluft og fersk nok til å være med; passer godt når forsiden prioriterer føre og vinteraktivitet.",
-      "angle": "Skisesong og værstyrt åpning i Furudalen/Eikedalen.",
-      "lede": "Skisenteret fikk ikke åpnet som planlagt på grunn av været.",
-      "priority_score": 4
+      "title": "Klart for bygging, men noko måtte droppast",
+      "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
+      "source": "hf.no",
+      "reason": "Relevant plan- og utviklingssak med lokal betydning, selv om den er noen dager gammel.",
+      "angle": "Offentlig infrastruktur og dispensasjon på Kvamskogen.",
+      "lede": "Rådmannen gav dispensasjon og rammeløyve til en offentlig ladestasjon på Kvamskogen.",
+      "priority_score": 6
     },
     {
-      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak bør løftes når den er relevant, og dette er en lokal medlems- og dugnadssak med direkte betydning for området.",
-      "angle": "Egen lokal sak som kan gi innsikt og engasjement i foreningsarbeidet.",
+      "reason": "Egen sak som fortsatt er relevant for vinterinteresse, men litt mindre fersk enn dagens løypestatus.",
+      "angle": "Snøprognose og lokal engasjementskonkurranse.",
       "lede": "",
       "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Dette ble prisen for den lille hytta i Norheimsund",
+      "url": "https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund",
+      "source": "bt.no",
+      "reason": "Kan brukes som mykere lokal bakgrunnssak om hyttemarkedet, men bør ikke dominere forsiden.",
+      "angle": "Hytteomsetning i nærområdet, uten å overstyre viktigere vinter- og trafikkstoff.",
+      "lede": "En hytte i Kvamskogen 667 i Norheimsund har skiftet eier.",
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
-      "label": "OBS",
-      "title": "Hyttesalg bør nedprioriteres",
-      "text": "Bt-saken om pris på liten hytte i Norheimsund er en eiendoms-/salgsoppgave og skal ikke velges som forsidesak."
+      "label": "Redaksjonell vurdering",
+      "title": "Unngå bolig-/salgsdominans",
+      "text": "Eiendoms- og salgsstoff bør kun brukes som støtte, siden dette er en forside for Kvamskogen og ikke en boligseksjon."
     },
     {
-      "label": "OBS",
-      "title": "Gamle trafikk- og brannklipp er for gamle",
-      "text": "Trafikk- og brannsakene fra november er eldre enn 7 dager og bør ikke brukes når ferskere saker finnes."
+      "label": "Temaobservert",
+      "title": "Vær og føre bør holdes høyt",
+      "text": "Både værvarsel og løypestatus er aktuelt i dag; de bør ligge øverst i synlighet."
     },
     {
-      "label": "OBS",
-      "title": "Julegaten kan brukes senere",
-      "text": "Egen sak om julegaten er relevant, men passer bedre når julehandelen blir mer aktuell og hvis det trengs en arrangementsvinkel."
+      "label": "Forslagsnote",
+      "title": "Prioriter vei/trafikk neste gang",
+      "text": "Hvis det kommer ferskere trafikk- eller føreforhold, bør det trolig forbi hytte-/planstoff på forsiden."
     }
   ]
 }

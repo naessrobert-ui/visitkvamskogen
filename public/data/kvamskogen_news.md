@@ -22,38 +22,58 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: reguleringsplan
 
-### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-22T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen
-- Bilde: https://premium.vgc.no/v2/images/26cf7c61-210c-3968-b53a-c489d6a5efa0?fit=crop&format=auto&h=691&w=1023&s=1d2ea843eccf03cfbf830a31b0db68472e9cfceb
-- Kort sammendrag/snippet: Politiet med klar oppfordring.
+- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zbmw1a01yc0owUUNrNV91eHZkSlktcl8welN1TEZyR2I5OGRHLVl1S0w3Nk1FYjk0RFRncWFFZWRIV0w5SGhwUVhQRVQ5aWpUbEVmcGZJZGE3ekNBM21ySWlnR1Z5Z2tFOFY1djh3?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Glatt på Kvamskogen – to biler har sklidd av veien Bergens Tidende
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
 
-### Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger
+### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
 - Feed: Google News RSS
-- Publisert: 2026-11-09T08:00:00+00:00
-- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
-- Bilde: https://premium.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&format=auto&h=813&w=1689&s=0c67284dbe77b12aa93dd8be8d4b00303aca4fa4
-- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
+- Publisert: 2026-10-19T07:00:00+00:00
+- Lenke: https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUtzd1l2VjdZYk1LalgweFZJZzd1WVh1ODlWSnB2N3JJc1VRV3V2ZjRKWVdVMlQxdlZuOW1PQVltRktzRVZkX3JKb2FvX2lwM3JwOEFfYU10QlFDVHdmNDVSQmx0cjhranFqLUpsaVJ6Mjc4OUI0MkJOcHc3QTNKY3Z6UF9iTExaTm1jWEQzTTRXNTU3V2FYZkxTQ2NPSk1kdDMxQ1FoZw?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
 - Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
+### Værvarsel for Kvamskogen - TV 2 Vær
+- Kilde: tv2.no
+- Feed: Google News RSS
+- Publisert: 2026-12-11T09:31:29+00:00
+- Lenke: https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
+- Kort sammendrag/snippet: Været der du er og der du reiser til. Værvarsel time for time og langtidsvarsel for 8 millioner steder i Norge og verden.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 
 ## Siste saker
+
+### Værvarsel for Kvamskogen - TV 2 Vær
+- Kilde: tv2.no
+- Feed: Google News RSS
+- Publisert: 2026-12-11T09:31:29+00:00
+- Lenke: https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
+- Kort sammendrag/snippet: Været der du er og der du reiser til. Værvarsel time for time og langtidsvarsel for 8 millioner steder i Norge og verden.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-11T09:31:29+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-11&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
+- Kort sammendrag/snippet: ... tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 11. desember. Lettskyet. −8°. Føles som −13°. 2 (4) ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
@@ -68,22 +88,22 @@
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
 - Feed: Google Alerts RSS
+- Publisert: 2026-12-10T19:55:20+00:00
+- Lenke: https://www.tv2.no/vaer/norge/hordaland-fylke/kvamskogen/I3U0c3IybmRmNDQwcCQxMzU3MTQ5OTk=?date=2026-12-10&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skiheis, Kvam, Hordaland Fylke, Norge. Visning: Været nå. 10. desember. Snø. −3°. Føles som −7 ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
 - Publisert: 2026-12-10T09:33:13+00:00
 - Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-10&warning=true
 - Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
 - Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 10. desember. Skyet. −3°. Føles som −7°.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Jondal båthavn webkamera
-- Kilde: xn--vindn-qra.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-09T21:03:13+00:00
-- Lenke: https://xn--vindn-qra.no/webkamera/vestland/ullensvang/jondal-jondal-b%C3%A5thavn-b1db4c
-- Bilde: https://xn--vindn-qra.no/r/v2/img/fb/fb-min.png
-- Kort sammendrag/snippet: Kartpunktet er omtrentlig for kamera 1. Webkamera i nærheten. Mest besøkte webkamera i Vestland. F49 Kvamskogen (retning Hardanger) ( ...
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for xn--vindn-qra.no
 
 ### Klart for bygging, men noko måtte droppast
 - Kilde: hf.no
@@ -99,9 +119,9 @@
 - Kilde: ba.no
 - Feed: Google News RSS
 - Publisert: 2026-12-05T16:18:05+00:00
-- Lenke: https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104
-- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1796483231000/bergen/2026/12/5/15/IMG_0714.jpg?chk=7E97ED
-- Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
+- Lenke: https://news.google.com/rss/articles/CBMikgFBVV95cUxNbG8wY2tlcEIwQXktYmNsWFVGNU5PSWlRWXdMNHUzaE1FdC0xV2xHc2huWXFMcGF2TFVMUXA1NUpTQmpXUmJJcmZJQl9ULUppbXkxTjE3OWttSTh1RjZzUk1fS1lnUThkUGFsc1pPellfb0xubG5JeDRFS0F3aW94c3RyZzJoMkFvMGNVUkphbGZLdw?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side Bergensavisen
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
 
@@ -109,19 +129,19 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-11-22T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTFBEY0poSWMtYlNjMzBLQVd3dGJ2RVZ1aUlkX3otU2x0eFA4dEFzVHQyMktBVlBxc1ZXc3FfdWo0OEw5TkNGZHAtdjVETG9MLXEtVjVLVkZZVkdsY2JGUndRNC05dTNtZ1BpdzNOR1RB?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen Hordaland Folkeblad
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen
-- Bilde: https://premium.vgc.no/v2/images/26cf7c61-210c-3968-b53a-c489d6a5efa0?fit=crop&format=auto&h=691&w=1023&s=1d2ea843eccf03cfbf830a31b0db68472e9cfceb
-- Kort sammendrag/snippet: Politiet med klar oppfordring.
+- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zbmw1a01yc0owUUNrNV91eHZkSlktcl8welN1TEZyR2I5OGRHLVl1S0w3Nk1FYjk0RFRncWFFZWRIV0w5SGhwUVhQRVQ5aWpUbEVmcGZJZGE3ekNBM21ySWlnR1Z5Z2tFOFY1djh3?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Glatt på Kvamskogen – to biler har sklidd av veien Bergens Tidende
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
 
@@ -135,22 +155,12 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no; Temaord: veg
 
-### Fossenbrattetunnelen skal rustes opp: – Blir flere nattestengninger
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-11-09T08:00:00+00:00
-- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
-- Bilde: https://premium.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&format=auto&h=813&w=1689&s=0c67284dbe77b12aa93dd8be8d4b00303aca4fa4
-- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
-
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Lenke: https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUtzd1l2VjdZYk1LalgweFZJZzd1WVh1ODlWSnB2N3JJc1VRV3V2ZjRKWVdVMlQxdlZuOW1PQVltRktzRVZkX3JKb2FvX2lwM3JwOEFfYU10QlFDVHdmNDVSQmx0cjhranFqLUpsaVJ6Mjc4OUI0MkJOcHc3QTNKY3Z6UF9iTExaTm1jWEQzTTRXNTU3V2FYZkxTQ2NPSk1kdDMxQ1FoZw?oc=5
+- Bilde: Mangler bilde fra kilde
 - Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
@@ -179,9 +189,9 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-09-27T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/matte-stoppa-arbeid-pa-kvamskogen/388958
-- Bilde: https://image.hf.no/389506.jpg?imageId=389506&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Kvam herad har stansa arbeidet med ein planlagd ladestasjon på Jonshøgdi. Johan Skeie AS meiner pålegget byggjer på feil forståing av arbeidet.
+- Lenke: https://news.google.com/rss/articles/CBMidEFVX3lxTFA4eGdXYUxkWk16Q3BCRmc2d2x2c2lYZFMzQXhhemYtNjdHUFI1TGRmbjh3NlZ5VFZXSXRJRXlXejZQVkZ5c2JXc3JCS0tteGV6TG1SdFlZaWZLcjB3dzByRWlxYjdEU1g3VmZxX2F6ZnVWS0hB?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: (+) – Feil forståing av arbeidet Hordaland Folkeblad
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
@@ -189,8 +199,8 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-09-20T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
-- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+- Lenke: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3SWZTZFlhSVBQSkdadWN5R2I2NXJxdHl1Qm9FX01XaU9HOGg3eE8yeV9SM3BBeGVpZW9QOEZaU0UyQ0dJVS1TODBUU1FTeU9CMFBqek9wWjVaZnRoWjRIRVJVdHZRU1U?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: (+) Store gap på Kvamskogen Hordaland Folkeblad
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
