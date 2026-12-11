@@ -2,15 +2,15 @@
 
 ## Viktig nå
 
-### – Greidde ikkje å gje slepp på historia
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-12-03T23:32:48+00:00
-- Lenke: https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191
-- Bilde: https://image.hf.no/398239.jpg?imageId=398239&x=0&y=11.07&cropw=100&croph=30.71&panox=0&panoy=11.07&panow=100&panoh=30.71&width=1200&height=683
-- Kort sammendrag/snippet: I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...
-- Viktighetsscore: 7
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+### Dette ble prisen for den lille hytta i Norheimsund
+- Kilde: bt.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-10T20:24:58+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: En hytte i Kvamskogen 667 i Norheimsund har skiftet eier. Magnus Lid Marøy solgte fritidseiendommen for 200 000 kroner.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Klart for bygging, men noko måtte droppast
 - Kilde: hf.no
@@ -55,15 +55,35 @@
 
 ## Siste saker
 
+### Dette ble prisen for den lille hytta i Norheimsund
+- Kilde: bt.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-10T20:24:58+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: En hytte i Kvamskogen 667 i Norheimsund har skiftet eier. Magnus Lid Marøy solgte fritidseiendommen for 200 000 kroner.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
 - Feed: Google Alerts RSS
-- Publisert: 2026-12-09T09:22:48+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-09&warning=true
+- Publisert: 2026-12-10T09:33:13+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-10&warning=true
 - Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 9. desember. Tåke. 2°. Føles som −1°. 1 ( ...
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 10. desember. Skyet. −3°. Føles som −7°.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Jondal båthavn webkamera
+- Kilde: xn--vindn-qra.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-09T21:03:13+00:00
+- Lenke: https://xn--vindn-qra.no/webkamera/vestland/ullensvang/jondal-jondal-b%C3%A5thavn-b1db4c
+- Bilde: https://xn--vindn-qra.no/r/v2/img/fb/fb-min.png
+- Kort sammendrag/snippet: Kartpunktet er omtrentlig for kamera 1. Webkamera i nærheten. Mest besøkte webkamera i Vestland. F49 Kvamskogen (retning Hardanger) ( ...
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for xn--vindn-qra.no
 
 ### Klart for bygging, men noko måtte droppast
 - Kilde: hf.no
@@ -84,16 +104,6 @@
 - Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
-
-### – Greidde ikkje å gje slepp på historia
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-12-03T23:32:48+00:00
-- Lenke: https://www.hf.no/kultur/kjaerleiken-forte-ole-fra-oystese-til-nesttun/398191
-- Bilde: https://image.hf.no/398239.jpg?imageId=398239&x=0&y=11.07&cropw=100&croph=30.71&panox=0&panoy=11.07&panow=100&panoh=30.71&width=1200&height=683
-- Kort sammendrag/snippet: I romanen legg han i veg til fots over Kvamskogen for å møta den store kjærleiken på Nesttun. Fekk ni born. Annonse. Daltveit har granska ...
-- Viktighetsscore: 7
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
