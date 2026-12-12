@@ -53,7 +53,7 @@ const Footer = ({ route }) => {
         </div>
         <div className="legal">
           <span>© 2026 Kvamskogen Vel</span>
-          <span>Org. 971 432 109</span>
+          <span>Org. 975 794 482</span>
           <span style={{marginLeft:'auto'}}>Driftet på dugnad. Foto: lokale fotografer.</span>
         </div>
       </div>

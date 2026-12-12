@@ -115,15 +115,14 @@ const BroKampanje = () => {
 
         <div className="brokampanje-tiers">
           <div className="brokampanje-tier">
-            <span className="tier-tag">Ikke medlem ennå?</span>
+            <span className="tier-tag">Vil du bli medlem?</span>
             <p>
-              Kontingenten er <strong>400 kr</strong> for hele året. Nå betaler du bare{' '}
-              <strong>200 kr</strong> for resten av 2026 — og hele beløpet går rett til nye
-              broer.
+              <a href="/bli-medlem">Gå til innmelding i StyreWeb</a> for å se gjeldende
+              medlemspris. Du trenger ikke å gi et eget brubidrag for å melde deg inn der.
             </p>
           </div>
           <div className="brokampanje-tier">
-            <span className="tier-tag">Medlem, eller vil gi mer enn 200 kr?</span>
+            <span className="tier-tag">Vil du gi til bruene?</span>
             <p>
               Vel <strong>dobler</strong> bidraget ditt. Vippser du 200 kr, går det{' '}
               <strong>400 kr</strong> til broene.
@@ -139,7 +138,11 @@ const BroKampanje = () => {
         )}
 
         <div className="brokampanje-give">
-          <h2 className="give-title">Gi et bidrag</h2>
+          <h2 className="give-title">Gi et brubidrag</h2>
+          <p className="give-note">
+            Bidraget er en gave med mindre du krysser av for kampanjens valg om
+            medlemskap nedenfor.
+          </p>
           <div className="give-amounts">
             {FORHÅNDSBELØP.map((n) => (
               <button
@@ -168,7 +171,7 @@ const BroKampanje = () => {
               checked={dekkerMedlemskap}
               onChange={(e) => toggleMedlemskap(e.target.checked)}
             />
-            <span>Dette dekker medlemskap i Kvamskogen Vel for 2026 (200 kr)</span>
+            <span>Jeg vil bruke brupakkens medlemsvalg for 2026 (200 kr)</span>
           </label>
 
           {dekkerMedlemskap && (
