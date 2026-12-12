@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden balanserer fersk egen løypestatus med aktuelle eksterne saker om vær og vei, samt en relevant hytte-/planvinkel. Eldre saker om salgspris og vinterføre brukes kun som støtte, mens rene boligsalgsoppslag holdes nede i prioritet.",
-  "rotation_seed": 20261211,
+  "summary": "Forsiden prioriterer fersk egen sak om løypeforhold, med ferske og relevante medieklipp om vær, drift og plan/utvikling som støtte. Eldre trafikk- og hendelsessaker er brukt sparsomt og lavt prioritert.",
+  "rotation_seed": 20261212,
   "lead_story": {
     "id": "hvitt-men-for-lite-sno-desember-2026",
-    "title": "Hvitt og fint – men for lite snø til løypekjøring",
+    "title": "Flere løyper er tromlet fra Furedalen",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak samme dag; dekker løyper/friluft, som er et prioritert tema, og er mest relevant for besøkende akkurat nå.",
-    "angle": "Status på løypekjøring og hva folk kan gjøre i stedet i dag og i morgen.",
-    "lede": "",
+    "reason": "Fersk egen sak fra i dag, og den treffer prioriteringen løyper/friluft samt vær/føre. Den beskriver faktisk føre på Kvamskogen nå.",
+    "angle": "Løypeforhold og føre i terrenget: litt bedre på tromlede strekninger, fortsatt lite snø ellers.",
+    "lede": "De tromlede strekningene på vei har greit føre, melder løypekjører Jan Guttorm Skeie.",
     "priority_score": 5
   },
   "featured_stories": [
@@ -20,9 +20,9 @@
       "title": "Værvarsel for Kvamskogen - TV 2 Vær",
       "url": "https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25",
       "source": "tv2.no",
-      "reason": "Fersk værsak publisert i dag og direkte nyttig for publikum; passer godt sammen med løypestatusen.",
-      "angle": "Værutsiktene styrer både føre og aktivitetsvalg på Kvamskogen.",
-      "lede": "Værvarsel time for time og langtidsvarsel for Kvamskogen.",
+      "reason": "Relevans for vær/føre, og ferskt medieklipp som kan supplere hovedsaken.",
+      "angle": "Værutsikter for Kvamskogen de nærmeste dagene og jula.",
+      "lede": "",
       "priority_score": 5
     },
     {
@@ -30,47 +30,47 @@
       "title": "Klart for bygging, men noko måtte droppast",
       "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
       "source": "hf.no",
-      "reason": "Relevant plan- og utviklingssak med lokal betydning, selv om den er noen dager gammel.",
-      "angle": "Offentlig infrastruktur og dispensasjon på Kvamskogen.",
-      "lede": "Rådmannen gav dispensasjon og rammeløyve til en offentlig ladestasjon på Kvamskogen.",
-      "priority_score": 6
-    },
-    {
-      "id": "saata-sno-potensielle-vinnere-2026",
-      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er relevant for vinterinteresse, men litt mindre fersk enn dagens løypestatus.",
-      "angle": "Snøprognose og lokal engasjementskonkurranse.",
-      "lede": "",
-      "priority_score": 5
+      "reason": "Relevant for plan og hytteutvikling, og ferskere enn de fleste øvrige eksterne sakene.",
+      "angle": "Offentlig ladestasjon på Kvamskogen får grønt lys, men med justeringer.",
+      "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .",
+      "priority_score": 4
     },
     {
       "id": "",
-      "title": "Dette ble prisen for den lille hytta i Norheimsund",
-      "url": "https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund",
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Aktuell vær- og føremelding om skiåpning, selv om saken er noen dager gammel.",
+      "angle": "Skisenteret måtte utsette åpningen fordi været ble for mildt og vått.",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
+      "priority_score": 3
+    },
+    {
+      "id": "",
+      "title": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med",
+      "url": "https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med",
       "source": "bt.no",
-      "reason": "Kan brukes som mykere lokal bakgrunnssak om hyttemarkedet, men bør ikke dominere forsiden.",
-      "angle": "Hytteomsetning i nærområdet, uten å overstyre viktigere vinter- og trafikkstoff.",
-      "lede": "En hytte i Kvamskogen 667 i Norheimsund har skiftet eier.",
-      "priority_score": 6
+      "reason": "Eldre og mindre relevant, men kan gi litt lokal bolignærstoff dersom man ønsker bredde. Ikke prioritert høyt.",
+      "angle": "Kort bolig/hytte-notis med lokalt markedspreg.",
+      "lede": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende",
+      "priority_score": 1
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonell vurdering",
-      "title": "Unngå bolig-/salgsdominans",
-      "text": "Eiendoms- og salgsstoff bør kun brukes som støtte, siden dette er en forside for Kvamskogen og ikke en boligseksjon."
+      "label": "Redaksjonelt",
+      "title": "Sterk egen sak i topp",
+      "text": "Sett løype-saken øverst. Den er dagens ferskeste og mest relevante for Kvamskogen akkurat nå."
     },
     {
-      "label": "Temaobservert",
-      "title": "Vær og føre bør holdes høyt",
-      "text": "Både værvarsel og løypestatus er aktuelt i dag; de bør ligge øverst i synlighet."
+      "label": "Redaksjonelt",
+      "title": "Balanse på forsiden",
+      "text": "Forsiden får både egen produksjon og eksterne klipp, med hovedvekt på føre, vær og utvikling."
     },
     {
-      "label": "Forslagsnote",
-      "title": "Prioriter vei/trafikk neste gang",
-      "text": "Hvis det kommer ferskere trafikk- eller føreforhold, bør det trolig forbi hytte-/planstoff på forsiden."
+      "label": "Redaksjonelt",
+      "title": "Lav prioritet",
+      "text": "Eiendoms-/salgsstoff er holdt nede; ikke bruk rene reklame- eller salgsoppslag."
     }
   ]
 }
