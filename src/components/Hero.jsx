@@ -46,9 +46,9 @@ const Hero = ({ season, weather }) => {
 
   const campaignActive = now < new Date('2027-01-01T00:00:00+01:00');
   const headline = snow ? {
-    eyebrow: 'Føremelding · Kvamskogen',
-    title: 'Hvitt og fint.\nMen for lite snø til løypene.',
-    lede: 'Det blir nok ikke løypekjøring i dag eller i morgen. Vil du på ski, er Eikedalen åpent med 2 av 8 heiser. Mye snø er ventet utover søndagen, men regn kan ta mye av det mandag.',
+    eyebrow: 'Føremelding · 12. desember',
+    title: 'Tromlet fra Furedalen.\nBest føre på veiene.',
+    lede: 'Flere løyper ble tromlet fredag. I terrenget er det fortsatt svært lite snø. Neste snøfall kan gi nok snø til å ta tråkkemaskinen i bruk.',
   } : campaignActive ? {
     eyebrow: 'Medlemskampanje · Kvamskogen Vel',
     title: 'Bli medlem for 99 kroner.\nStøtt ny bro ved Jonshøgdi.',
@@ -76,7 +76,7 @@ const Hero = ({ season, weather }) => {
         <div className="hero-actions">
           {snow ? (
             <>
-              <Link className="btn btn-primary" to={SNOW_STORY}>Les saken</Link>
+              <Link className="btn btn-primary" to={SNOW_STORY}>Se hvor det er tromlet</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
               <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>

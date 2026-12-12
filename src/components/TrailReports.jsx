@@ -1,8 +1,13 @@
 import { useEffect, useState } from 'react';
 import Link from './Link.jsx';
+import EGNE_SAKER from '../data/aktuelt_saker.json';
+import { todayDateKey } from '../lib/activityVisibility.js';
+import { formatDate, SAK_PATH_PREFIX } from '../lib/aktueltFeed.js';
 import SkiTrails from './SkiTrails.jsx';
 import { formatReportTime, loadTrailReports, reportImageUrl, reportIsOld } from '../lib/trailReports.js';
 import '../styles/trail-reports.css';
+
+const trailStory = EGNE_SAKER.find((story) => story.trailReport);
 
 const TrailReports = () => {
   const [reports, setReports] = useState([]);
@@ -55,7 +60,19 @@ const TrailReports = () => {
             <p>{error} {reports.length > 0 && 'Meldingene nedenfor er fra sist vi fikk kontakt.'}</p>
             <button className="btn-ghost" onClick={() => setAttempt((value) => value + 1)}>Prøv igjen</button>
           </div>}
-          {!loading && !error && reports.length === 0 && <div className="trail-report-empty">
+          {!loading && reports.length === 0 && trailStory && (
+            <article className="trail-report-card latest">
+              <div className="trail-report-meta">
+                <span className="trail-report-badge">Føremelding</span>
+                <time dateTime={trailStory.date}>{formatDate(trailStory.date)}</time>
+              </div>
+              <h2>{trailStory.title}</h2>
+              {trailStory.date < todayDateKey(new Date(clock)) && <p className="trail-report-age">Forholdene kan ha endret seg siden meldingen ble lagt ut.</p>}
+              <p className="trail-report-body">{trailStory.lede}</p>
+              <Link className="btn-ghost" to={SAK_PATH_PREFIX + trailStory.id}>Les hele føremeldingen →</Link>
+            </article>
+          )}
+          {!loading && !error && reports.length === 0 && !trailStory && <div className="trail-report-empty">
             <h3>Ingen føremeldinger ennå denne sesongen</h3>
             <p>Når løypekjørerne melder om forholdene, kommer meldingen her. Prepareringskartet over viser uansett hva som er kjørt.</p>
           </div>}
