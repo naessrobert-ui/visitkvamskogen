@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-11",
+  "model": "gpt-5.4-mini",
+  "source": "openai",
+  "summary": "Forsiden balanserer fersk egen løypestatus med aktuelle eksterne saker om vær og vei, samt en relevant hytte-/planvinkel. Eldre saker om salgspris og vinterføre brukes kun som støtte, mens rene boligsalgsoppslag holdes nede i prioritet.",
+  "rotation_seed": 20261211,
+  "lead_story": {
+    "id": "hvitt-men-for-lite-sno-desember-2026",
+    "title": "Hvitt og fint – men for lite snø til løypekjøring",
+    "url": "",
+    "source": "visitkvamskogen.no",
+    "reason": "Fersk egen sak samme dag; dekker løyper/friluft, som er et prioritert tema, og er mest relevant for besøkende akkurat nå.",
+    "angle": "Status på løypekjøring og hva folk kan gjøre i stedet i dag og i morgen.",
+    "lede": "",
+    "priority_score": 5
+  },
+  "featured_stories": [
+    {
+      "id": "",
+      "title": "Værvarsel for Kvamskogen - TV 2 Vær",
+      "url": "https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25",
+      "source": "tv2.no",
+      "reason": "Fersk værsak publisert i dag og direkte nyttig for publikum; passer godt sammen med løypestatusen.",
+      "angle": "Værutsiktene styrer både føre og aktivitetsvalg på Kvamskogen.",
+      "lede": "Værvarsel time for time og langtidsvarsel for Kvamskogen.",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Klart for bygging, men noko måtte droppast",
+      "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
+      "source": "hf.no",
+      "reason": "Relevant plan- og utviklingssak med lokal betydning, selv om den er noen dager gammel.",
+      "angle": "Offentlig infrastruktur og dispensasjon på Kvamskogen.",
+      "lede": "Rådmannen gav dispensasjon og rammeløyve til en offentlig ladestasjon på Kvamskogen.",
+      "priority_score": 6
+    },
+    {
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som fortsatt er relevant for vinterinteresse, men litt mindre fersk enn dagens løypestatus.",
+      "angle": "Snøprognose og lokal engasjementskonkurranse.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Dette ble prisen for den lille hytta i Norheimsund",
+      "url": "https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund",
+      "source": "bt.no",
+      "reason": "Kan brukes som mykere lokal bakgrunnssak om hyttemarkedet, men bør ikke dominere forsiden.",
+      "angle": "Hytteomsetning i nærområdet, uten å overstyre viktigere vinter- og trafikkstoff.",
+      "lede": "En hytte i Kvamskogen 667 i Norheimsund har skiftet eier.",
+      "priority_score": 6
+    }
+  ],
+  "quick_notes": [
+    {
+      "label": "Redaksjonell vurdering",
+      "title": "Unngå bolig-/salgsdominans",
+      "text": "Eiendoms- og salgsstoff bør kun brukes som støtte, siden dette er en forside for Kvamskogen og ikke en boligseksjon."
+    },
+    {
+      "label": "Temaobservert",
+      "title": "Vær og føre bør holdes høyt",
+      "text": "Både værvarsel og løypestatus er aktuelt i dag; de bør ligge øverst i synlighet."
+    },
+    {
+      "label": "Forslagsnote",
+      "title": "Prioriter vei/trafikk neste gang",
+      "text": "Hvis det kommer ferskere trafikk- eller føreforhold, bør det trolig forbi hytte-/planstoff på forsiden."
+    }
+  ]
+}
