@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer fersk egen sak om løypeforhold, med ferske og relevante medieklipp om vær, drift og plan/utvikling som støtte. Eldre trafikk- og hendelsessaker er brukt sparsomt og lavt prioritert.",
-  "rotation_seed": 20261212,
+  "summary": "Forside valgt med tydelig vær- og førefokus, supplert av trafikk/vei og plan/hytteutvikling. Egne saker er løftet inn der de er ferske og relevante, sammen med to ferske medieklipp.",
+  "rotation_seed": 20261213,
   "lead_story": {
-    "id": "hvitt-men-for-lite-sno-desember-2026",
-    "title": "Flere løyper er tromlet fra Furedalen",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra i dag, og den treffer prioriteringen løyper/friluft samt vær/føre. Den beskriver faktisk føre på Kvamskogen nå.",
-    "angle": "Løypeforhold og føre i terrenget: litt bedre på tromlede strekninger, fortsatt lite snø ellers.",
-    "lede": "De tromlede strekningene på vei har greit føre, melder løypekjører Jan Guttorm Skeie.",
-    "priority_score": 5
+    "id": "",
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-13&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskest og mest relevant for leserne akkurat nå. Vær/føre er høyest prioritert, og klippet inneholder både dagens forhold og skredfare.",
+    "angle": "Dagens føre og skredvarsel på Kvamskogen",
+    "lede": "Kvamskogen er skyet med minusgrader og snøskredfare, ifølge TV 2s værvarsel.",
+    "priority_score": 10
   },
   "featured_stories": [
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen - TV 2 Vær",
-      "url": "https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25",
-      "source": "tv2.no",
-      "reason": "Relevans for vær/føre, og ferskt medieklipp som kan supplere hovedsaken.",
-      "angle": "Værutsikter for Kvamskogen de nærmeste dagene og jula.",
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak og svært relevant for løyper/friluft. Nylig publisert og konkret om føre i området.",
+      "angle": "Lokalt løypeføre og snømengde i terrenget",
       "lede": "",
-      "priority_score": 5
+      "priority_score": 9
+    },
+    {
+      "id": "",
+      "title": "Slik var vêret i november",
+      "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
+      "source": "hf.no",
+      "reason": "Ferskt medieklipp om værutvikling som kan settes i kontekst for Kvamskogen-leserne.",
+      "angle": "Værhistorikk og kulde i regionen",
+      "lede": "Årets siste haustmånad vart av det kalde slaget.",
+      "priority_score": 8
     },
     {
       "id": "",
       "title": "Klart for bygging, men noko måtte droppast",
       "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
       "source": "hf.no",
-      "reason": "Relevant for plan og hytteutvikling, og ferskere enn de fleste øvrige eksterne sakene.",
-      "angle": "Offentlig ladestasjon på Kvamskogen får grønt lys, men med justeringer.",
-      "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen .",
-      "priority_score": 4
+      "reason": "Relevans for plan og hytteutvikling, og ferskere enn de eldre trafikksakene. Gir lokal utviklingsnyhet.",
+      "angle": "Infrastruktur og regulering på Kvamskogen",
+      "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen.",
+      "priority_score": 7
     },
     {
       "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Aktuell vær- og føremelding om skiåpning, selv om saken er noen dager gammel.",
-      "angle": "Skisenteret måtte utsette åpningen fordi været ble for mildt og vått.",
-      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
-      "priority_score": 3
-    },
-    {
-      "id": "",
-      "title": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med",
-      "url": "https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med",
+      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
+      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
       "source": "bt.no",
-      "reason": "Eldre og mindre relevant, men kan gi litt lokal bolignærstoff dersom man ønsker bredde. Ikke prioritert høyt.",
-      "angle": "Kort bolig/hytte-notis med lokalt markedspreg.",
-      "lede": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende",
-      "priority_score": 1
+      "reason": "Trafikk/vei er en prioritert kategori, og klippet kan være nyttig for reisende over fjellet.",
+      "angle": "Viktig trafikkinfo om nattestengninger",
+      "lede": "Arbeidet med tunnelen starter i november, og i desember blir det flere nattestengninger.",
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonelt",
-      "title": "Sterk egen sak i topp",
-      "text": "Sett løype-saken øverst. Den er dagens ferskeste og mest relevante for Kvamskogen akkurat nå."
+      "label": "Føre",
+      "title": "Tromlede strekninger har greit føre",
+      "text": "Egen sak sier at vei har greit føre fra Furedalen, men at det fortsatt er svært lite snø i terrenget."
     },
     {
-      "label": "Redaksjonelt",
-      "title": "Balanse på forsiden",
-      "text": "Forsiden får både egen produksjon og eksterne klipp, med hovedvekt på føre, vær og utvikling."
+      "label": "Skred",
+      "title": "Skredfare i dagens værvarsel",
+      "text": "TV 2 markerer snøskredfare for Kvamskogen i dag."
     },
     {
-      "label": "Redaksjonelt",
-      "title": "Lav prioritet",
-      "text": "Eiendoms-/salgsstoff er holdt nede; ikke bruk rene reklame- eller salgsoppslag."
+      "label": "Plan",
+      "title": "Ladestasjon fikk grønt lys",
+      "text": "HF skriver at etableringen av offentlig ladestasjon på Kvamskogen har fått dispensasjon og rammeløyve."
     }
   ]
 }
