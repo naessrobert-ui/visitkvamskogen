@@ -109,6 +109,7 @@ const SkiTrails = ({ embedded = false }) => {
   const shellRef = useRef(null);
   const [fullscreen, setFullscreen] = useState(false);
   const [stats, setStats] = useState(null);
+  const [tilesMissing, setTilesMissing] = useState(false);
   const [mapError, setMapError] = useState('');
 
   useEffect(() => {
@@ -154,6 +155,11 @@ const SkiTrails = ({ embedded = false }) => {
 
   useEffect(() => {
     let cancelled = false;
+    const tile = L.CRS.EPSG3857.latLngToPoint(L.latLng(...CENTER), 12).divideBy(256).floor();
+    fetch(L.Util.template(TILE_URL, { z: 12, x: tile.x, y: tile.y }))
+      .then(response => { if (!cancelled) setTilesMissing(!response.ok); })
+      .catch(() => { if (!cancelled) setTilesMissing(true); });
+
     fetch(STATS_URL)
       .then((response) => response.ok ? response.json() : null)
       .then((data) => {
@@ -250,14 +256,15 @@ const SkiTrails = ({ embedded = false }) => {
             <div className="eyebrow winter"><span className="dot"/>{embedded ? 'Løyper og føre' : 'Preparerte skiløyper'}</div>
             <h1>{embedded ? 'Er løypene kjørt?' : 'Hva er kjørt akkurat nå?'}</h1>
             <p className="lede">
-              {embedded
+              {tilesMissing || mapError ? 'Vi får ikke hentet alle løypedataene akkurat nå. Åpne originalkartet for å sjekke prepareringen.' : embedded
                 ? 'Prepareringskartet viser direkte når og hvor løypemaskinene har kjørt på Kvamskogen. Trykk på en løype for nøyaktig tidspunkt.'
                 : 'Finn de ferskeste sporene på Kvamskogen. Trykk på en løype for å se status og siste registrerte preparering.'}
             </p>
+            <a className="btn btn-primary" style={{ marginTop: '1rem' }} href="https://www.loyper.net/?lat=60.378347471464856&lng=5.977495908714271&zoom=12.043008492196897" target="_blank" rel="noopener noreferrer">Se Kvamskogen på Løyper.net ↗</a>
           </div>
           <div className={`ski-status-card${seasonNotStarted ? ' is-waiting' : ''}`} aria-live="polite">
-            <strong>{headline}</strong>
-            <span>{statusText}</span>
+            <strong>{tilesMissing || mapError ? "Løypestatus er usikker" : headline}</strong>
+            <span>{tilesMissing || mapError ? "Manglende spor på kartet betyr ikke at løypene er ukjørt." : statusText}</span>
           </div>
         </div>
 
