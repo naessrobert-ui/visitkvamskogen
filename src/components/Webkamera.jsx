@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import { loadWildlifeCameras, WILDLIFE_CAMERA_DEFINITIONS } from '../lib/wildlifeCameras.js';
 import Link from './Link.jsx';
 
-// Våre egne fjellkameraer er nede. Sett til false når de sender bilder igjen.
-const LOCAL_CAMERAS_PAUSED = true;
+// Sett til true for å skjule alle egne fjellkameraer ved driftsstans.
+const LOCAL_CAMERAS_PAUSED = false;
 
 const ROAD_CAMERA_URL = 'https://www.vegvesen.no/trafikk/vaerveikamera/1229056?lat=60.3878&lng=5.96621&zoom=12';
 
@@ -75,7 +75,7 @@ const CamFrame = ({ cam }) => {
   );
 };
 
-const cameraPlaceholders = () => WILDLIFE_CAMERA_DEFINITIONS.map((camera) => ({
+const cameraPlaceholders = () => WILDLIFE_CAMERA_DEFINITIONS.filter((camera) => !camera.paused).map((camera) => ({
   ...camera,
   images: [],
 }));
@@ -186,7 +186,7 @@ const Webkamera = () => {
     const refresh = async () => {
       try {
         const cameras = await loadWildlifeCameras();
-        if (!cancelled) setWildlifeCameras(cameras);
+        if (!cancelled) setWildlifeCameras(cameras.filter((camera) => !camera.paused));
       } catch (_) {
         // Siste innlastede bilder beholdes ved et kort avbrudd i kameratjenesten.
       }
@@ -209,7 +209,7 @@ const Webkamera = () => {
       <p className="lede" style={{marginBottom:24}}>
         {LOCAL_CAMERAS_PAUSED
           ? 'Se selv hvordan det ser ut oppe før du kjører: direktestrømmer fra skisentrene i Eikedalen og Furedalen, og vegkameraet til Statens vegvesen.'
-          : 'Se selv hvordan det ser ut oppe før du kjører. Her finner du tre fjellkameraer: utsikt mot Såta, oversikt over Kvamskogen i retning Steinskvanndalen og utsikt fra Møddalen oppover mot Såta. I tillegg viser vi direktestrømmer fra skisentrene i Eikedalen og Furedalen.'}
+          : 'Se selv hvordan det ser ut oppe før du kjører: vårt eget fjellkamera med utsikt mot Såta, direktestrømmer fra skisentrene i Eikedalen og Furedalen, og vegkameraet til Statens vegvesen.'}
       </p>
       {LOCAL_CAMERAS_PAUSED && (
         <p className="wildlife-camera-notice wildlife-camera-notice--page" role="status" style={{marginBottom:24}}>
@@ -229,9 +229,9 @@ const Webkamera = () => {
           Kameraene sender bilder jevnlig. Nye bilder hentes hver time mellom kl. 06 og 23, og siste bilde vises først.
         </p>
         <p className="wildlife-camera-notice wildlife-camera-notice--page" role="status">
-          <strong>Vi har for tiden utfordringer med fjellkameraene.</strong> Kameraet i Møddalen fungerer som normalt. Linsen på kameraet mot Såta er dekket av snø, og kameraet mot Steinskvanndalen har stoppet opp. Vi jobber med å få begge i drift igjen.
+          <strong>Kameraet mot Såta er i drift igjen.</strong> Kameraene i Møddalen og mot Steinskvanndalen er fortsatt ute av drift. Vi jobber med å få dem i gang igjen.
         </p>
-        <div className="wildlife-camera-grid">
+        <div className="wildlife-camera-grid" style={wildlifeCameras.length === 1 ? {maxWidth:'min(100%, 720px)'} : undefined}>
           {wildlifeCameras.map((camera) => <WildlifeCamera key={camera.id} camera={camera}/>) }
         </div>
       </section>}
