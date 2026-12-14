@@ -29,10 +29,10 @@ const HEADLINES = {
 };
 
 // Midlertidig: føremeldingen tar over hero til etter helgen, deretter kommer medlemskampanjen tilbake.
-const SNOW_TAKEOVER_UNTIL = new Date('2026-12-15T00:00:00+01:00');
+const SNOW_TAKEOVER_UNTIL = new Date('2026-12-21T00:00:00+01:00');
 export const snowTakeoverActive = (now = new Date()) => now < SNOW_TAKEOVER_UNTIL;
-const SNOW_IMAGE = '/assets/photos/winter/kvamskogen-sol-desember-2026';
-const SNOW_STORY = '/aktuelt/sak/hvitt-men-for-lite-sno-desember-2026';
+const SNOW_IMAGE = '/assets/photos/winter/prepp-2026.jpg';
+const SNOW_STORY = '/aktuelt/sak/loypeprepareringen-har-startet-2026';
 
 const Hero = ({ season, weather }) => {
   const now = new Date();
@@ -42,13 +42,13 @@ const Hero = ({ season, weather }) => {
 
   const [pick] = useState(() => pickHeroImage(now));
   const snow = snowTakeoverActive(now);
-  const src = snow ? { avif: `${SNOW_IMAGE}.avif`, webp: `${SNOW_IMAGE}.webp` } : heroSources(pick);
+  const src = snow ? { webp: SNOW_IMAGE } : heroSources(pick);
 
   const campaignActive = now < new Date('2027-01-01T00:00:00+01:00');
   const headline = snow ? {
-    eyebrow: 'Føremelding · 12. desember',
-    title: 'Tromlet fra Furedalen.\nBest føre på veiene.',
-    lede: 'Flere løyper ble tromlet fredag. I terrenget er det fortsatt svært lite snø. Neste snøfall kan gi nok snø til å ta tråkkemaskinen i bruk.',
+    eyebrow: 'Føremelding · 14. desember',
+    title: 'Løype\u00adprepareringen\nhar startet!',
+    lede: 'Tråkkemaskinen er ute på Kvamskogen! Se bildene fra førerhuset og kartet over hvor det er kjørt.',
   } : campaignActive ? {
     eyebrow: 'Medlemskampanje · Kvamskogen Vel',
     title: 'Bli medlem for 99 kroner.\nStøtt ny bro ved Jonshøgdi.',
@@ -59,7 +59,7 @@ const Hero = ({ season, weather }) => {
     <section className="hero">
       <div className="hero-bg">
         <picture>
-          <source srcSet={src.avif} type="image/avif" />
+          {src.avif && <source srcSet={src.avif} type="image/avif" />}
           <img
             className="hero-photo"
             src={src.webp}
@@ -76,7 +76,7 @@ const Hero = ({ season, weather }) => {
         <div className="hero-actions">
           {snow ? (
             <>
-              <Link className="btn btn-primary" to={SNOW_STORY}>Se hvor det er tromlet</Link>
+              <Link className="btn btn-primary" to={SNOW_STORY}>Se bilder og kart</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
               <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>

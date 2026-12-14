@@ -1,5 +1,19 @@
 [
   {
+    "id": "loypeprepareringen-har-startet-2026",
+    "type": "Nyhet",
+    "date": "2026-12-14",
+    "section": "Løyper",
+    "image": "/assets/photos/winter/prepp-2026.jpg",
+    "imageCredit": "Nypreparert løype sett fra tråkkemaskinen på Kvamskogen.",
+    "title": "Løypeprepareringen har startet!",
+    "lede": "Tråkkemaskinen er ute på Kvamskogen! Se bildene fra førerhuset og kartet over hvor det er kjørt.",
+    "body": "Foran maskinen ligger nysnøen urørt langs bekken. Bak den ligger snøen i fine, jevne riller. Takk til løypekjørerne som er ute i mørket og legger grunnlaget for vinterens skiturer!\n\n## Hvor er det kjørt?\n\nDe grønne linjene viser hvor det er kjørt per 14. desember. Kartet er et øyeblikksbilde. Sjekk det oppdaterte kartet før du legger ut på tur. Det er ikke nødvendigvis satt klassiske spor på alle strekningene.\n\n![Prepareringskart for Kvamskogen 14. desember 2026](/assets/photos/winter/prepp-kart.webp)\n\n[Se oppdatert prepareringskart](/loype)\n\n## Fra førerhuset\n\n![Snøen laver ned mellom hyttene på Kvamskogen.](/assets/photos/winter/prepp-2207.webp)\n\n![Langs bekken lyser arbeidslysene opp veien frem mot broen.](/assets/photos/winter/prepp-2208.webp)",
+    "ctaUrl": "/loype",
+    "ctaLabel": "Sjekk løypestatus",
+    "trailReport": true
+  },
+  {
     "id": "hvitt-men-for-lite-sno-desember-2026",
     "type": "Nyhet",
     "date": "2026-12-12",

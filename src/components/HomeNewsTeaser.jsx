@@ -8,7 +8,7 @@ import { SAK_PATH_PREFIX } from '../lib/aktueltFeed.js';
 // Mens snøsaken står i hero, viser kortet medlemskampanjen i stedet så samme sak ikke vises to ganger.
 const TEASER_ID = snowTakeoverActive()
   ? 'medlemskap-99-kroner-bro-jonshogdi-2026'
-  : 'hvitt-men-for-lite-sno-desember-2026';
+  : 'loypeprepareringen-har-startet-2026';
 
 const HomeNewsTeaser = () => {
   const story = EGNE_SAKER.find((item) => item.id === TEASER_ID);
