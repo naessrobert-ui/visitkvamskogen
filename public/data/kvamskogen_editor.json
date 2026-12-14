@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forside valgt med tydelig vær- og førefokus, supplert av trafikk/vei og plan/hytteutvikling. Egne saker er løftet inn der de er ferske og relevante, sammen med to ferske medieklipp.",
-  "rotation_seed": 20261213,
+  "summary": "Forsiden bør ledes av fersk vær- og førefokusert sak, med støtte fra løyper, trafikk og en lokal egen sak om broen ved Jonshøgdi.",
+  "rotation_seed": 20261214,
   "lead_story": {
     "id": "",
     "title": "Værvarsel for Kvamskogen",
     "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-13&warning=true",
     "source": "tv2.no",
-    "reason": "Ferskest og mest relevant for leserne akkurat nå. Vær/føre er høyest prioritert, og klippet inneholder både dagens forhold og skredfare.",
-    "angle": "Dagens føre og skredvarsel på Kvamskogen",
-    "lede": "Kvamskogen er skyet med minusgrader og snøskredfare, ifølge TV 2s værvarsel.",
+    "reason": "Ferskest relevante sak og høyeste prioritet på vær/føre. Kvamskogen er direkte nevnt, og skredfare gjør dette viktig for leserne nå.",
+    "angle": "Snøskredfare og kulde på Kvamskogen",
+    "lede": "Kvamskogen er oppført med snøskredfare og temperaturer ned mot fem minusgrader.",
     "priority_score": 10
   },
   "featured_stories": [
@@ -20,8 +20,8 @@
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak og svært relevant for løyper/friluft. Nylig publisert og konkret om føre i området.",
-      "angle": "Lokalt løypeføre og snømengde i terrenget",
+      "reason": "Fersk egen sak som passer lesernes behov for føreforhold og løyper. God lokal tyngde og naturlig oppfølging av værbildet.",
+      "angle": "Førerapport fra Furedalen",
       "lede": "",
       "priority_score": 9
     },
@@ -30,47 +30,47 @@
       "title": "Slik var vêret i november",
       "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
       "source": "hf.no",
-      "reason": "Ferskt medieklipp om værutvikling som kan settes i kontekst for Kvamskogen-leserne.",
-      "angle": "Værhistorikk og kulde i regionen",
+      "reason": "Relevant værsak fra i går som forklarer bakteppet for dagens føre. God støtte til hovedsaken.",
+      "angle": "Værbakgrunn for sesongen",
       "lede": "Årets siste haustmånad vart av det kalde slaget.",
       "priority_score": 8
     },
     {
       "id": "",
-      "title": "Klart for bygging, men noko måtte droppast",
-      "url": "https://www.hf.no/nyhende/gront-lys-for-ladestasjon/398298",
-      "source": "hf.no",
-      "reason": "Relevans for plan og hytteutvikling, og ferskere enn de eldre trafikksakene. Gir lokal utviklingsnyhet.",
-      "angle": "Infrastruktur og regulering på Kvamskogen",
-      "lede": "Rådmannen gav 18. november dispensasjon frå reguleringsplanen og rammeløyve til etablering av den offentleg tilgjengelege ladestasjonen på Kvamskogen.",
-      "priority_score": 7
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Knyttet til skisenter og vær, selv om saken er noen dager gammel. Passer som støtte til førefokuset.",
+      "angle": "Skianlegg og værskvis",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
+      "priority_score": 6
     },
     {
-      "id": "",
-      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
-      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
-      "source": "bt.no",
-      "reason": "Trafikk/vei er en prioritert kategori, og klippet kan være nyttig for reisende over fjellet.",
-      "angle": "Viktig trafikkinfo om nattestengninger",
-      "lede": "Arbeidet med tunnelen starter i november, og i desember blir det flere nattestengninger.",
-      "priority_score": 6
+      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
+      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som kan gi bredde på forsiden med lokal dugnad og utvikling, selv om den ikke er ferskest.",
+      "angle": "Lokal dugnad og infrastruktur",
+      "lede": "",
+      "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Føre",
-      "title": "Tromlede strekninger har greit føre",
-      "text": "Egen sak sier at vei har greit føre fra Furedalen, men at det fortsatt er svært lite snø i terrenget."
+      "label": "Redaksjonen",
+      "title": "Prioriter vær og føre øverst",
+      "text": "Dagens front bør tydelig vise skredfare, kulde og løypeforhold før øvrige saker."
     },
     {
-      "label": "Skred",
-      "title": "Skredfare i dagens værvarsel",
-      "text": "TV 2 markerer snøskredfare for Kvamskogen i dag."
+      "label": "Redaksjonen",
+      "title": "Hold trafikkstoff i reserve",
+      "text": "Trafikk- og tunnelstoff er relevant, men dagens vær/føre og løypeoppdatering bør gå foran."
     },
     {
-      "label": "Plan",
-      "title": "Ladestasjon fikk grønt lys",
-      "text": "HF skriver at etableringen av offentlig ladestasjon på Kvamskogen har fått dispensasjon og rammeløyve."
+      "label": "Redaksjonen",
+      "title": "Unngå salgsstoff",
+      "text": "Eiendomsannonser og salgsoppgaver er filtrert ut og skal ikke brukes på forsiden."
     }
   ]
 }
