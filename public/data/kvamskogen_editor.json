@@ -1,76 +1,71 @@
 {
-  "generated_at": "2026-12-14T00:00:00Z",
+  "generated_at": "2026-12-15T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør ledes av fersk vær- og førefokusert sak, med støtte fra løyper, trafikk og en lokal egen sak om broen ved Jonshøgdi.",
-  "rotation_seed": 20261214,
+  "summary": "Forsiden prioriterer ferske saker om føre og løypeaktivitet, med ett eksternt værklipp som hovedsak og to egne oppdateringer som støttesaker.",
+  "rotation_seed": 20261215,
   "lead_story": {
     "id": "",
     "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-13&warning=true",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-14&warning=true",
     "source": "tv2.no",
-    "reason": "Ferskest relevante sak og høyeste prioritet på vær/føre. Kvamskogen er direkte nevnt, og skredfare gjør dette viktig for leserne nå.",
-    "angle": "Snøskredfare og kulde på Kvamskogen",
-    "lede": "Kvamskogen er oppført med snøskredfare og temperaturer ned mot fem minusgrader.",
-    "priority_score": 10
+    "reason": "Ferskeste og mest relevante sak for Kvamskogen i dag, og den treffer prioriteringen vær/føre direkte. Værvarsel med skredfare er viktigst for leserne nå.",
+    "angle": "Føre, snø og eventuell skredfare på Kvamskogen i dag.",
+    "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 14. desember. Sludd. 1°. Føles som −2°. 1 ...",
+    "priority_score": 5
   },
   "featured_stories": [
+    {
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Fersk egen sak fra 14. desember om løypearbeid, og den passer godt sammen med vær/føre som hovedtema. Egne saker bør løftes når de er ferske.",
+      "angle": "Oppdatert status på løypepreparering og hvor det er kjørt.",
+      "lede": "",
+      "priority_score": 5
+    },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Fersk egen sak som passer lesernes behov for føreforhold og løyper. God lokal tyngde og naturlig oppfølging av værbildet.",
-      "angle": "Førerapport fra Furedalen",
+      "reason": "Egen sak som er bare to dager gammel og konkret beskriver føret i terreng og på vei. Gir nyttig lokalstatus til forsiden.",
+      "angle": "Hva som er tromlet, og at terrenget fortsatt har lite snø.",
       "lede": "",
-      "priority_score": 9
+      "priority_score": 5
     },
     {
       "id": "",
-      "title": "Slik var vêret i november",
-      "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
+      "title": "(+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen",
+      "url": "https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306",
       "source": "hf.no",
-      "reason": "Relevant værsak fra i går som forklarer bakteppet for dagens føre. God støtte til hovedsaken.",
-      "angle": "Værbakgrunn for sesongen",
-      "lede": "Årets siste haustmånad vart av det kalde slaget.",
-      "priority_score": 8
-    },
-    {
-      "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Knyttet til skisenter og vær, selv om saken er noen dager gammel. Passer som støtte til førefokuset.",
-      "angle": "Skianlegg og værskvis",
-      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
+      "reason": "Relevant trafikk-/vegnyhet fra Kvam som fortsatt er omtalt i mediene, men eldre enn dagens mest relevante føre- og løypesaker.",
+      "angle": "Trafikk og vegsikkerhet i lokalt nyhetsbilde.",
+      "lede": "Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova.",
       "priority_score": 6
     },
     {
-      "id": "medlemskap-99-kroner-bro-jonshogdi-2026",
-      "title": "Bli medlem for 99 kroner og bidra til ny bro ved Jonshøgdi",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som kan gi bredde på forsiden med lokal dugnad og utvikling, selv om den ikke er ferskest.",
-      "angle": "Lokal dugnad og infrastruktur",
-      "lede": "",
-      "priority_score": 5
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Tematisk sterk trafikk-sak for Kvamskogen, men eldre enn de ferskeste oppdateringene og derfor nedprioritert som støtte.",
+      "angle": "Glatt føre og trafikkproblemer på Kvamskogen.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
       "label": "Redaksjonen",
-      "title": "Prioriter vær og føre øverst",
-      "text": "Dagens front bør tydelig vise skredfare, kulde og løypeforhold før øvrige saker."
-    },
-    {
-      "label": "Redaksjonen",
-      "title": "Hold trafikkstoff i reserve",
-      "text": "Trafikk- og tunnelstoff er relevant, men dagens vær/føre og løypeoppdatering bør gå foran."
+      "title": "Hold fokus på føre og løype",
+      "text": "Forsiden bør fortsatt dreies mot vær, skiføre og praktisk status for folk som skal opp på Kvamskogen."
     },
     {
       "label": "Redaksjonen",
       "title": "Unngå salgsstoff",
-      "text": "Eiendomsannonser og salgsoppgaver er filtrert ut og skal ikke brukes på forsiden."
+      "text": "Hyttepris-sakene fra Norheimsund er eksterne klipp, men de er ikke prioriterte for denne forsiden nå."
     }
   ]
 }

@@ -2,6 +2,16 @@
 
 ## Viktig nå
 
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T05:13:03+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,18 +52,28 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
-### (+) Store gap på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-09-20T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
-- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
 
 ## Siste saker
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-14T09:32:18+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-14&warning=true
+- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/sleet.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 14. desember. Sludd. 1°. Føles som −2°. 1 ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T05:13:03+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Slik var vêret i november
 - Kilde: hf.no
@@ -65,35 +85,15 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-13T09:35:09+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-13&warning=true
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/snow.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 13. desember. Skyet. −5°. Føles som −10°.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Værvarsel for Kvamskogen - TV 2 Vær
-- Kilde: tv2.no
+### Dette ble prisen for den lille hytta i Norheimsund
+- Kilde: bt.no
 - Feed: Google News RSS
-- Publisert: 2026-12-11T09:31:29+00:00
-- Lenke: https://www.tv2.no/vaer/Kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA%3D?date=2026-12-25
-- Bilde: https://aws15.tv2.no/weather/60/icons/weather-symbol/tv2/cloudy-light-night.svg
-- Kort sammendrag/snippet: Været der du er og der du reiser til. Værvarsel time for time og langtidsvarsel for 8 millioner steder i Norge og verden.
+- Publisert: 2026-12-10T20:10:13+00:00
+- Lenke: https://news.google.com/rss/articles/CBMingFBVV95cUxNdTM1N29GT1pmTUFYRVo0V19QTUJSanZxS3JWSkRyRXczQk9mMEFaVEF4MFpGbHVwcHl6dlhUd09zVWNKUmJpQUxFclIyRXU3M1ZSNGM5WUxKNHR6eWhiV1lGYnU2MHlPZzlvaVBFajFhSjlRT25yWVVpT001RVZaS1Zrc09uS0xUQVBEa1lYVTZPMzliOVZXaHVJWEcxdw?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Dette ble prisen for den lille hytta i Norheimsund Bergens Tidende
 - Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
-- Kilde: ba.no
-- Feed: Google News RSS
-- Publisert: 2026-12-05T16:18:05+00:00
-- Lenke: https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104
-- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1796483231000/bergen/2026/12/5/15/IMG_0714.jpg?chk=7E97ED
-- Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
