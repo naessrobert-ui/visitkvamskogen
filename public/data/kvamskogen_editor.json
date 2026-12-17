@@ -2,75 +2,75 @@
   "generated_at": "2026-12-17",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer ferske og relevante Kvamskogen-saker med tydelig vekt på løype/føre og trafikk. Hovedsak er en egen redaksjonell sak om løypepreparering, støttet av ferske og temarelevante medieklipp om vær, føre og trafikk, samt en egen sak om snøutsikter.",
+  "summary": "Forsiden prioriterer ferske vinterforhold på Kvamskogen, med en egen sak som hovedsak og nylige medieklipp om vær og trafikk som støtte. Eldre hytte- og planstoff er holdt tilbake fordi ferskere saker finnes.",
   "rotation_seed": 20261217,
   "lead_story": {
     "id": "loypeprepareringen-har-startet-2026",
     "title": "Løypeprepareringen har startet!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra 14. desember og svært relevant for sesong, løyper og friluft. Den passer best som hovedsak på en Kvamskogen-forside.",
-    "angle": "Løype og føre",
+    "reason": "Fersk egen sak fra 14. desember, klart relevant for løyper/friluft og mest aktuell blant de ferske lokalsakene.",
+    "angle": "Sesongstart og status på løypearbeidet på Kvamskogen.",
     "lede": "",
-    "priority_score": 98
+    "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Ferskt medieklipp med klar sesongrelevans og direkte kobling til vær og føre på Kvamskogen.",
-      "angle": "Vær/føre og sesongstart",
-      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
-      "priority_score": 90
+      "title": "Slik var vêret i november",
+      "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
+      "source": "hf.no",
+      "reason": "Ferskt medieklipp som gir værbakgrunn og passer godt inn i vinterføre-temaet.",
+      "angle": "Vær- og førebakgrunn inn mot vinteren.",
+      "lede": "November var preget av kulde, ifølge artikkelen.",
+      "priority_score": 5
     },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som gir oppdatert status på føre og løypearbeid, og passer godt sammen med hovedsaken.",
-      "angle": "Løypepreparering og føreforhold",
+      "reason": "Egen sak med tydelig vinterstatus og løypeinformasjon, fortsatt relevant og fersk nok til forsiden.",
+      "angle": "Status på føre og hva som er kjørt/tromlet.",
       "lede": "",
-      "priority_score": 88
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Relevant ferskt klipp om skianlegg og værforhold, selv om det er litt eldre enn de ferskeste sakene.",
+      "angle": "Vær som påvirker skiåpning og aktivitet i området.",
+      "lede": "Skisenteret åpnet ikke som planlagt fordi været var surt og bløtt.",
+      "priority_score": 4
     },
     {
       "id": "",
       "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
       "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
       "source": "bt.no",
-      "reason": "Tematisk relevant trafikkmelding som følger prioriteringen om vei og trafikk, selv om saken er eldre enn 7 dager.",
-      "angle": "Vei og trafikksikkerhet",
-      "lede": "Politiet med klar oppfordring.",
-      "priority_score": 76
-    },
-    {
-      "id": "",
-      "title": "Slik var vêret i november",
-      "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
-      "source": "hf.no",
-      "reason": "Bakgrunnsstoff om vær som gir kontekst til snø- og føreforhold, men er mindre direkte enn de andre valgene.",
-      "angle": "Værmønster og bakgrunn",
-      "lede": "Årets siste haustmånad vart av det kalde slaget.",
-      "priority_score": 70
+      "reason": "Trafikksak som er tematisk viktig for Kvamskogen, men eldre enn de ferskeste vinter- og løypesakene.",
+      "angle": "Trafikk og føre på fjellet.",
+      "lede": "To biler skal ha sklidd av veien på Kvamskogen.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Intern vurdering",
-      "title": "Hyttesalg og eiendomsstoff er sortert bort",
-      "text": "BT-saken om Kvamskogen 675 er ikke valgt til forsiden fordi den er et eiendoms-/salgsoppslag."
+      "label": "Internt",
+      "title": "Hold hytteannonser ute",
+      "text": "Klipp om hyttesalg er ikke prioritert på forsiden siden det er salgsstoff og ikke redaksjonell sak for publikum."
     },
     {
-      "label": "Intern vurdering",
-      "title": "Eldre saker holdes nede i prioritet",
-      "text": "Saker fra november brukes bare som støtte, siden ferske desembersaker finnes og dekker de viktigste temaene."
+      "label": "Internt",
+      "title": "Plan- og utviklingsstoff kan vente",
+      "text": "Sak om gangvei og nye hytter er relevant, men nedprioriteres nå fordi vinterføre og løypeoppdateringer er mer aktuelle."
     },
     {
-      "label": "Intern vurdering",
-      "title": "Førstevalg på tema",
-      "text": "Løype/føre er viktigst i denne puljen, med trafikk og vær som tydelige støttespor."
+      "label": "Internt",
+      "title": "Blanding på forsiden",
+      "text": "Forsiden bør ha både egenprodusert innhold og ett til to eksterne klipp; vinterføre og trafikk gir best miks i dag."
     }
   ]
 }

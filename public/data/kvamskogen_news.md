@@ -42,13 +42,13 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
-### (+) Desse eigedomane i Kvam fekk ny eigar i september
+### (+) Store gap på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-10-08T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
-- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
+- Publisert: 2026-09-20T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/store-gap-pa-kvamskogen/379857
+- Bilde: https://image.hf.no/369460.jpg?imageId=369460&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Vestland fylkeskommune har målt farten på to punkt på fylkesveg 49 på Kvamskogen. Ved Teigaberg køyrde kvar femte bilist over fartsgrensa.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
@@ -84,6 +84,16 @@
 - Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
+
+### (+) Bil køyrde i grøfta på Kvamskogen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-30T08:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
@@ -154,16 +164,6 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
-### (+) Desse eigedomane i Kvam fekk ny eigar i september
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-10-08T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
-- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### (+) – Feil forståing av arbeidet
 - Kilde: hf.no
