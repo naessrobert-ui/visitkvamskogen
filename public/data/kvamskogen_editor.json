@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger fersk værmelding og skiføre, med en egen redaksjonell sak som hovedsak og en ekstern værmelding som støtte. Eldre saker om hytteutvikling, trafikk og lokalt vinterføre er valgt med forsiktighet i henhold til ferskhet og tematisk relevans.",
-  "rotation_seed": 20261216,
+  "summary": "Forsiden vektlegger ferske egne saker om løypepreparering og føre, kombinert med en fersk ekstern sak om hyttesalg. Eldre trafikk-, vær- og planstoff er ikke løftet fordi det finnes ferskere og mer relevante alternativer.",
+  "rotation_seed": 20261217,
   "lead_story": {
     "id": "loypeprepareringen-har-startet-2026",
     "title": "Løypeprepareringen har startet!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Egen sak og svært fersk, direkte relevant for løyper/friluft og vinterbruk på Kvamskogen. Bør løftes foran eldre saker.",
-    "angle": "Vinteraktivitet og status i løypene",
+    "reason": "Fersk egen sak fra 14. desember med tydelig lokal relevans og høy aktualitet for vinterpublikummet.",
+    "angle": "Vinterføre og løypekjøring på Kvamskogen",
     "lede": "",
     "priority_score": 95
   },
   "featured_stories": [
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-15&warning=true",
-      "source": "tv2.no",
-      "reason": "Svært fersk og relevant for vær/føre, som er høyeste prioritet for forsiden.",
-      "angle": "Vær og føreforhold det nærmeste døgnet",
-      "lede": "TV 2 viser snøskredfare og sludd for Kvamskogen 15. desember.",
-      "priority_score": 94
-    },
-    {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er relevant for løype- og føreforhold, og den gir lokal status fra bakken.",
-      "angle": "Førestatus i terreng og på vei",
+      "reason": "Fersk egen oppdatering om føre og løypearbeid, relevant som støtte til hovedsaken.",
+      "angle": "Førestatus og løypepreparering",
       "lede": "",
-      "priority_score": 83
+      "priority_score": 90
     },
     {
       "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Tematisk sterk vinter-/skisak, men eldre enn ferskere vær- og løypeoppdateringer. Brukes som støtte.",
-      "angle": "Skisenter og værstans i oppkjøringen til sesongen",
-      "lede": "BA skriver at skisenteråpningen i Eikedalen ble utsatt fordi været var for surt og bløtt.",
-      "priority_score": 68
-    },
-    {
-      "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
+      "url": "https://www.bt.no/husoghjem/hyttesalg/i/Br3lrg/hytta-i-norheimsund-er-57-kvadratmeter-naa-er-den-solgt-for-200-000-kroner",
       "source": "bt.no",
-      "reason": "Trafikksak som passer prioriteringene, men er eldre og bør ligge under de ferskeste vinter- og føresakene.",
-      "angle": "Vintertrafikk og utfordringer på veien over Kvamskogen",
-      "lede": "Bergens Tidende meldte at to biler hadde sklidd av veien på Kvamskogen.",
+      "reason": "Fersk ekstern sak fra 14. desember som gir en relevant blanding av lokal eiendom/hytteinteresse uten å være reklame.",
+      "angle": "Hyttemarked og lokal interesse",
+      "lede": "Kvamskogen 675 har fått ny eier, og saken handler om hva fritidseiendommen kostet.",
+      "priority_score": 82
+    },
+    {
+      "id": "",
+      "title": "Slik var vêret i november",
+      "url": "https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139",
+      "source": "hf.no",
+      "reason": "Værrelatert stoff er prioritert tema, men denne saken er eldre enn andre ferske alternativer og brukes derfor som støtte.",
+      "angle": "Vær og føreforhold i regionen",
+      "lede": "",
       "priority_score": 60
+    },
+    {
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak med vinterprofil som kan fungere som lett, lokal støtte i en fortsatt snø-usikker periode.",
+      "angle": "Snøprognose og lokal vinterinteresse",
+      "lede": "",
+      "priority_score": 55
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonen",
-      "title": "Hytte-/salgsstoff er nedprioritert",
-      "text": "BT-saken om solgt fritidseiendom er ikke valgt som profilert sak fordi eiendomsannonser og salgsstoff ikke skal løftes."
+      "label": "Til redaksjonen",
+      "title": "Fokus på føre og løypestatus",
+      "text": "Forsiden bør tydelig signalere at vinteraktivitet og løypekjøring er hovedfortellingen nå."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Gamle trafikk- og kriminalsaker holdes ute",
-      "text": "Saker fra november om ruskjøring og tidligere trafikkhendelser er vurdert som for gamle og mindre relevante enn fersk vinterinformasjon."
+      "label": "Til redaksjonen",
+      "title": "Unngå eldre trafikkstoff",
+      "text": "De eldste trafikk- og tunnelklippene er relevante tema, men faller utenfor ferskhetsprioriteten denne gangen."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Plan/hytteutvikling kan tas senere",
-      "text": "Saken om gangvei og nye hytter er relevant tematisk, men prioriteres lavere nå fordi det mangler ferskhet."
+      "label": "Til redaksjonen",
+      "title": "Blanding av egne saker og medieklipp",
+      "text": "Utvalget har to egne saker og to eksterne klipp for å holde en god lokal miks."
     }
   ]
 }
