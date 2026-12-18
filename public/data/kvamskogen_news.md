@@ -75,16 +75,6 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
-### Slik var vêret i november
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
-- Publisert: 2026-12-13T13:15:00+00:00
-- Lenke: https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139
-- Bilde: https://image.hf.no/398163.jpg?imageId=398163&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
-- Kort sammendrag/snippet: Årets siste haustmånad vart av det kalde slaget. Delar av Vestlandet var svært kaldt og ekstremt kal ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
 - Feed: Google News RSS

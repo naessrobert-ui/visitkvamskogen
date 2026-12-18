@@ -2,36 +2,26 @@
   "generated_at": "2026-12-18T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger fersk vær-/førefokus, med en egen sak om løypepreparering som hovedsak og et værvarsel som støtte. Blant støttesakene er det også valgt en egen sak om føre i flere løyper, samt relevante medieklipp om værsituasjonen og trafikk/glatt føre. Eiendoms- og salgsstoff er utelatt.",
+  "summary": "Forsiden prioriterer fersk vær- og føremelding, med løypepreparering som egen sak og en ny ekstern sak om værvarslet. Jeg har også tatt med en relevant, fersk trafikk- og vinterføre-sak samt en lokal sak om løypeforhold for å gi bredde uten å løfte eldre hytte-/salgsstoff.",
   "rotation_seed": 20261218,
   "lead_story": {
-    "id": "loypeprepareringen-har-startet-2026",
-    "title": "Løypeprepareringen har startet!",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak innen et prioritert tema (løyper/friluft). Egne saker skal løftes når de er ferske, og denne er kun fire dager gammel.",
-    "angle": "Sesongstart og oppdatert status for skiløypene på Kvamskogen.",
-    "lede": "",
+    "id": "",
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-17&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskeste og mest relevante sak i utvalget; vær/føre er høyeste prioritet, og saken er bare én dag gammel.",
+    "angle": "Vær og føreforhold på Kvamskogen med snøskredfare nevnt i varselet.",
+    "lede": "Kvamskogen får et værvarsel som blant annet nevner snøskredfare.",
     "priority_score": 5
   },
   "featured_stories": [
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-17&warning=true",
-      "source": "tv2.no",
-      "reason": "Fersk eksternt medieklipp fra prioritert tema vær/føre, publisert dagen før.",
-      "angle": "Leserne trenger oppdatert vær- og skredinformasjon før ferdsel i området.",
-      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare.",
-      "priority_score": 5
-    },
-    {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak med tydelig førefokus og fortsatt relevant for løypebrukerne. Gir praktisk status om hvor det er kjørt.",
-      "angle": "Oppdatert føremelding fra løypekjører med konkret status for traseene.",
+      "reason": "Egen sak innenfor løyper/friluft og svært fersk; viktig å løfte egne oppdateringer når de er aktuelle.",
+      "angle": "Løypepreparering og status fra tråkkemaskinen på Kvamskogen.",
       "lede": "",
       "priority_score": 5
     },
@@ -40,37 +30,47 @@
       "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
       "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
       "source": "bt.no",
-      "reason": "Relevant trafikkstoff innen prioritert tema vei/trafikk, selv om det er eldre enn 7 dager. Brukes som støtte fordi saken er konkret og lokal.",
-      "angle": "Trafikk og føre på Kvamskogen har direkte leserinteresse når forholdene er glatte.",
-      "lede": "Politiet med klar oppfordring.",
+      "reason": "Relevant trafikk-/føre-sak, selv om den ikke er helt fersk; passer godt inn med vinterføre og sikkerhet.",
+      "angle": "Glatt føre og trafikk på Kvamskogen.",
+      "lede": "",
       "priority_score": 6
     },
     {
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som utfyller hovedsaken om føre og viser konkret løypestatus.",
+      "angle": "Status fra løypekjører og forholdene i terrenget.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
       "id": "",
-      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
-      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
-      "source": "bt.no",
-      "reason": "Trafikk- og veistoff som kan påvirke reisende til og fra Kvamskogen, selv om saken er eldre.",
-      "angle": "Stengninger og anleggsarbeid i tilknytning til ruta inn mot området.",
-      "lede": "Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.",
-      "priority_score": 6
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Gir ekstra bredde på vær- og vintersesongtemaet, men er eldre enn de ferskeste sakene.",
+      "angle": "Skisenter og værutfordringer i Furudalen.",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonell prioritet",
-      "title": "Vær og føre styrer forsiden",
-      "text": "Kombinasjonen av ferskt værvarsel og egen løypesak gir tydelig sesongprofil."
+      "label": "Ikke valgt",
+      "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
+      "text": "Eldre og salgsrelatert stoff; passer ikke på forsiden nå."
     },
     {
-      "label": "Utvalg",
-      "title": "Eiendomsstoff er sortert bort",
-      "text": "Hyttesalg og prisstoff er ikke valgt ut, i tråd med redaksjonslinjen."
+      "label": "Ikke valgt",
+      "title": "Dette ble prisen for den lille hytta i Norheimsund",
+      "text": "Hyttesalg/eiendom, og dermed ikke et prioriteringsvalg her."
     },
     {
-      "label": "Balanse",
-      "title": "Blanding av egne saker og medieklipp",
-      "text": "Forsiden har nå både to egne saker og to eksterne klipp med lokal relevans."
+      "label": "Ikke valgt",
+      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
+      "text": "Relevant planstoff, men eldre enn de ferskeste vinter- og føresakene i denne runden."
     }
   ]
 }
