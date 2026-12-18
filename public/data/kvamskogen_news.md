@@ -85,6 +85,16 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
+### Dette ble prisen for den lille hytta i Norheimsund
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-10T20:10:13+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Dette ble prisen for den lille hytta i Norheimsund Bergens Tidende
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
 ### Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side
 - Kilde: ba.no
 - Feed: Google News RSS
