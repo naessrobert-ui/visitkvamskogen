@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T00:00:00+00:00",
+  "generated_at": "2026-12-19",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsidevalg med tydelig vekt på ferskt føre- og løypestoff, supplert med en aktuell tur/veg-sak. Hovedsak er et ferskt værvarsel fra Kvamskogen; egne løypesaker løftes som støtte for å gi både førestatus og aktivitet på fjellet.",
+  "summary": "Forsiden prioriterer fersk vei-/førefokusert dekning med én egen sak løftet, støttet av en fersk sak om vinterbrøyting og dagens værvarsel. I tillegg tas en relevant, fersk lokal veisak inn som støtte, mens eldre hyttesaker og reklamepregede treff er utelatt.",
   "rotation_seed": 20261219,
   "lead_story": {
     "id": "",
     "title": "Værvarsel for Kvamskogen",
     "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true",
     "source": "tv2.no",
-    "reason": "Ferskeste og mest relevante saken i dagens input. Vær/føre er høyeste prioritet, og saken er publisert i går.",
-    "angle": "Vær og føre på Kvamskogen med mulig snøskredfare.",
-    "lede": "TV 2 melder om skyet vær, 2 grader og snøskredfare på Kvamskogen.",
+    "reason": "Fersk og relevant for føre, skred og dagens forhold på Kvamskogen; høyeste aktualitet sammen med vær/føre-prioriteten.",
+    "angle": "Vær og føre påvirker alt fra kjøring til aktivitet i området.",
+    "lede": "Kvamskogen har varslet snøskredfare og skyet vær med lav temperatur.",
     "priority_score": 5
   },
   "featured_stories": [
@@ -20,42 +20,47 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som er fersk nok til å løftes, og som passer direkte med interesse for løyper/friluft.",
-      "angle": "Løypekjøring og første status fra fjellet.",
+      "reason": "Egen redaksjonell sak og fortsatt relevant for skiløpere; god lokal balanse i forsiden.",
+      "angle": "Viser at sesongen er i gang og gir leserne konkret status fra terrenget.",
       "lede": "",
       "priority_score": 5
     },
     {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak om føre og løypearbeid, relevant som støttesak sammen med dagens værvarsel.",
-      "angle": "Status på føre i løypene fra Furedalen.",
-      "lede": "",
-      "priority_score": 5
+      "id": "",
+      "title": "(+) – Nei til brøyting!",
+      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+      "source": "hf.no",
+      "reason": "Fersk sak om vinterbrøyting, direkte knyttet til vei/føre og lokal konflikt rundt tilgjengelighet.",
+      "angle": "Brøytespørsmål er en tydelig lokal sak med praktisk betydning for hyttefolk og trafikk.",
+      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
+      "priority_score": 7
     },
     {
-      "id": "Kvamskogen - Eggjasete - Neteland",
-      "title": "Kvamskogen - Eggjasete - Neteland",
-      "url": "https://ut.no/kart/tur/1112890/kvamskogen-eggjasete-neteland",
-      "source": "ut.no",
-      "reason": "Aktuell tur/veg-relatert sak som gir et ekstra brukspunkt for leserne, og er innenfor prioriterte tema.",
-      "angle": "Turforslag og vegnær ruteinformasjon.",
-      "lede": "UT.no beskriver en tur fra Kvamskogen via Eggjasete til Neteland.",
-      "priority_score": 4
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Selv om saken er eldre, er den fortsatt relevant som trafikksikkerhetsstøtte til dagens føre-tema.",
+      "angle": "Understreker risikoen ved glatt føre på Kvamskogen.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonen",
-      "title": "Få frem førestatus først",
-      "text": "Forsiden bør tydelig signalisere vær, føre og løyper i ingress/teaserrekkefølgen i dag."
+      "label": "Ut",
+      "title": "Kvamskogen - Eggjasete - Neteland",
+      "text": "Turkart/stiopplysning er relevant, men lavere nyhetsverdi enn dagens føre- og veisaker."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Unngå eldre kampanje- og medlemsaker",
-      "text": "Medlemskap, julegate og brokampanje er for gamle til å konkurrere med dagens ferske føreinnhold."
+      "label": "Utelatt",
+      "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
+      "text": "Hyttesalg er ikke prioritert og kan ligne eiendomsinnhold."
+    },
+    {
+      "label": "Utelatt",
+      "title": "Dette ble prisen for den lille hytta i Norheimsund",
+      "text": "Eiendoms-/salgsstoff skal ikke velges."
     }
   ]
 }
