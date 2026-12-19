@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-19T00:00:00Z",
+  "model": "gpt-5.4-mini",
+  "source": "openai",
+  "summary": "Forsiden prioriterer føre og brøyting, med en fersk ekstern sak som hovedsak og en blanding av egne løypeoppdateringer og lokale medieklipp.",
+  "rotation_seed": 20261219,
+  "lead_story": {
+    "id": "",
+    "title": "– Nei til brøyting!",
+    "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+    "source": "hf.no",
+    "reason": "Fersk sak fra i går om vinterbrøyting på Byrkjesetevegen, som treffer prioriterte temaet vei/trafikk og er mer aktuell enn eldre saker.",
+    "angle": "Lokalt vedtak/uenighet om vinterbrøyting på Kvamskogen.",
+    "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
+    "priority_score": 7
+  },
+  "featured_stories": [
+    {
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak fra 14. desember om løypepreparering, relevant for friluft og ferskere enn de fleste eldre klipp.",
+      "angle": "Egen oppdatering om at tråkkemaskinen er i gang.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Værvarsel for Kvamskogen",
+      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true",
+      "source": "tv2.no",
+      "reason": "Aktuelt vær- og føreklipp som passer forsiden godt i desember, selv om det ikke er en lokal nyhetssak.",
+      "angle": "Vær og skredfare for Kvamskogen.",
+      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge.",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Relevante trafikk-/føreklipp, men eldre enn ferskere alternativ og derfor bare støtte.",
+      "angle": "Glatt føre og trafikk på Kvamskogen.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 6
+    },
+    {
+      "id": "",
+      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
+      "source": "hf.no",
+      "reason": "Eldre trafikkhendelse som fortsatt er tematisk relevant, men lavere prioritet enn dagens ferskere sak om brøyting.",
+      "angle": "Trafikkhendelse på vinterføre.",
+      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
+      "priority_score": 5
+    }
+  ],
+  "quick_notes": [
+    {
+      "label": "Redaksjonen",
+      "title": "Ikke bruk hyttesalg/salgsoppgaver",
+      "text": "BT-sakene om hyttesalg er rene eiendomsannonser/markedssaker og skal ikke løftes."
+    },
+    {
+      "label": "Redaksjonen",
+      "title": "Føre og friluft bør dominere",
+      "text": "Forsiden bør holde seg til vei/føre, løypekjøring og vær; de øvrige sakene passer bedre som korte støtter."
+    },
+    {
+      "label": "Redaksjonen",
+      "title": "Egne saker er fortsatt aktuelle",
+      "text": "Løypeprepareringen fra 14. desember kan brukes som egen profilert sak, selv om den ikke er helt fersk."
+    }
+  ]
+}
