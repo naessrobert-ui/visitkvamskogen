@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T00:00:00Z",
+  "generated_at": "2026-12-19T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer føre og brøyting, med en fersk ekstern sak som hovedsak og en blanding av egne løypeoppdateringer og lokale medieklipp.",
+  "summary": "Forsidevalg med tydelig vekt på ferskt føre- og løypestoff, supplert med en aktuell tur/veg-sak. Hovedsak er et ferskt værvarsel fra Kvamskogen; egne løypesaker løftes som støtte for å gi både førestatus og aktivitet på fjellet.",
   "rotation_seed": 20261219,
   "lead_story": {
     "id": "",
-    "title": "– Nei til brøyting!",
-    "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
-    "source": "hf.no",
-    "reason": "Fersk sak fra i går om vinterbrøyting på Byrkjesetevegen, som treffer prioriterte temaet vei/trafikk og er mer aktuell enn eldre saker.",
-    "angle": "Lokalt vedtak/uenighet om vinterbrøyting på Kvamskogen.",
-    "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
-    "priority_score": 7
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskeste og mest relevante saken i dagens input. Vær/føre er høyeste prioritet, og saken er publisert i går.",
+    "angle": "Vær og føre på Kvamskogen med mulig snøskredfare.",
+    "lede": "TV 2 melder om skyet vær, 2 grader og snøskredfare på Kvamskogen.",
+    "priority_score": 5
   },
   "featured_stories": [
     {
@@ -20,57 +20,42 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak fra 14. desember om løypepreparering, relevant for friluft og ferskere enn de fleste eldre klipp.",
-      "angle": "Egen oppdatering om at tråkkemaskinen er i gang.",
+      "reason": "Egen sak som er fersk nok til å løftes, og som passer direkte med interesse for løyper/friluft.",
+      "angle": "Løypekjøring og første status fra fjellet.",
       "lede": "",
       "priority_score": 5
     },
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true",
-      "source": "tv2.no",
-      "reason": "Aktuelt vær- og føreklipp som passer forsiden godt i desember, selv om det ikke er en lokal nyhetssak.",
-      "angle": "Vær og skredfare for Kvamskogen.",
-      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge.",
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak om føre og løypearbeid, relevant som støttesak sammen med dagens værvarsel.",
+      "angle": "Status på føre i løypene fra Furedalen.",
+      "lede": "",
       "priority_score": 5
     },
     {
-      "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
-      "source": "bt.no",
-      "reason": "Relevante trafikk-/føreklipp, men eldre enn ferskere alternativ og derfor bare støtte.",
-      "angle": "Glatt føre og trafikk på Kvamskogen.",
-      "lede": "Politiet med klar oppfordring.",
-      "priority_score": 6
-    },
-    {
-      "id": "",
-      "title": "(+) Bil køyrde i grøfta på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773",
-      "source": "hf.no",
-      "reason": "Eldre trafikkhendelse som fortsatt er tematisk relevant, men lavere prioritet enn dagens ferskere sak om brøyting.",
-      "angle": "Trafikkhendelse på vinterføre.",
-      "lede": "Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen.",
-      "priority_score": 5
+      "id": "Kvamskogen - Eggjasete - Neteland",
+      "title": "Kvamskogen - Eggjasete - Neteland",
+      "url": "https://ut.no/kart/tur/1112890/kvamskogen-eggjasete-neteland",
+      "source": "ut.no",
+      "reason": "Aktuell tur/veg-relatert sak som gir et ekstra brukspunkt for leserne, og er innenfor prioriterte tema.",
+      "angle": "Turforslag og vegnær ruteinformasjon.",
+      "lede": "UT.no beskriver en tur fra Kvamskogen via Eggjasete til Neteland.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
       "label": "Redaksjonen",
-      "title": "Ikke bruk hyttesalg/salgsoppgaver",
-      "text": "BT-sakene om hyttesalg er rene eiendomsannonser/markedssaker og skal ikke løftes."
+      "title": "Få frem førestatus først",
+      "text": "Forsiden bør tydelig signalisere vær, føre og løyper i ingress/teaserrekkefølgen i dag."
     },
     {
       "label": "Redaksjonen",
-      "title": "Føre og friluft bør dominere",
-      "text": "Forsiden bør holde seg til vei/føre, løypekjøring og vær; de øvrige sakene passer bedre som korte støtter."
-    },
-    {
-      "label": "Redaksjonen",
-      "title": "Egne saker er fortsatt aktuelle",
-      "text": "Løypeprepareringen fra 14. desember kan brukes som egen profilert sak, selv om den ikke er helt fersk."
+      "title": "Unngå eldre kampanje- og medlemsaker",
+      "text": "Medlemskap, julegate og brokampanje er for gamle til å konkurrere med dagens ferske føreinnhold."
     }
   ]
 }
