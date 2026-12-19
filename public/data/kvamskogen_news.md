@@ -2,6 +2,16 @@
 
 ## Viktig nå
 
+### (+) – Nei til brøyting!
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-12-18T21:07:00+00:00
+- Lenke: https://www.hf.no/nyhende/nei-til-broyting/375209
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
+- Viktighetsscore: 7
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,28 +52,38 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-17T09:28:13+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-17&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/partly-cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 17. desember. Tåke. 1°. Føles som −2°. 2 ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
 
 ## Siste saker
 
+### (+) – Nei til brøyting!
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-12-18T21:07:00+00:00
+- Lenke: https://www.hf.no/nyhende/nei-til-broyting/375209
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
+- Viktighetsscore: 7
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
 - Feed: Google Alerts RSS
-- Publisert: 2026-12-17T09:28:13+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-17&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/partly-cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 17. desember. Tåke. 1°. Føles som −2°. 2 ...
+- Publisert: 2026-12-18T09:24:53+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 18. desember. Skyet. 2°. Føles som −2°. 3 ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Kvamskogen - Eggjasete - Neteland
+- Kilde: ut.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-18T08:29:17+00:00
+- Lenke: https://ut.no/kart/tur/1112890/kvamskogen-eggjasete-neteland
+- Bilde: https://res.cloudinary.com/ntb/image/upload/w_1280,q_80,f_auto/v1/trips/cc1ka5yompiv8ibzmazo
+- Kort sammendrag/snippet: Følg vegen mot stølen Longavotni, men ta til venstre i vegkryss like før. Følg vegen til endes og gå vidare på sti. Stien (vart rydda att i 2017) ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for ut.no; Temaord: veg
 
 ### Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.
 - Kilde: bt.no
@@ -74,6 +94,16 @@
 - Kort sammendrag/snippet: Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen. Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### Slik var vêret i november
+- Kilde: hf.no
+- Feed: Hordaland Folkeblad forside
+- Publisert: 2026-12-13T13:15:00+00:00
+- Lenke: https://www.hf.no/nyhende/svaert-kald-og-torr-slutt-pa-hausten/398139
+- Bilde: https://image.hf.no/398163.jpg?imageId=398163&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
+- Kort sammendrag/snippet: Årets siste haustmånad vart av det kalde slaget. Delar av Vestlandet var svært kaldt og ekstremt kal ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
