@@ -55,6 +55,26 @@
 
 ## Siste saker
 
+### Nedslående julenyheter: – Ikke la været påvirke deg
+- Kilde: bt.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-20T06:23:36+00:00
+- Lenke: https://www.bt.no/hendelser/i/GPQ5J4/slik-blir-julevaeret-i-bergen
+- Bilde: https://akamai.vgc.no/v2/images/645e82e9-4782-3bc8-9843-9f83fbac69d8?fit=crop&h=675&upscale=true&w=1200&s=895104f9cc31ee36ac4bad026ccaf93a372d0405
+- Kort sammendrag/snippet: Bergens Tidende arbeider etterVær Varsom-plakatensregler for god presseskikk. Adresse. Lars Hilles gate 30 / Odd Frantzens plass 5, 5008 Bergen.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### Lite brukt, men nærmer seg 20år Kvamskogen | FINN-torget
+- Kilde: finn.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-19T18:24:56+00:00
+- Lenke: https://www.finn.no/recommerce/forsale/item/483127901
+- Bilde: https://images.finncdn.no/dynamic/1280w/item/483127901/2f785168-2189-4c2c-8551-4bd82f32a781
+- Kort sammendrag/snippet: Stått mange år ubrukt på hytte i Eikedalen ved Kvamskogen . Noen år siden testet sist. Har nå kommet ut på terassen. Må hentes med sekkejul/ 2 ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for finn.no; Temaord: hytte
+
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -64,26 +84,6 @@
 - Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-18T09:24:53+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-18&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 18. desember. Skyet. 2°. Føles som −2°. 3 ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Kvamskogen - Eggjasete - Neteland
-- Kilde: ut.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-18T08:29:17+00:00
-- Lenke: https://ut.no/kart/tur/1112890/kvamskogen-eggjasete-neteland
-- Bilde: https://res.cloudinary.com/ntb/image/upload/w_1280,q_80,f_auto/v1/trips/cc1ka5yompiv8ibzmazo
-- Kort sammendrag/snippet: Følg vegen mot stølen Longavotni, men ta til venstre i vegkryss like før. Følg vegen til endes og gå vidare på sti. Stien (vart rydda att i 2017) ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for ut.no; Temaord: veg
 
 ### Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.
 - Kilde: bt.no
