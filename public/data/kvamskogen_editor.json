@@ -1,76 +1,66 @@
 {
-  "generated_at": "2026-12-20T00:00:00Z",
+  "generated_at": "2026-12-20T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden settes på vinterføre og vegsaker, med én egen sak som hovedsak og ferske medieklipp om brøyting og julevær som støtte.",
+  "summary": "Forsidevalg med vekt på fersk trafikk-/føre-sak, supplert med egen sak om løypearbeid og en lokal veisak. Rene reklame- og salgsinnslag er utelatt.",
   "rotation_seed": 20261220,
   "lead_story": {
-    "id": "hvitt-men-for-lite-sno-desember-2026",
-    "title": "Flere løyper er tromlet fra Furedalen",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Egen sak, relevant for løyper/friluft og fersk nok til å løftes. Gir god lokal vinterstatus.",
-    "angle": "Status på føre og løypekjøring i terrenget, med vekt på at det fortsatt er lite snø.",
-    "lede": "De tromlede strekningene på vei har greit føre, melder løypekjører Jan Guttorm Skeie. I terrenget er det fortsatt svært lite snø.",
-    "priority_score": 5
+    "id": "",
+    "title": "– Nei til brøyting!",
+    "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+    "source": "hf.no",
+    "reason": "Fersk sak (publisert 18.12) og direkte relevant for vei/trafikk på Kvamskogen. Passer godt som hovedsak fordi den gjelder vinterbrøyting på Byrkjesetevegen og har lokal konflikt/interesse.",
+    "angle": "Vei/trafikk og vinterdrift",
+    "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
+    "priority_score": 7
   },
   "featured_stories": [
     {
-      "id": "",
-      "title": "(+) – Nei til brøyting!",
-      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
-      "source": "hf.no",
-      "reason": "Fersk sak om vinterbrøyting på Kvamskogen og svært relevant for vei/trafikk. Passer godt som ekstern støtte til hovedsaken.",
-      "angle": "Konfliktlinje rundt vinterbrøyting av Byrkjesetevegen.",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
-      "priority_score": 7
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Fersk egen sak og svært relevant for løyper/friluft. Gir lokal dekning fra egen redaksjon og balanserer forsiden mot et eksternt medieklipp.",
+      "angle": "Løyper og vinteraktivitet",
+      "lede": "",
+      "priority_score": 5
     },
     {
       "id": "",
       "title": "Nedslående julenyheter: – Ikke la været påvirke deg",
       "url": "https://www.bt.no/hendelser/i/GPQ5J4/slik-blir-julevaeret-i-bergen",
       "source": "bt.no",
-      "reason": "Dagens ferskeste værsak, relevant for føre og reiseplanlegging inn mot jul.",
-      "angle": "Værmelding som kan påvirke turer til og fra Kvamskogen.",
+      "reason": "Dagens ferskeste værrelaterte klipp, relevant for føre og julevær i regionen. Utdraget tilfører ikke mer enn tittelen, så det bør stå uten lede.",
+      "angle": "Vær/føre",
       "lede": "",
       "priority_score": 5
     },
     {
-      "id": "",
-      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
-      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
-      "source": "bt.no",
-      "reason": "Eldre, men tydelig trafikkrelevant sak som støtter vinkel om vinterføre og risiko på veiene.",
-      "angle": "Illustrerer at glatte forhold på Kvamskogen gir trafikale utfordringer.",
+      "id": "strid-om-gangvei-kvamskogen-2026",
+      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak om plan og hytteutvikling som fortsatt er relevant som bakgrunn og lokal sakstype, selv om den ikke er fersk. Gir bredde på forsiden.",
+      "angle": "Plan og hytteutvikling",
       "lede": "",
-      "priority_score": 6
-    },
-    {
-      "id": "",
-      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
-      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
-      "source": "bt.no",
-      "reason": "Trafikk- og framkommelighetssak som er nyttig for lesere som skal til Kvamskogen eller via regionen.",
-      "angle": "Viktig reiseinfo om nattestengninger i området.",
-      "lede": "Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.",
-      "priority_score": 6
+      "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Ikke bruk",
-      "title": "Lite brukt, men nærmer seg 20år Kvamskogen | FINN-torget",
-      "text": "Ren salgsannonse/reklame og skal ikke på forsiden."
+      "label": "Redaksjonelt",
+      "title": "Unngå FINN-torget-saken",
+      "text": "Salgsoppgaver/eiendomsannonse skal ikke brukes på forsiden."
     },
     {
-      "label": "Ikke bruk",
-      "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
-      "text": "Hyttesalg/eiendomssak; fravikes i denne runden siden eiendomsannonser og salgsoppgaver ikke skal velges."
+      "label": "Relevans",
+      "title": "Værsaken er regional, men nyttig",
+      "text": "BT-klippet kan brukes som kort vær/føre-sak, men hold lede tom fordi utdraget ikke gir ekstra informasjon."
     },
     {
-      "label": "Ikke bruk",
-      "title": "Dette ble prisen for den lille hytta i Norheimsund",
-      "text": "Også en ren eiendomssak og ikke egnet som redaksjonell hoved- eller støttesak."
+      "label": "Blanding",
+      "title": "God miks av egne og eksterne saker",
+      "text": "Forsiden har to egne saker og to medieklipp, i tråd med ønsket om variasjon."
     }
   ]
 }
