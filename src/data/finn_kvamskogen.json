@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-20T11:56:41Z",
+  "oppdatert": "2026-12-20T17:08:30Z",
   "annonser": [
     {
       "finnkode": "481682618",
@@ -730,22 +730,6 @@
       "updated_at": "2026-12-12T03:27:00Z"
     },
     {
-      "finnkode": "318075624",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Koselig hytte på Kvamskogen ledig i høstferien.",
-      "address": "Norge, Vestland, Kvam, Norheimsund",
-      "price": 2250,
-      "price_text": "Fra 2250 kr pr. natt",
-      "size": null,
-      "lat": 60.379898556509,
-      "lon": 5.98420785953486,
-      "image": "https://images.finncdn.no/dynamic/default/2024/5/vertical-0/12/4/318/075/624_9e409fab-4916-4c91-a145-c98c794828c7.jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=318075624",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-04-06T08:52:00Z"
-    },
-    {
       "finnkode": "300250731",
       "source": "finn",
       "type": "hytteleie",
@@ -888,6 +872,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300289592",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-09-21T03:44:00Z"
+    },
+    {
+      "finnkode": "318075624",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Koselig hytte på Kvamskogen",
+      "address": "Norge, Vestland, Kvam, Norheimsund",
+      "price": 2250,
+      "price_text": "Fra 2250 kr pr. natt",
+      "size": null,
+      "lat": 60.379898556509,
+      "lon": 5.98420785953486,
+      "image": "https://images.finncdn.no/dynamic/default/2024/5/vertical-0/12/4/318/075/624_9e409fab-4916-4c91-a145-c98c794828c7.jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=318075624",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-04-06T08:52:00Z"
     },
     {
       "finnkode": "452185667",
@@ -1160,6 +1160,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=353219923",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-11-08T09:05:00Z"
+    },
+    {
+      "finnkode": "387239506",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Fantastisk Skyview Hytte 1t fra Bergen",
+      "address": "Norge, Vestland, Samnanger kommune, Tysse",
+      "price": 1200,
+      "price_text": "Fra 1200 kr pr. natt",
+      "size": null,
+      "lat": 60.3789925,
+      "lon": 5.7847319,
+      "image": "https://images.finncdn.no/dynamic/default/b4/b42020c3-2b8d-41d8-a648-138d9ce3ee6a",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=387239506",
+      "description": "3 soverom • 6 sengeplasser",
+      "updated_at": "2025-05-30T08:02:00Z"
     },
     {
       "finnkode": "483127901",
