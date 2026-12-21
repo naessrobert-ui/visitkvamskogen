@@ -55,6 +55,26 @@
 
 ## Siste saker
 
+### Kvamskogen 593 har skiftet eiere. Her er prisen.
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-21T20:28:44+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### Annonsørinnhold: Årets 10 mest hørte lydbøker og serier hos Fabel
+- Kilde: aftenposten.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-21T08:00:59+00:00
+- Lenke: https://www.aftenposten.no/brandstudio/feature/v/fabel/gi-gavekort-fra-fabel-til-jul-sov
+- Bilde: https://static.cdnpartnerstudio.com/content-go/fabel/gi-gavekort-fra-fabel-til-jul-sov/13097a5d-c42c-471e-84be-705c42941e44.jpg
+- Kort sammendrag/snippet: En kvinne blir funnet død på Kvamskogen , og ingen har meldt henne savnet. Femte bok om politistasjonssjef Bengt Alvsaker i Hardanger. 8 Omslaget ...
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for aftenposten.no
+
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
 - Feed: Google Alerts RSS
