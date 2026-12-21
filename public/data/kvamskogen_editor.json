@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T00:00:00+00:00",
+  "generated_at": "2026-12-21T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsidevalg med vekt på fersk trafikk-/føre-sak, supplert med egen sak om løypearbeid og en lokal veisak. Rene reklame- og salgsinnslag er utelatt.",
-  "rotation_seed": 20261220,
+  "summary": "Fortsatt vær- og førefokus på forsiden, med en fersk ekstern sak om motstand mot vinterbrøyting som hovedsak. Egne løypesaker løftes som støtte for å bevare lokal profil og aktivitet, og en værvarsel-sak gir nødvendig føre-/skredramme. Eiendomsannonser er utelatt.",
+  "rotation_seed": 20261221,
   "lead_story": {
     "id": "",
     "title": "– Nei til brøyting!",
     "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
     "source": "hf.no",
-    "reason": "Fersk sak (publisert 18.12) og direkte relevant for vei/trafikk på Kvamskogen. Passer godt som hovedsak fordi den gjelder vinterbrøyting på Byrkjesetevegen og har lokal konflikt/interesse.",
-    "angle": "Vei/trafikk og vinterdrift",
+    "reason": "Ferskeste relevante sak med klar tilknytning til vei/trafikk og lokal vinterbruk; publisert 18. desember og fortsatt innenfor 7-dagersregelen for hovedsak.",
+    "angle": "Vinterbrøyting på Byrkjesetevegen skaper lokal motstand og er direkte relevant for hyttefolk og trafikk på Kvamskogen.",
     "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
     "priority_score": 7
   },
@@ -20,47 +20,47 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Fersk egen sak og svært relevant for løyper/friluft. Gir lokal dekning fra egen redaksjon og balanserer forsiden mot et eksternt medieklipp.",
-      "angle": "Løyper og vinteraktivitet",
+      "reason": "Egen sak, fersk nok til å løftes og svært relevant for løyper/friluft; gir lokal egenproduksjon på forsiden.",
+      "angle": "Viser at løypearbeidet er i gang og understøtter vinteraktiviteten på Kvamskogen.",
       "lede": "",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "Nedslående julenyheter: – Ikke la været påvirke deg",
-      "url": "https://www.bt.no/hendelser/i/GPQ5J4/slik-blir-julevaeret-i-bergen",
-      "source": "bt.no",
-      "reason": "Dagens ferskeste værrelaterte klipp, relevant for føre og julevær i regionen. Utdraget tilfører ikke mer enn tittelen, så det bør stå uten lede.",
-      "angle": "Vær/føre",
-      "lede": "",
+      "title": "Værvarsel for Kvamskogen",
+      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-20&warning=true",
+      "source": "tv2.no",
+      "reason": "Viktig støtte til føre- og sikkerhetsbildet, særlig med snøskredfare omtalt i utdraget.",
+      "angle": "Gir leserne raskt oversikt over vær, føre og varsler før tur eller reise.",
+      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 20. desember. Skyet. 3°. Føles som 0°. 1 ( ...",
       "priority_score": 5
     },
     {
-      "id": "strid-om-gangvei-kvamskogen-2026",
-      "title": "Strid om gangvei kan stanse nye hytter på Kvamskogen",
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak om plan og hytteutvikling som fortsatt er relevant som bakgrunn og lokal sakstype, selv om den ikke er fersk. Gir bredde på forsiden.",
-      "angle": "Plan og hytteutvikling",
+      "reason": "Egen sak som utfyller hovedprofilen om føre og løyper; relevant selv om den er litt eldre.",
+      "angle": "Rapporterer om hvor det er tromlet og at terrenget fortsatt har lite snø.",
       "lede": "",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonelt",
-      "title": "Unngå FINN-torget-saken",
-      "text": "Salgsoppgaver/eiendomsannonse skal ikke brukes på forsiden."
+      "label": "Redaksjonen",
+      "title": "Dropp eiendomsstoff",
+      "text": "Hyttesalg- og prisartiklene fra BT er utelatt som ikke-redaksjonelt/ikke-relevant stoff for forsiden."
     },
     {
-      "label": "Relevans",
-      "title": "Værsaken er regional, men nyttig",
-      "text": "BT-klippet kan brukes som kort vær/føre-sak, men hold lede tom fordi utdraget ikke gir ekstra informasjon."
+      "label": "Redaksjonen",
+      "title": "Balansér med egen stoffproduksjon",
+      "text": "Minst én egen sak på forsiden er beholdt for å styrke lokal profil sammen med eksterne klipp."
     },
     {
-      "label": "Blanding",
-      "title": "God miks av egne og eksterne saker",
-      "text": "Forsiden har to egne saker og to medieklipp, i tråd med ønsket om variasjon."
+      "label": "Redaksjonen",
+      "title": "Føre og sikkerhet",
+      "text": "Værvarsel med skredfare bør ligge høyt i synlighet sammen med løype- og brøytesaker."
     }
   ]
 }
