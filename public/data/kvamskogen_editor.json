@@ -2,15 +2,15 @@
   "generated_at": "2026-12-22T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsidevalg med vekt på fersk trafikk-/veisak, supplert av egen løypesak og nylige hytte-/Kvamskogen-klipp. Reklame- og salgsinnhold er utelatt.",
+  "summary": "Forsiden prioriterer fersk trafikk-/vei-sak som hovedsak, med en blanding av egne oppdateringer og eksterne klipp. Eiendomssaker er utelatt.",
   "rotation_seed": 20261222,
   "lead_story": {
     "id": "",
     "title": "(+) – Nei til brøyting!",
     "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
     "source": "hf.no",
-    "reason": "Ferskest relevante sak i utvalget og direkte relevant for vei/trafikk på Kvamskogen. Tydelig lokal konflikt om vinterbrøyting.",
-    "angle": "Vei/trafikk, vinterdrift og uenighet om brøyting på Kvamskogen.",
+    "reason": "Ferskeste relevante sak i utvalget og direkte innenfor prioriterte temaer vei/trafikk. Saken er også lokalt relevant for Kvamskogen og har tydelig konflikt-/beslutningsvinkel.",
+    "angle": "Vei/trafikk og vintertilgjengelighet på Kvamskogen",
     "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
     "priority_score": 7
   },
@@ -20,8 +20,8 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen redaksjonell sak med ferskt og praktisk innhold om løyper/friluft. Passer godt som lokal støtte til forsiden.",
-      "angle": "Løyper/friluft og førestatus fra egen redaksjon.",
+      "reason": "Egen sak som fortsatt er relevant for vinterutfarten og løyper/friluft, og den gir fersk lokal redaksjonell tilstedeværelse på forsiden.",
+      "angle": "Status på løypene og vinterstart på Kvamskogen",
       "lede": "",
       "priority_score": 5
     },
@@ -30,47 +30,47 @@
       "title": "Godsleg grinebitar",
       "url": "https://www.hf.no/bygdalangs/godsleg-grinebitar/397658",
       "source": "hf.no",
-      "reason": "Ferskt klipp med tydelig Kvamskogen-tilknytning og lokal nostalgivinkel. Gir variasjon i forsiden.",
-      "angle": "Lokalt portrett/tilbakeblikk med Kvamskogen som ramme.",
-      "lede": "For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen .",
+      "reason": "Ferskt og lokalt kultur-/hytteinnhold med Kvamskogen som tydelig utgangspunkt. Gir bredde ved siden av vei- og løypesaker.",
+      "angle": "Menneskelig fortelling med Kvamskogen som bakteppe",
+      "lede": "For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen . Bestefaren kjøpte hytte på «skogen» tidleg i 1950-åra ...",
       "priority_score": 6
     },
     {
       "id": "",
-      "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
-      "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
       "source": "bt.no",
-      "reason": "Nylig hyttekjøp/eiendomssak som er relevant for Kvamskogen-lesere, men ikke hovedsak siden ferskere trafikk-/veisak finnes.",
-      "angle": "Hytte og eiendom på Kvamskogen, presentert som kort medieklipp.",
-      "lede": "Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende",
-      "priority_score": 5
+      "reason": "Relevant trafikk- og føreforholdssak som støtter hovedlinjen om vinterføre og sikkerhet. Selv om den ikke er ferskest, passer den godt i temaseksjonen.",
+      "angle": "Vinterføre og trafikkrisiko på Kvamskogen",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 6
     },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak om føre og løyper, fortsatt relevant selv om den er noen dager eldre enn dagens ferskeste klipp.",
-      "angle": "Praktisk føremelding om tromlede løyper og snøforhold.",
+      "reason": "Egen sak som utfyller hovedbildet av føre og løypestatus, og den er fortsatt relevant for lesere som planlegger tur.",
+      "angle": "Oppdatert løype- og føreforhold fra Furedalen",
       "lede": "",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Obs",
-      "title": "Ikke valgt reklameklipp",
-      "text": "Annonsørinnholdet fra Aftenposten er utelatt fordi det er reklameinnhold og ikke redaksjonell sak."
+      "label": "Fravalg",
+      "title": "Eiendomssaker holdes ute",
+      "text": "BT-klippene om hyttesalg er ikke valgt, siden slike saker er uaktuelle som forsidemateriale her."
     },
     {
-      "label": "Førerom",
-      "title": "Været spiller inn",
-      "text": "BA-saken om uteblitt skiåpning kan vurderes som bakgrunn, men er for gammel til topposisjon i dagens uttrekk."
+      "label": "Balanse",
+      "title": "Miks av eget og eksternt",
+      "text": "Forsiden har to egne saker og to medieklipp for å gi både lokal oppdatering og ekstern nyhetsdekning."
     },
     {
-      "label": "Arkiv",
-      "title": "Eldre trafikkstoff finnes",
-      "text": "Flere eldre trafikk- og ulykkesklipp ligger i utvalget, men ferskheten taler for den nye brøytesaken som hovedsak."
+      "label": "Temaprioritet",
+      "title": "Vei og føre er styrende",
+      "text": "Valget vektlegger vei/trafikk og vinterføre høyest, med løyper/friluft som nærmeste støttepunkt."
     }
   ]
 }
