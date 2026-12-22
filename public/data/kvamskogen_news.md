@@ -12,6 +12,16 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
+### Godsleg grinebitar
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-22T09:25:58+00:00
+- Lenke: https://www.hf.no/bygdalangs/godsleg-grinebitar/397658
+- Bilde: https://image.hf.no/397729.jpg?imageId=397729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen . Bestefaren kjøpte hytte på «skogen» tidleg i 1950-åra ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: hytte
+
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,18 +52,18 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
-
 
 ## Siste saker
+
+### Godsleg grinebitar
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-22T09:25:58+00:00
+- Lenke: https://www.hf.no/bygdalangs/godsleg-grinebitar/397658
+- Bilde: https://image.hf.no/397729.jpg?imageId=397729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen . Bestefaren kjøpte hytte på «skogen» tidleg i 1950-åra ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: hytte
 
 ### Kvamskogen 593 har skiftet eiere. Her er prisen.
 - Kilde: bt.no
@@ -74,16 +84,6 @@
 - Kort sammendrag/snippet: En kvinne blir funnet død på Kvamskogen , og ingen har meldt henne savnet. Femte bok om politistasjonssjef Bengt Alvsaker i Hardanger. 8 Omslaget ...
 - Viktighetsscore: 3
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for aftenposten.no
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-20T09:18:54+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-20&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 20. desember. Skyet. 3°. Føles som 0°. 1 ( ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
