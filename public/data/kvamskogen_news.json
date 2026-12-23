@@ -1,5 +1,18 @@
 [
   {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
+    "source": "tv2.no",
+    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 23. desember. Sludd. 1°. Føles som −2°. 2 ...",
+    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/sleet.svg",
+    "found_date": "2026-12-23",
+    "published_at": "2026-12-23T09:09:10+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
+  },
+  {
     "title": "Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...",
     "url": "https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo",
     "source": "bt.no",
@@ -11,19 +24,6 @@
     "feed_source": "Google Alerts RSS",
     "importance_score": 5,
     "importance_reason": "Kildescore 5 for bt.no"
-  },
-  {
-    "title": "Bygdalangs – Kvam har vore den andre heimstaden vår",
-    "url": "https://www.hf.no/bygdalangs/godsleg-grinebitar/397658",
-    "source": "hf.no",
-    "snippet": "For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen . Bestefaren kjøpte hytte på «skogen» tidleg i 1950-åra ...",
-    "image_url": "https://image.hf.no/397729.jpg?imageId=397729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "found_date": "2026-12-23",
-    "published_at": "2026-12-22T09:25:58+00:00",
-    "source_group": "core",
-    "feed_source": "Hordaland Folkeblad forside",
-    "importance_score": 6,
-    "importance_reason": "Kildescore 5 for hf.no; Temaord: hytte"
   },
   {
     "title": "Værvarsel for Kvamskogen",
@@ -84,7 +84,7 @@
     "snippet": "Dette ble prisen for den lille hytta i Norheimsund Bergens Tidende",
     "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
     "found_date": "2026-12-23",
-    "published_at": "2026-12-10T20:10:13+00:00",
+    "published_at": "2026-12-10T08:00:00+00:00",
     "source_group": "core",
     "feed_source": "Google News RSS",
     "importance_score": 5,
@@ -144,16 +144,16 @@
   },
   {
     "title": "Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUpscEVIVF9LbDBqel9LcFdBRVl5MmY4ZDVVSkl5cDBGNFhzMkZSYjU4OUxjRmtMRlF3bDE0NVNZbFhBS19iUDZnNTFKVGZBWm53b0NqN1ZRRkdNa2hTQmV1ZG1RX3ZmaXMyelVKdkFaMFVYSVNfVEl4dUJqUE93RWNTYVFMeE5hUTh3bE1ZYVRUQQ?oc=5",
+    "url": "https://www.ba.no/politiet-med-klar-oppfordring-etter-to-ulykker-pa-rappen/s/80-8-107619",
     "source": "ba.no",
-    "snippet": "Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen Bergensavisen",
-    "image_url": "",
+    "snippet": "Statens vegvesen sier de har fått ufattelige mange meldinger.",
+    "image_url": "https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1794428124000/bergen/2026/11/11/20/1229056_1+%281%29.jpg?chk=019520",
     "found_date": "2026-12-23",
     "published_at": "2026-11-11T08:00:00+00:00",
     "source_group": "core",
     "feed_source": "Google News RSS",
-    "importance_score": 4,
-    "importance_reason": "Kildescore 4 for ba.no"
+    "importance_score": 5,
+    "importance_reason": "Kildescore 4 for ba.no; Temaord: veg"
   },
   {
     "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",

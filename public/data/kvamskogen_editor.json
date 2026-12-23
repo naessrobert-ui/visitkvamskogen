@@ -1,76 +1,71 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-23T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer dagens mest relevante sak om skiforhold og åpning, med støtte fra vær/føre og trafikk-/vegstoff. Jeg har unngått rene salgs- og eiendomsklipp.",
+  "summary": "Forsiden vektlegger fersk vær- og føremelding, med trafikk/brøytesak og en egen løypesak som støtte. Eier- og hyttesaker er utelatt.",
   "rotation_seed": 20261223,
   "lead_story": {
     "id": "",
-    "title": "Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...",
-    "url": "https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo",
-    "source": "bt.no",
-    "reason": "Fersk, tydelig sesongrelevant og mest nyttig for leserne nå. Passer godt som hovedsak siden Kvamskogen-status er sentral i jula.",
-    "angle": "Åpning og forhold ved skisentrene i jula, med Kvamskogen som en del av oversikten.",
-    "lede": "I trekket på Kvamskogen er det ikke klart for åpning ennå.",
-    "priority_score": 5
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskest og mest relevant for dagen; vær/føre er høyest prioritert, og saken viser snøskredfare samt dagens forhold.",
+    "angle": "Dagens vær og føre på Kvamskogen, med fokus på snøskredfare og temperatur.",
+    "lede": "Kvamskogen har sludd og snøskredfare i værvarselet for 23. desember.",
+    "priority_score": 10
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-22&warning=true",
-      "source": "tv2.no",
-      "reason": "Viktig bakgrunn for føreforhold og sikkerhet, og relevant sammen med hovedsaken om skianlegg og åpning.",
-      "angle": "Vær og skredfare som forklarer hvorfor forholdene kan endre seg raskt.",
-      "lede": "Vær varsom der nysnøen har bundet seg i myke flak til nysnøen har stabilisert seg.",
-      "priority_score": 5
-    },
-    {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen fersk sak som bør løftes når løypearbeidet er i gang, og den gir konkret lokal verdi.",
-      "angle": "Egen status på løypepreparering og hvor det er kjørt.",
-      "lede": "",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "(+) – Nei til brøyting!",
-      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
-      "source": "hf.no",
-      "reason": "Relevans for vei og vintertilkomst gjør denne interessant for hyttefolk og fastboende, selv om den ikke er helt ny.",
-      "angle": "Brøyting av Byrkjesetevegen og uenighet om vintervei på Kvamskogen.",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
-      "priority_score": 7
+      "title": "Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...",
+      "url": "https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo",
+      "source": "bt.no",
+      "reason": "Aktuell føremelding om åpning og forhold i regionen, og direkte relevant for Kvamskogen-brukere.",
+      "angle": "Skisenterstatus og juleføre i nærområdet, med Kvamskogen omtalt i åpningstsaken.",
+      "lede": "I trekket på Kvamskogen er det ikke klart for åpning ennå.",
+      "priority_score": 9
     },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er nyttig i sesongen og passer godt inn i løype/friluft-prioriteringen.",
-      "angle": "Hva som er kjørt og hvor det fortsatt er lite snø.",
+      "reason": "Egen sak fra vår redaksjon og fortsatt relevant for løype- og føreforhold.",
+      "angle": "Løypepreparering og status for snøforholdene i Furedalen.",
       "lede": "",
-      "priority_score": 5
+      "priority_score": 8
+    },
+    {
+      "id": "",
+      "title": "(+) – Nei til brøyting!",
+      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+      "source": "hf.no",
+      "reason": "Trafikk-/vegsak med lokal konflikt og vinterdrift, relevant for adkomst på Kvamskogen.",
+      "angle": "Diskusjon om vinterbrøyting av Byrkjesetevegen.",
+      "lede": "",
+      "priority_score": 7
+    },
+    {
+      "id": "",
+      "title": "Glatt på Kvamskogen – to biler har sklidd av veien",
+      "url": "https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen",
+      "source": "bt.no",
+      "reason": "Trafikksikkerhet og føre er relevant, selv om saken er eldre enn en uke og derfor ikke bør toppes.",
+      "angle": "Glatt føre og konsekvenser for biltrafikken på Kvamskogen.",
+      "lede": "Politiet med klar oppfordring.",
+      "priority_score": 6
     }
   ],
   "quick_notes": [
     {
-      "label": "Sortert ut",
-      "title": "Eiendomsklipp og salgsoppgaver",
-      "text": "Klipp om hytteeierskifter/priser er ikke valgt, i tråd med regelen om å utelate rene eiendoms- og reklameinnslag."
+      "label": "Utelatt",
+      "title": "Eiendomssaker",
+      "text": "BT-sakene om hyttesalg og eierskifter er ikke brukt, siden rene salgs- og eiendomsinnslag skal utelates."
     },
     {
-      "label": "Sesong",
-      "title": "Vinterføre og åpning er viktigst",
-      "text": "Stoff om vær, skiforhold, løypepreparering og veg/brøyting ble prioritert høyest."
-    },
-    {
-      "label": "Blanding",
-      "title": "Både egne saker og medieklipp",
-      "text": "Forsiden har to egne saker og to eksterne klipp for å gi lokal tyngde og aktuell kontekst."
+      "label": "Redaksjon",
+      "title": "Balansen på forsiden",
+      "text": "Forsiden har nå både ekstern fersksak og egen sak, med tydelig vekting mot føre, ski og trafikk."
     }
   ]
 }
