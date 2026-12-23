@@ -12,9 +12,9 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
-### Godsleg grinebitar
+### Bygdalangs – Kvam har vore den andre heimstaden vår
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-22T09:25:58+00:00
 - Lenke: https://www.hf.no/bygdalangs/godsleg-grinebitar/397658
 - Bilde: https://image.hf.no/397729.jpg?imageId=397729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
@@ -55,15 +55,35 @@
 
 ## Siste saker
 
-### Godsleg grinebitar
-- Kilde: hf.no
+### Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...
+- Kilde: bt.no
 - Feed: Google Alerts RSS
+- Publisert: 2026-12-23T01:39:15+00:00
+- Lenke: https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: I trekket på Kvamskogen er det ikke klart for åpning ennå. – Aller helst skulle vi ha åpnet for en måned siden, sier Jan Guttorm Skeie, som er ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### Bygdalangs – Kvam har vore den andre heimstaden vår
+- Kilde: hf.no
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-22T09:25:58+00:00
 - Lenke: https://www.hf.no/bygdalangs/godsleg-grinebitar/397658
 - Bilde: https://image.hf.no/397729.jpg?imageId=397729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
 - Kort sammendrag/snippet: For dei blå bussane frakta han til noko av det beste han visste: ferie på Kvamskogen . Bestefaren kjøpte hytte på «skogen» tidleg i 1950-åra ...
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: hytte
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-22T09:13:37+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-22&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/fog.svg
+- Kort sammendrag/snippet: Vær varsom der nysnøen har bundet seg i myke flak til nysnøen har stabilisert seg. Skredfaren øker med nedbøren utover kvelden.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Kvamskogen 593 har skiftet eiere. Her er prisen.
 - Kilde: bt.no
@@ -149,11 +169,11 @@
 - Kilde: ba.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://www.ba.no/politiet-med-klar-oppfordring-etter-to-ulykker-pa-rappen/s/80-8-107619
-- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1794428124000/bergen/2026/11/11/20/1229056_1+%281%29.jpg?chk=019520
-- Kort sammendrag/snippet: Statens vegvesen sier de har fått ufattelige mange meldinger.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no; Temaord: veg
+- Lenke: https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUpscEVIVF9LbDBqel9LcFdBRVl5MmY4ZDVVSkl5cDBGNFhzMkZSYjU4OUxjRmtMRlF3bDE0NVNZbFhBS19iUDZnNTFKVGZBWm53b0NqN1ZRRkdNa2hTQmV1ZG1RX3ZmaXMyelVKdkFaMFVYSVNfVEl4dUJqUE93RWNTYVFMeE5hUTh3bE1ZYVRUQQ?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen Bergensavisen
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
 
 ### Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger
 - Kilde: bt.no
