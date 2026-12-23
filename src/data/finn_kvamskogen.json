@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-23T13:31:38Z",
+  "oppdatert": "2026-12-23T22:47:14Z",
   "annonser": [
     {
       "finnkode": "481682618",
@@ -730,22 +730,6 @@
       "updated_at": "2026-10-26T06:52:00Z"
     },
     {
-      "finnkode": "366359535",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Tysse",
-      "address": "Norge, Tysse",
-      "price": 1203,
-      "price_text": "Fra 1203 kr pr. natt",
-      "size": null,
-      "lat": 60.39999,
-      "lon": 5.9168034,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/366359535/novasol/617112010/2025_01_07T09_58_43Z_core_445_445120c4_8ab2_4ca8_a90c_8e9d3eb0c206_445120c4_8ab2_4ca8_a90c_8e9d3eb0c206_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366359535",
-      "description": "3 soverom • 8 sengeplasser",
-      "updated_at": "2026-12-12T03:43:00Z"
-    },
-    {
       "finnkode": "300463977",
       "source": "finn",
       "type": "hytteleie",
@@ -810,6 +794,22 @@
       "updated_at": "2026-12-12T03:44:00Z"
     },
     {
+      "finnkode": "366359535",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Tysse",
+      "address": "Norge, Tysse",
+      "price": 1203,
+      "price_text": "Fra 1203 kr pr. natt",
+      "size": null,
+      "lat": 60.39999,
+      "lon": 5.9168034,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/366359535/novasol/617112010/2025_01_07T09_58_43Z_core_445_445120c4_8ab2_4ca8_a90c_8e9d3eb0c206_445120c4_8ab2_4ca8_a90c_8e9d3eb0c206_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366359535",
+      "description": "3 soverom • 8 sengeplasser",
+      "updated_at": "2026-12-12T03:43:00Z"
+    },
+    {
       "finnkode": "300372584",
       "source": "finn",
       "type": "hytteleie",
@@ -842,22 +842,6 @@
       "updated_at": "2026-10-26T06:48:00Z"
     },
     {
-      "finnkode": "321539585",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 6649,
-      "price_text": "Fra 6649 kr pr. natt",
-      "size": null,
-      "lat": 60.375156,
-      "lon": 5.9759154,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/321539585/novasol/61797774/2023_09_22T20_19_33Z_core_6a5_6a5c0c56_6f23_44de_91fe_daad134e9171_6a5c0c56_6f23_44de_91fe_daad134e9171_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=321539585",
-      "description": "5 soverom • 10 sengeplasser",
-      "updated_at": "2026-12-12T03:33:00Z"
-    },
-    {
       "finnkode": "300289592",
       "source": "finn",
       "type": "hytteleie",
@@ -872,6 +856,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300289592",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-09-21T03:44:00Z"
+    },
+    {
+      "finnkode": "321539585",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 6649,
+      "price_text": "Fra 6649 kr pr. natt",
+      "size": null,
+      "lat": 60.375156,
+      "lon": 5.9759154,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/321539585/novasol/61797774/2023_09_22T20_19_33Z_core_6a5_6a5c0c56_6f23_44de_91fe_daad134e9171_6a5c0c56_6f23_44de_91fe_daad134e9171_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=321539585",
+      "description": "5 soverom • 10 sengeplasser",
+      "updated_at": "2026-12-12T03:33:00Z"
     },
     {
       "finnkode": "227417942",
@@ -2040,22 +2040,6 @@
       "published_at": "2026-05-27T19:05:50Z"
     },
     {
-      "finnkode": "90000000000000037b5d793a",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "Pent beliggende hyttetomt med enkel adkomst. Solrikt og like ved skiløypen",
-      "address": "Steinbuvegen, 5600 Norheimsund",
-      "price": 810840,
-      "price_text": "",
-      "size": null,
-      "lat": 60.387978542005094,
-      "lon": 5.966746319746509,
-      "image": "https://image.hjem.no/property-resized/8DF7476D20DF9182DA7E4922EAB021EF459BA9A188673409C817B33DD403724D/2026_12_03__10_23_33/large/8EAF8B7D8F365C09AB9613C8F093C2BC6F776D8A2B860EC37459F2CAE39E55FD.webp",
-      "url": "https://hjem.no/property/000490/90000000000000037b5d793a",
-      "created_at": "2026-12-21T05:39:55Z",
-      "published_at": "2026-12-21T05:45:48Z"
-    },
-    {
       "finnkode": "69e872ce088a4fec79d31bd9",
       "source": "hjemno",
       "type": "fritidsbolig",
@@ -2070,6 +2054,22 @@
       "url": "https://hjem.no/property/000490/69e872ce088a4fec79d31bd9",
       "created_at": "2026-04-22T05:03:00Z",
       "published_at": "2026-09-30T07:32:32Z"
+    },
+    {
+      "finnkode": "90000000000000037b5d793a",
+      "source": "hjemno",
+      "type": "fritidsbolig",
+      "title": "Pent beliggende hyttetomt med enkel adkomst. Solrikt og like ved skiløypen",
+      "address": "Steinbuvegen, 5600 Norheimsund",
+      "price": 810840,
+      "price_text": "",
+      "size": null,
+      "lat": 60.387978542005094,
+      "lon": 5.966746319746509,
+      "image": "https://image.hjem.no/property-resized/8DF7476D20DF9182DA7E4922EAB021EF459BA9A188673409C817B33DD403724D/2026_12_03__10_23_33/large/8EAF8B7D8F365C09AB9613C8F093C2BC6F776D8A2B860EC37459F2CAE39E55FD.webp",
+      "url": "https://hjem.no/property/000490/90000000000000037b5d793a",
+      "created_at": "2026-12-21T05:39:55Z",
+      "published_at": "2026-12-21T05:45:48Z"
     },
     {
       "finnkode": "6999a01e55d0e955931b2765",
