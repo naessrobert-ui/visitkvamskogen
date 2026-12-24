@@ -65,16 +65,6 @@
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for finn.no; Temaord: hytte
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-23T09:09:10+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/sleet.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 23. desember. Sludd. 1°. Føles som −2°. 2 ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
 ### Kvamskogen 593 har skiftet eiere. Her er prisen.
 - Kilde: bt.no
 - Feed: Google News RSS
@@ -94,16 +84,6 @@
 - Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
-
-### Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-14T20:00:51+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/Br3lrg/hytta-i-norheimsund-er-57-kvadratmeter-naa-er-den-solgt-for-200-000-kroner
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen. Bergens Tidende
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no

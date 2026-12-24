@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T00:00:00+00:00",
+  "generated_at": "2026-12-24",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør vektlegge ferskt vær-/føreforhold og trafikk, med en egen sak om løypepreparering som lokal hovedforankring. Rene eiendoms- og salgsartikler er utelatt.",
+  "summary": "Forsiden bør ledes av den ferskeste og mest lokalt relevante saken om vinterbrøyting, med tydelig trafikk-/føre-vinkel. Jeg har tatt med to ferske egne saker om løyper for å løfte lokal dekning, og én ekstra mediesak om hytte-/eiendomsmarkedet som bakgrunnsstoff. Rene salgsannonser er utelatt.",
   "rotation_seed": 20261224,
   "lead_story": {
     "id": "",
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
-    "source": "tv2.no",
-    "reason": "Ferskeste relevante sak og klart viktigst for publikum akkurat nå; vær/føre styrer både trafikk og aktivitet.",
-    "angle": "Vær og føre med mulig snøskredfare på Kvamskogen.",
-    "lede": "Kvamskogen er oppført med snøskredfare og sludd i værvarselet fra TV 2.",
-    "priority_score": 95
+    "title": "(+) – Nei til brøyting!",
+    "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+    "source": "hf.no",
+    "reason": "Fersk mediesak innenfor prioriterte tema: vei/trafikk og vinterføre. Relevansen er høy for Kvamskogen akkurat nå, og den er nyere enn andre trafikkrelaterte saker i utvalget.",
+    "angle": "Brøyting av Byrkjesetevegen og konsekvensene for vintertilgjengelighet på Kvamskogen.",
+    "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
+    "priority_score": 7
   },
   "featured_stories": [
     {
@@ -20,57 +20,57 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen redaksjonell sak som er relativt fersk og relevant for friluft/løyper.",
-      "angle": "Løypekjøring og status på vinterløypene.",
+      "reason": "Egen sak med fersk og praktisk nytteverdi for leserne. Den passer godt inn i friluft/løyper og styrker balansen mellom egne saker og medieklipp.",
+      "angle": "Status på løypekjøringen og kart over hvor tråkkemaskinen har vært.",
       "lede": "",
-      "priority_score": 78
-    },
-    {
-      "id": "",
-      "title": "(+) – Nei til brøyting!",
-      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
-      "source": "hf.no",
-      "reason": "Relevant trafikk-/vei-sak med lokal konflikt og klar kobling til vinterbruk av Kvamskogen.",
-      "angle": "Vinterbrøyting og veispørsmål på Kvamskogen.",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
-      "priority_score": 74
+      "priority_score": 5
     },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som gir nyttig føremelding og kompletterer vær-/førebildet.",
-      "angle": "Førerapport fra løypene og begrenset snødekke.",
+      "reason": "Egen sak som er relevant for føre og løyper, og som fortsatt kan være nyttig for hyttefolk og besøkende selv om den ikke er helt fersk i dag.",
+      "angle": "Førestatus i terreng og på tromlede strekninger.",
       "lede": "",
-      "priority_score": 71
+      "priority_score": 5
     },
     {
       "id": "",
-      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
-      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
+      "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
+      "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
       "source": "bt.no",
-      "reason": "Trafikkrelevant med mulig betydning for reisende til og fra området, selv om saken er eldre enn de ferskeste.",
-      "angle": "Trafikkavvikling og nattestengninger i regionen.",
-      "lede": "Arbeidet med tunnelen starter i november.",
-      "priority_score": 60
+      "reason": "Mediesak som gir markedskontekst for området. Ikke hovedsak, men egner seg som bakgrunnsstoff om hytteomsetning.",
+      "angle": "Eiendomsmarked og prisnivå på Kvamskogen.",
+      "lede": "Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
+      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
+      "source": "ba.no",
+      "reason": "Svakere enn dagens hovedsak, men relevant som vær-/føreoppdatering og som tillegg til situasjonen i vinteranlegget.",
+      "angle": "Værforholdene satte stopper for planlagt skiåpning i Eikedalen.",
+      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.",
+      "priority_score": 4
     }
   ],
   "quick_notes": [
     {
-      "label": "Utelatt",
-      "title": "Eiendomsannonser og hyttesalg",
-      "text": "Finn- og BT-salg/eiendomsinnslag er ikke valgt fordi de er reklame- eller salgsstoff."
+      "label": "Utgått/for gammelt",
+      "title": "11.11- og 22.11-sakene om ulykker/tiltale",
+      "text": "Relevante tema, men for gamle til å løftes på forsiden når det finnes ferskere saker."
     },
     {
-      "label": "Vurdering",
-      "title": "Ferskhet overstyrer ellers",
-      "text": "Saker eldre enn 7 dager er bare brukt der de fortsatt er tydelig relevante for trafikk og føre."
+      "label": "Ikke valgt",
+      "title": "FINN-annonse og øvrige hytteannonser",
+      "text": "Rene salgs-/utleieinnslag skal ikke brukes som forsidesaker."
     },
     {
-      "label": "Balanse",
-      "title": "Egen journalistikk løftet",
-      "text": "To egne saker er inkludert for å gi forsiden lokal forankring og serviceverdi."
+      "label": "Sesongvinkel",
+      "title": "Vinterføre og løyper dominerer",
+      "text": "Forsiden bør ha tydelig vinterprofil med brøyting, løypekjøring og føre som hovedramme."
     }
   ]
 }

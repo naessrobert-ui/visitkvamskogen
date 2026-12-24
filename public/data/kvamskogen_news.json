@@ -13,19 +13,6 @@
     "importance_reason": "Kildescore 3 for finn.no; Temaord: hytte"
   },
   {
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
-    "source": "tv2.no",
-    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 23. desember. Sludd. 1°. Føles som −2°. 2 ...",
-    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/sleet.svg",
-    "found_date": "2026-12-24",
-    "published_at": "2026-12-23T09:09:10+00:00",
-    "source_group": "bonus",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for tv2.no"
-  },
-  {
     "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
     "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
     "source": "bt.no",
@@ -50,19 +37,6 @@
     "feed_source": "Google News RSS",
     "importance_score": 7,
     "importance_reason": "Kildescore 5 for hf.no; Temaord: vei, veg"
-  },
-  {
-    "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
-    "url": "https://www.bt.no/husoghjem/hyttesalg/i/Br3lrg/hytta-i-norheimsund-er-57-kvadratmeter-naa-er-den-solgt-for-200-000-kroner",
-    "source": "bt.no",
-    "snippet": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen. Bergens Tidende",
-    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
-    "found_date": "2026-12-24",
-    "published_at": "2026-12-14T20:00:51+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for bt.no"
   },
   {
     "title": "Dette ble prisen for den lille hytta i Norheimsund",
