@@ -1,5 +1,18 @@
 [
   {
+    "title": "Komfortabel fjellhytte på Kvamskogen | FINN reise",
+    "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366342090&gjester=1",
+    "source": "finn.no",
+    "snippet": "Komfortabel fjellhytte nær Bergen og Hardanger. Hytten ligger øverst i Gråsteinsdalen, har nydelig utsikt over Kvamskogen og svært gode solforhold ...",
+    "image_url": "https://images.finncdn.no/dynamic/1200x840/2024/8/vertical-0/17/0/366/342/090_521a382b-7e70-4060-a8cc-2c42c88e827d.jpg",
+    "found_date": "2026-12-24",
+    "published_at": "2026-12-23T23:34:25+00:00",
+    "source_group": "other",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 4,
+    "importance_reason": "Kildescore 3 for finn.no; Temaord: hytte"
+  },
+  {
     "title": "Værvarsel for Kvamskogen",
     "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
     "source": "tv2.no",
@@ -7,32 +20,6 @@
     "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/sleet.svg",
     "found_date": "2026-12-24",
     "published_at": "2026-12-23T09:09:10+00:00",
-    "source_group": "bonus",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for tv2.no"
-  },
-  {
-    "title": "Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...",
-    "url": "https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo",
-    "source": "bt.no",
-    "snippet": "I trekket på Kvamskogen er det ikke klart for åpning ennå. – Aller helst skulle vi ha åpnet for en måned siden, sier Jan Guttorm Skeie, som er ...",
-    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
-    "found_date": "2026-12-24",
-    "published_at": "2026-12-23T01:39:15+00:00",
-    "source_group": "core",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for bt.no"
-  },
-  {
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-22&warning=true",
-    "source": "tv2.no",
-    "snippet": "Vær varsom der nysnøen har bundet seg i myke flak til nysnøen har stabilisert seg. Skredfaren øker med nedbøren utover kvelden.",
-    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/fog.svg",
-    "found_date": "2026-12-24",
-    "published_at": "2026-12-22T09:13:37+00:00",
     "source_group": "bonus",
     "feed_source": "Google Alerts RSS",
     "importance_score": 5,
@@ -167,6 +154,19 @@
     "feed_source": "Google News RSS",
     "importance_score": 6,
     "importance_reason": "Kildescore 5 for bt.no; Temaord: tunnel"
+  },
+  {
+    "title": "Nå er framtiden usikker",
+    "url": "https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918",
+    "source": "studvest.no",
+    "snippet": "Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.",
+    "image_url": "https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683",
+    "found_date": "2026-12-24",
+    "published_at": "2026-10-24T07:00:00+00:00",
+    "source_group": "other",
+    "feed_source": "Google News RSS",
+    "importance_score": 3,
+    "importance_reason": "Kildescore 3 for studvest.no"
   },
   {
     "title": "Hytte solgt i Norheimsund – så mye måtte kjøperen ut med",

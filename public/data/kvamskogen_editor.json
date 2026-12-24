@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T00:00:00Z",
+  "generated_at": "2026-12-24T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer fersk vær- og føremelding, med trafikk/vei og løypeforhold som støttesaker. Egen redaksjonell sak løftes som et tydelig lokalt bidrag, mens eiendoms- og salgsstoff er utelatt.",
+  "summary": "Forsiden bør vektlegge ferskt vær-/føreforhold og trafikk, med en egen sak om løypepreparering som lokal hovedforankring. Rene eiendoms- og salgsartikler er utelatt.",
   "rotation_seed": 20261224,
   "lead_story": {
     "id": "",
     "title": "Værvarsel for Kvamskogen",
     "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true",
     "source": "tv2.no",
-    "reason": "Ferskeste relevante sak og mest nyttig for leserne nå. Vær/føre er høyest prioritert, og saken er publisert i går med tydelig vinter- og snøskredsignal.",
-    "angle": "Føre, vær og skredfare på Kvamskogen inn mot jul.",
-    "lede": "Kvamskogen har sludd, rundt 1 grad og snøskredfare, ifølge værvarselet.",
-    "priority_score": 5
+    "reason": "Ferskeste relevante sak og klart viktigst for publikum akkurat nå; vær/føre styrer både trafikk og aktivitet.",
+    "angle": "Vær og føre med mulig snøskredfare på Kvamskogen.",
+    "lede": "Kvamskogen er oppført med snøskredfare og sludd i værvarselet fra TV 2.",
+    "priority_score": 95
   },
   "featured_stories": [
     {
@@ -20,57 +20,57 @@
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som er relevant for sesongen og bør løftes når den fortsatt har nyhetsverdi, selv om den ikke er helt fersk.",
-      "angle": "Viser at prepareringen er i gang og gir lokalt innhold med egen stemme.",
-      "lede": "Tråkkemaskinen er ute på Kvamskogen, og saken viser bilder og kart over hvor det er kjørt.",
-      "priority_score": 5
+      "reason": "Egen redaksjonell sak som er relativt fersk og relevant for friluft/løyper.",
+      "angle": "Løypekjøring og status på vinterløypene.",
+      "lede": "",
+      "priority_score": 78
     },
     {
       "id": "",
-      "title": "Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...",
-      "url": "https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo",
-      "source": "bt.no",
-      "reason": "Aktuell sak om skiåpning og forhold, og den peker direkte på at det fortsatt ikke er klart for åpning i trekket på Kvamskogen.",
-      "angle": "Status på åpning og forhold ved skisentrene i jula.",
-      "lede": "I trekket på Kvamskogen er det ikke klart for åpning ennå.",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "– Nei til brøyting!",
+      "title": "(+) – Nei til brøyting!",
       "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
       "source": "hf.no",
-      "reason": "Tar opp en lokal vei- og brøytesak som matcher prioriteringene og har tydelig Kvamskogen-relevans.",
-      "angle": "Vei, vinterdrift og uenighet om brøyting på Byrkjesetevegen.",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
-      "priority_score": 4
+      "reason": "Relevant trafikk-/vei-sak med lokal konflikt og klar kobling til vinterbruk av Kvamskogen.",
+      "angle": "Vinterbrøyting og veispørsmål på Kvamskogen.",
+      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
+      "priority_score": 74
+    },
+    {
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som gir nyttig føremelding og kompletterer vær-/førebildet.",
+      "angle": "Førerapport fra løypene og begrenset snødekke.",
+      "lede": "",
+      "priority_score": 71
     },
     {
       "id": "",
-      "title": "Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side",
-      "url": "https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104",
-      "source": "ba.no",
-      "reason": "Støtter hovedbildet av krevende vær og utsatt åpning, men er eldre enn de ferskeste oppdateringene.",
-      "angle": "Vær og utsatt skiåpning i Furudalen/Eikedalen.",
-      "lede": "Det ble ingen skiåpning i Eikedalen denne lørdagen.",
-      "priority_score": 3
+      "title": "Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger",
+      "url": "https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger",
+      "source": "bt.no",
+      "reason": "Trafikkrelevant med mulig betydning for reisende til og fra området, selv om saken er eldre enn de ferskeste.",
+      "angle": "Trafikkavvikling og nattestengninger i regionen.",
+      "lede": "Arbeidet med tunnelen starter i november.",
+      "priority_score": 60
     }
   ],
   "quick_notes": [
     {
-      "label": "Unngå",
-      "title": "Eiendomsstoff holdes ute",
-      "text": "Saker om hyttesalg og priser er ikke valgt, i tråd med regelen om å ikke bruke salgsoppgaver eller eiendomsannonser."
+      "label": "Utelatt",
+      "title": "Eiendomsannonser og hyttesalg",
+      "text": "Finn- og BT-salg/eiendomsinnslag er ikke valgt fordi de er reklame- eller salgsstoff."
     },
     {
-      "label": "Redaksjonelt",
-      "title": "God blanding på forsiden",
-      "text": "Hovedsak er ekstern, men vi løfter også en egen sak om løypepreparering for å beholde lokal profil."
+      "label": "Vurdering",
+      "title": "Ferskhet overstyrer ellers",
+      "text": "Saker eldre enn 7 dager er bare brukt der de fortsatt er tydelig relevante for trafikk og føre."
     },
     {
-      "label": "Prioritering",
-      "title": "Vinterføre først",
-      "text": "Vær/føre, skiåpning og vei/brøyting er de mest relevante sporene i dagens utvalg."
+      "label": "Balanse",
+      "title": "Egen journalistikk løftet",
+      "text": "To egne saker er inkludert for å gi forsiden lokal forankring og serviceverdi."
     }
   ]
 }

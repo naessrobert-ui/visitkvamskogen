@@ -55,6 +55,16 @@
 
 ## Siste saker
 
+### Komfortabel fjellhytte på Kvamskogen | FINN reise
+- Kilde: finn.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-23T23:34:25+00:00
+- Lenke: https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366342090&gjester=1
+- Bilde: https://images.finncdn.no/dynamic/1200x840/2024/8/vertical-0/17/0/366/342/090_521a382b-7e70-4060-a8cc-2c42c88e827d.jpg
+- Kort sammendrag/snippet: Komfortabel fjellhytte nær Bergen og Hardanger. Hytten ligger øverst i Gråsteinsdalen, har nydelig utsikt over Kvamskogen og svært gode solforhold ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for finn.no; Temaord: hytte
+
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
 - Feed: Google Alerts RSS
@@ -62,26 +72,6 @@
 - Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-23&warning=true
 - Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/sleet.svg
 - Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 23. desember. Sludd. 1°. Føles som −2°. 2 ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Hvilke skisentre har åpent i julen 2026? Sjekk forholdene i Eikedalen, Furedalen, Voss ...
-- Kilde: bt.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-23T01:39:15+00:00
-- Lenke: https://www.bt.no/hendelser/i/z0rVlr/hvilke-skisentre-har-aapent-i-julen-2026-sjekk-forholdene-i-eikedalen-furedalen-voss-resort-myrkdalen-og-geilo
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: I trekket på Kvamskogen er det ikke klart for åpning ennå. – Aller helst skulle vi ha åpnet for en måned siden, sier Jan Guttorm Skeie, som er ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-22T09:13:37+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-22&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/fog.svg
-- Kort sammendrag/snippet: Vær varsom der nysnøen har bundet seg i myke flak til nysnøen har stabilisert seg. Skredfaren øker med nedbøren utover kvelden.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
@@ -184,6 +174,16 @@
 - Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
+
+### Nå er framtiden usikker
+- Kilde: studvest.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918
+- Bilde: https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
+- Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
 
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
