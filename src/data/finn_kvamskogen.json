@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-24T13:39:28Z",
+  "oppdatert": "2026-12-24T22:42:47Z",
   "annonser": [
     {
       "finnkode": "481682618",
@@ -1178,6 +1178,20 @@
       "updated_at": "2026-11-08T09:05:00Z"
     },
     {
+      "finnkode": "392369946",
+      "source": "finn",
+      "type": "torget",
+      "title": "Kvamskogen av Svein Oldervoll Aadland",
+      "address": "",
+      "price": 500,
+      "price_text": "500 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/480w/2025/2/vertical-0/06/6/392/369/946_3aa6c3eb-c1fb-476c-866d-09eb364bbcf3.jpg",
+      "url": "https://www.finn.no/recommerce/forsale/item/392369946"
+    },
+    {
       "finnkode": "437633471",
       "source": "finn",
       "type": "torget",
@@ -1232,20 +1246,6 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/482227308/2d49a9a0-5707-4102-a78e-d1b789acbc7d",
       "url": "https://www.finn.no/recommerce/forsale/item/482227308"
-    },
-    {
-      "finnkode": "392369946",
-      "source": "finn",
-      "type": "torget",
-      "title": "Kvamskogen av Svein Oldervoll Aadland",
-      "address": "",
-      "price": 500,
-      "price_text": "500 kr",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/480w/2025/2/vertical-0/06/6/392/369/946_3aa6c3eb-c1fb-476c-866d-09eb364bbcf3.jpg",
-      "url": "https://www.finn.no/recommerce/forsale/item/392369946"
     },
     {
       "finnkode": "395860016",
@@ -2040,22 +2040,6 @@
       "published_at": "2026-05-27T19:05:50Z"
     },
     {
-      "finnkode": "69e872ce088a4fec79d31bd9",
-      "source": "hjemno",
-      "type": "fritidsbolig",
-      "title": "Pent beliggende hyttetomt med enkel adkomst. Solrikt og like ved skiløypen",
-      "address": "Steinbuvegen, 5600 Norheimsund",
-      "price": 790000,
-      "price_text": "",
-      "size": null,
-      "lat": 60.38797855690652,
-      "lon": 5.966746063056817,
-      "image": "https://image.hjem.no/property-resized/0D59EB65E93DF7C17FA675657F4F8EAAF4EB3F718870CB18B0E6E7C2FBFE4C91/2026_03_26__10_11_14/large/5EB2E3F8EA94D9948650513BCE98D3769FAD7A3B2250FABFA439A911FB540F46.webp",
-      "url": "https://hjem.no/property/000490/69e872ce088a4fec79d31bd9",
-      "created_at": "2026-04-22T05:03:00Z",
-      "published_at": "2026-09-30T07:32:32Z"
-    },
-    {
       "finnkode": "90000000000000037b5d793a",
       "source": "hjemno",
       "type": "fritidsbolig",
@@ -2070,6 +2054,22 @@
       "url": "https://hjem.no/property/000490/90000000000000037b5d793a",
       "created_at": "2026-12-21T05:39:55Z",
       "published_at": "2026-12-21T05:45:48Z"
+    },
+    {
+      "finnkode": "69e872ce088a4fec79d31bd9",
+      "source": "hjemno",
+      "type": "fritidsbolig",
+      "title": "Pent beliggende hyttetomt med enkel adkomst. Solrikt og like ved skiløypen",
+      "address": "Steinbuvegen, 5600 Norheimsund",
+      "price": 790000,
+      "price_text": "",
+      "size": null,
+      "lat": 60.38797855690652,
+      "lon": 5.966746063056817,
+      "image": "https://image.hjem.no/property-resized/0D59EB65E93DF7C17FA675657F4F8EAAF4EB3F718870CB18B0E6E7C2FBFE4C91/2026_03_26__10_11_14/large/5EB2E3F8EA94D9948650513BCE98D3769FAD7A3B2250FABFA439A911FB540F46.webp",
+      "url": "https://hjem.no/property/000490/69e872ce088a4fec79d31bd9",
+      "created_at": "2026-04-22T05:03:00Z",
+      "published_at": "2026-09-30T07:32:32Z"
     },
     {
       "finnkode": "6999a01e55d0e955931b2765",
