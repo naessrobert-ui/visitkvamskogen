@@ -1,3 +1,4 @@
+.ski-trail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .ski-map-toolbar { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; padding: .8rem 1rem; background: var(--snø-0); border-bottom: 1px solid var(--color-border); }
 .ski-map-toolbar > span { font-size: .8rem; color: var(--color-fg-subtle); }
 .ski-map-toolbar > div { display: flex; flex-wrap: wrap; gap: .5rem; }

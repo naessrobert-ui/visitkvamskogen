@@ -390,7 +390,7 @@ const App = () => {
         {route === 'vinter' && (
           <>
             <WinterGuide/>
-            <TrailList onSelect={(t) => t.route && goto(t.route)}/>
+            <TrailList/>
             <Skisentre/>
           </>
         )}

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Link from './Link.jsx';
 import '../styles/ski-trails-controls.css';
 
-const MAP_URL = 'https://www.loyper.net/?lat=60.378347471464856&lng=5.977495908714271&zoom=12.043008492196897';
+export const MAP_URL = 'https://www.loyper.net/?lat=60.378347471464856&lng=5.977495908714271&zoom=12.043008492196897';
 
 export default function SkiTrails({ embedded = false }) {
   const [showMap, setShowMap] = useState(true);
