@@ -12,6 +12,16 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T08:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -41,16 +51,6 @@
 - Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
-
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 
 ## Siste saker
@@ -85,6 +85,16 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T08:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
 - Feed: Google News RSS
@@ -104,16 +114,6 @@
 - Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
-
-### (+) Bil køyrde i grøfta på Kvamskogen
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-30T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/koyrde-i-grofta-pa-kvamskogen/397773
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Søndag ettermiddag køyrde ein bil i grøfta på Kvamskogen. Bilbergar var på staden klokka 17.30, oppl ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
