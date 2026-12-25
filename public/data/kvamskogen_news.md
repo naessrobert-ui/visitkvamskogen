@@ -12,16 +12,6 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
 
-### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-14T08:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
-
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -52,18 +42,38 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
+### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-10-19T07:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
 
 ## Siste saker
 
-### Komfortabel fjellhytte på Kvamskogen | FINN reise
-- Kilde: finn.no
+### Droppar krav om opprydding på Kvamskogen
+- Kilde: hf.no
+- Feed: Hordaland Folkeblad nyhende
+- Publisert: 2026-12-25T10:11:00+00:00
+- Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
 - Feed: Google Alerts RSS
-- Publisert: 2026-12-23T23:34:25+00:00
-- Lenke: https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366342090&gjester=1
-- Bilde: https://images.finncdn.no/dynamic/1200x840/2024/8/vertical-0/17/0/366/342/090_521a382b-7e70-4060-a8cc-2c42c88e827d.jpg
-- Kort sammendrag/snippet: Komfortabel fjellhytte nær Bergen og Hardanger. Hytten ligger øverst i Gråsteinsdalen, har nydelig utsikt over Kvamskogen og svært gode solforhold ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for finn.no; Temaord: hytte
+- Publisert: 2026-12-24T09:05:28+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-24&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/partly-cloudy.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 24. desember. Sludd. 2°. Føles som 0°. 1 ( ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Kvamskogen 593 har skiftet eiere. Her er prisen.
 - Kilde: bt.no
@@ -84,16 +94,6 @@
 - Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
-
-### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-14T08:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no

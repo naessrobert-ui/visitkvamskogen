@@ -1,16 +1,29 @@
 [
   {
-    "title": "Komfortabel fjellhytte på Kvamskogen | FINN reise",
-    "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=366342090&gjester=1",
-    "source": "finn.no",
-    "snippet": "Komfortabel fjellhytte nær Bergen og Hardanger. Hytten ligger øverst i Gråsteinsdalen, har nydelig utsikt over Kvamskogen og svært gode solforhold ...",
-    "image_url": "https://images.finncdn.no/dynamic/1200x840/2024/8/vertical-0/17/0/366/342/090_521a382b-7e70-4060-a8cc-2c42c88e827d.jpg",
+    "title": "Droppar krav om opprydding på Kvamskogen",
+    "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
+    "source": "hf.no",
+    "snippet": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
+    "image_url": "https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png",
     "found_date": "2026-12-25",
-    "published_at": "2026-12-23T23:34:25+00:00",
-    "source_group": "other",
+    "published_at": "2026-12-25T10:11:00+00:00",
+    "source_group": "core",
+    "feed_source": "Hordaland Folkeblad nyhende",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for hf.no"
+  },
+  {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-24&warning=true",
+    "source": "tv2.no",
+    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 24. desember. Sludd. 2°. Føles som 0°. 1 ( ...",
+    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/partly-cloudy.svg",
+    "found_date": "2026-12-25",
+    "published_at": "2026-12-24T09:05:28+00:00",
+    "source_group": "bonus",
     "feed_source": "Google Alerts RSS",
-    "importance_score": 4,
-    "importance_reason": "Kildescore 3 for finn.no; Temaord: hytte"
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
   },
   {
     "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
@@ -37,19 +50,6 @@
     "feed_source": "Google News RSS",
     "importance_score": 7,
     "importance_reason": "Kildescore 5 for hf.no; Temaord: vei, veg"
-  },
-  {
-    "title": "Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter",
-    "url": "https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter",
-    "source": "bt.no",
-    "snippet": "Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende",
-    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
-    "found_date": "2026-12-25",
-    "published_at": "2026-12-14T08:00:00+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 6,
-    "importance_reason": "Kildescore 5 for bt.no; Temaord: hytte"
   },
   {
     "title": "Dette ble prisen for den lille hytta i Norheimsund",

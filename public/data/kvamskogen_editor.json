@@ -2,70 +2,75 @@
   "generated_at": "2026-12-25T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Hovedsak er dagens ferskeste og mest relevante vei-/føre-sak om vinterbrøyting på Byrkjesetevegen. Støtteutvalget balanserer egne saker om løyper og lokal utvikling med et par ferske medieklipp om hytte og trafikk, mens rene eiendomsannonser er utelatt.",
+  "summary": "Forsiden prioriterer fersk nyhet om opprydding på Kvamskogen, med vær som støtte og to lokale saker om føre og vintertilbud. Eiendoms-/salgsstoff er utelatt.",
   "rotation_seed": 20261225,
   "lead_story": {
     "id": "",
-    "title": "(+) – Nei til brøyting!",
-    "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+    "title": "Droppar krav om opprydding på Kvamskogen",
+    "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
     "source": "hf.no",
-    "reason": "Ferskeste relevante sak i dag innen vei/trafikk, og direkte relevant for Kvamskogen. Ikke en eiendomsannonse eller reklame. Får hovedsak fordi ferskhet og tema vekter høyt.",
-    "angle": "Vei/trafikk",
-    "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
-    "priority_score": 7
+    "reason": "Ferskeste relevante nyhet i dag. Sterk lokal relevans for Kvamskogen og passer godt som toppsak.",
+    "angle": "Miljøsak med direkte betydning for området; bør gi en tydelig nyhetsramme øverst.",
+    "lede": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
+    "priority_score": 5
   },
   "featured_stories": [
+    {
+      "id": "saata-sno-potensielle-vinnere-2026",
+      "title": "Snø i sikte på Kvamskogen – hvem treffer på Såta?",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak om vær og snøforhold, fortsatt relevant for publikum og nær i tid.",
+      "angle": "Vær/føre og lokal engasjementsvinkel.",
+      "lede": "",
+      "priority_score": 5
+    },
     {
       "id": "loypeprepareringen-har-startet-2026",
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak med ferskt vinterføre- og løypestoff, svært relevant for leserne og i tråd med prioriteringen løyper/friluft.",
-      "angle": "Løyper/friluft",
+      "reason": "Egen sak som løfter friluft og løypeaktivitet, og passer godt i vinterperioden.",
+      "angle": "Løyper/friluft med lokal serviceverdi.",
       "lede": "",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
-      "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
-      "source": "bt.no",
-      "reason": "Eksternt klipp med lokal relevans og fersk nok, men holdes som støtte siden det er hyttesalg og mindre viktig enn vei/føre.",
-      "angle": "Hytte/eiendom",
-      "lede": "",
-      "priority_score": 5
-    },
-    {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som fortsatt er relevant som status på føre og løypegrunnlag, og gir god lokal forankring.",
-      "angle": "Løyper/friluft",
-      "lede": "",
+      "title": "Værvarsel for Kvamskogen",
+      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-24&warning=true",
+      "source": "tv2.no",
+      "reason": "Ferskt værklipp som er nyttig som støtte for leserne og relevant for føre og ferdsel.",
+      "angle": "Vær/føre som praktisk oppfølging til toppsaken.",
+      "lede": "Kvamskogen er oppført med snøskredfare og sludd i varselet.",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter",
-      "url": "https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter",
-      "source": "bt.no",
-      "reason": "Ytterligere lokal hytte-/eiendomsrelevant støtte, men underordnet og ikke noe vi vil overprioritere.",
-      "angle": "Hytte/eiendom",
-      "lede": "",
-      "priority_score": 6
+      "title": "– Nei til brøyting!",
+      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+      "source": "hf.no",
+      "reason": "Relevant vei-/trafikksak, men eldre enn dagens ferskeste nyheter. Likevel aktuell for vinterbrukerne på Kvamskogen.",
+      "angle": "Vei og vinterdrift med lokal konfliktvinkel.",
+      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
+      "priority_score": 7
     }
   ],
   "quick_notes": [
     {
-      "label": "Internt",
-      "title": "Unngå eiendomsannonser",
-      "text": "FINN-oppføringen om komfortabel fjellhytte er reklame/salgsinnslag og skal ikke brukes."
+      "label": "Redaksjonen",
+      "title": "Ikke bruk salgsstoff",
+      "text": "BT-sakene om hyttesalg er utelatt fordi eiendomsannonser og salgsoppgaver ikke skal velges."
     },
     {
-      "label": "Internt",
-      "title": "Neste prioritet",
-      "text": "Vurder vei-/føreoppdatering og løypeforhold som hovedlinje videre i romjula."
+      "label": "Prioritering",
+      "title": "Vær og føre bør holdes synlig",
+      "text": "Værvarsel og løype-/førestoff passer godt som støtte til toppsaken i romjula."
+    },
+    {
+      "label": "Ferskhet",
+      "title": "Brøytesaken er fortsatt relevant",
+      "text": "Saken er eldre enn en uke, men kan brukes som støtte fordi den er tydelig lokal og temamessig sterk."
     }
   ]
 }
