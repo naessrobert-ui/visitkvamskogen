@@ -55,15 +55,35 @@
 
 ## Siste saker
 
-### Droppar krav om opprydding på Kvamskogen
+### (+) Droppar krav om opprydding på Kvamskogen
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
+- Feed: Google News RSS
 - Publisert: 2026-12-25T10:11:00+00:00
 - Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-25T09:03:13+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-25&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/light-rain.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 25. desember. Lett regn. 5°. Føles som 2°.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Prat med politistasjonssjef Terje Sperrevik
+- Kilde: kvamskogen-vel.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-25T02:48:10+00:00
+- Lenke: http://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Prat%20med%20politistasjonssjef%20Terje%20Sperrevik&ID=57763&af=1&
+- Bilde: http://www.kvamskogen-vel.no/image/v2/photoalbum/4094/460373/11301218/image-2.png?autorotate=true&width=600
+- Kort sammendrag/snippet: Det er på alle måtar trygt å ha hytte på Kvamskogen . Det er meld om få innbrot og lite kriminalitet. Gjennom året har det vore nokre få trafikkulukker ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: hytte
 
 ### Værvarsel for Kvamskogen
 - Kilde: tv2.no
@@ -154,16 +174,6 @@
 - Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
-
-### Nå er framtiden usikker
-- Kilde: studvest.no
-- Feed: Google News RSS
-- Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918
-- Bilde: https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
-- Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
 
 ### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
 - Kilde: bt.no
