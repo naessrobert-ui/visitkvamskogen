@@ -2,6 +2,7 @@ import { Fragment, useState } from 'react';
 import Link from './Link.jsx';
 import { pickHeroImage, heroSources } from '../lib/hero-images.js';
 import { seasonFor } from '../lib/season.js';
+import EGNE_SAKER from '../data/aktuelt_saker.json';
 
 const SUMMER_VARIANTS = {
   sun: {
@@ -23,16 +24,15 @@ const SUMMER_VARIANTS = {
 
 const HEADLINES = {
   spring: { eyebrow: 'Vår på Kvamskogen', title: 'Snøen smelter i dalen.\nFortsatt ski oppi fjellet.', lede: 'Lengre lyse kvelder, rim om morgenen, og turløyper som gradvis kommer fram. Kvamskogen er femti minutter fra Bergen.' },
-  winter: { eyebrow: 'Vinter på Kvamskogen', title: 'Mer enn seksti km\npreparerte skiløyper.', lede: 'Tre alpinanlegg, et nett av løyper, og maskinen som kjører ut om natten. Sjekk været før du kjører oppover.' },
+  winter: { eyebrow: 'Vinter på Kvamskogen', title: 'Mer enn seksti km\nløypenett.', lede: 'Langrenn, skiturer og alpinbakker. Sjekk føremeldingene og været før du kjører oppover.' },
   summer: SUMMER_VARIANTS.mixed,
   autumn: { eyebrow: 'Høst på Kvamskogen', title: 'Klar luft og rolig\nvann i Kjelen.', lede: 'Mose, lyng og de første rim­morgenene. Sopp i skogen, og kvelder som blir mørke nok til å se stjerner.' },
 };
 
-// Midlertidig: føremeldingen tar over hero til etter helgen, deretter kommer medlemskampanjen tilbake.
-const SNOW_TAKEOVER_UNTIL = new Date('2026-12-21T00:00:00+01:00');
+export const SNOW_STORY_ID = 'sno-i-romjulen-2026';
+const SNOW_TAKEOVER_UNTIL = new Date('2027-01-01T00:00:00+01:00');
 export const snowTakeoverActive = (now = new Date()) => now < SNOW_TAKEOVER_UNTIL;
-const SNOW_IMAGE = '/assets/photos/winter/prepp-2026.jpg';
-const SNOW_STORY = '/aktuelt/sak/loypeprepareringen-har-startet-2026';
+const SNOW_STORY = EGNE_SAKER.find(story => story.id === SNOW_STORY_ID);
 
 const Hero = ({ season, weather }) => {
   const now = new Date();
@@ -42,17 +42,11 @@ const Hero = ({ season, weather }) => {
 
   const [pick] = useState(() => pickHeroImage(now));
   const snow = snowTakeoverActive(now);
-  const src = snow ? { webp: SNOW_IMAGE } : heroSources(pick);
-
-  const campaignActive = now < new Date('2027-01-01T00:00:00+01:00');
+  const src = snow ? { webp: SNOW_STORY.image } : heroSources(pick);
   const headline = snow ? {
-    eyebrow: 'Føremelding · 14. desember',
-    title: 'Løype\u00adprepareringen\nhar startet!',
-    lede: 'Tråkkemaskinen er ute på Kvamskogen! Se bildene fra førerhuset og kartet over hvor det er kjørt.',
-  } : campaignActive ? {
-    eyebrow: 'Medlemskampanje · Kvamskogen Vel',
-    title: 'Bli medlem for 99 kroner.\nStøtt ny bro ved Jonshøgdi.',
-    lede: 'Medlemskapet gjelder ut 2026. Hele beløpet vi får inn gjennom kampanjen, går uavkortet til den nye broen.',
+    eyebrow: 'Værutsikter · 25. desember · arkivfoto',
+    title: SNOW_STORY.title,
+    lede: 'Fra tirsdag kan regnet gå over i snø. Onsdag kan det komme mer, og på nyttårsaften ligger det an til kaldt og tørt vær.',
   } : h;
   const lines = headline.title.split('\n');
   return (
@@ -76,19 +70,14 @@ const Hero = ({ season, weather }) => {
         <div className="hero-actions">
           {snow ? (
             <>
-              <Link className="btn btn-primary" to={SNOW_STORY}>Se bilder og kart</Link>
+              <Link className="btn btn-primary" to={`/aktuelt/sak/${SNOW_STORY_ID}`}>Les snøsaken</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
               <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>
             </>
-          ) : campaignActive ? (
-            <>
-              <Link className="btn btn-primary" to="/bli-medlem">Meld deg inn for 99 kr</Link>
-              <Link className="btn-ghost on-dark" to="/aktuelt/sak/medlemskap-99-kroner-bro-jonshogdi-2026">Les om kampanjen →</Link>
-            </>
           ) : null}
           {!snow && <>
-            <Link className={campaignActive ? 'btn-ghost on-dark' : 'btn btn-primary'} to="/turforslag">Se turforslag</Link>
+            <Link className="btn btn-primary" to="/turforslag">Se turforslag</Link>
             <Link className="btn-ghost on-dark" to="/vaer">Vær og føreforhold →</Link>
           </>}
         </div>
