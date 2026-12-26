@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-25T00:00:00Z",
+  "generated_at": "2026-12-26T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer dagens ferskeste og mest relevante sak om opprydding på Kvamskogen, med vær/føre som støtte og en egen sak om snø og romjulsføre. Jeg har også løftet en fersk trafikk- og veisak, samt en lokal sak om løypepreparering for å holde en god miks mellom egne saker og medieklipp.",
-  "rotation_seed": 20261225,
+  "summary": "Forsiden prioriterer fersk vær- og føresituasjon, med en egen sak som hovedsak og et ferskt medieklipp som støtte. I tillegg løftes en viktig sak om opprydding på Kvamskogen og en aktuell vegsak, mens eldre eiendomsstoff holdes ute.",
+  "rotation_seed": 20261226,
   "lead_story": {
-    "id": "",
-    "title": "Droppar krav om opprydding på Kvamskogen",
-    "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
-    "source": "hf.no",
-    "reason": "Fersk sak fra i dag og klart mest nyhetsdrivende. Passer også godt inn under plan/forvaltning på Kvamskogen.",
-    "angle": "Miljødirektoratet trekker varselet om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
-    "lede": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
-    "priority_score": 5
+    "id": "sno-i-romjulen-2026",
+    "title": "Snøen kan endelig komme til Kvamskogen!",
+    "url": "",
+    "source": "visitkvamskogen.no",
+    "reason": "Fersk egen sak fra 25. desember og svært relevant for vær/føre, som er høyest prioritert. Den passer best som hovedsak når vi vil løfte noe nytt og praktisk for leserne.",
+    "angle": "Værskifte i romjulen kan gi snø i lavere deler av Kvamskogen.",
+    "lede": "",
+    "priority_score": 98
   },
   "featured_stories": [
+    {
+      "id": "",
+      "title": "(+) Droppar krav om opprydding på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
+      "source": "hf.no",
+      "reason": "Ferskt medieklipp fra 25. desember og lokalt viktig; passer godt som støtte til hovedsaken og gir en annen tematisk vinkel enn været.",
+      "angle": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
+      "lede": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
+      "priority_score": 90
+    },
     {
       "id": "",
       "title": "Værvarsel for Kvamskogen",
       "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-25&warning=true",
       "source": "tv2.no",
-      "reason": "Fersk og svært relevant for føre, med snøskredfare og mildt vær i dag.",
-      "angle": "Vær og føre for Kvamskogen i jula.",
-      "lede": "Kvamskogen har lett regn og snøskredfare på julaften.",
-      "priority_score": 5
-    },
-    {
-      "id": "sno-i-romjulen-2026",
-      "title": "Snøen kan endelig komme til Kvamskogen!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak fra i dag, og den treffer både vær/føre og lokal leserinteresse godt.",
-      "angle": "Romjulsvarsel med mulig værskifte og mer snø fra tirsdag.",
-      "lede": "",
-      "priority_score": 5
+      "reason": "Ferskeste rene værklipp i materialet og svært relevant for dagens lesere på Kvamskogen.",
+      "angle": "Kort og nyttig værvarsel med snøskredfare i området.",
+      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 25. desember. Lett regn. 5°. Føles som 2°.",
+      "priority_score": 88
     },
     {
       "id": "",
-      "title": "– Nei til brøyting!",
+      "title": "(+) – Nei til brøyting!",
       "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
       "source": "hf.no",
-      "reason": "Relevant veisak, selv om den er eldre enn en uke, fordi den fortsatt berører vinterbrøyting på Kvamskogen.",
+      "reason": "Relevant vegsak som treffer prioriteringen vei/trafikk og har lokal konflikt/interesse, selv om den er eldre enn 7 dager.",
       "angle": "Uenighet om vinterbrøyting av Byrkjesetevegen.",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
-      "priority_score": 7
+      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
+      "priority_score": 74
     },
     {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som styrker løype/friluft på forsiden og gir god balanse mot medieklippene.",
-      "angle": "Tråkkemaskinen er i gang, med bilder og kart fra løypekjøringen.",
+      "id": "",
+      "title": "Prat med politistasjonssjef Terje Sperrevik",
+      "url": "http://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Prat%20med%20politistasjonssjef%20Terje%20Sperrevik&ID=57763&af=1&",
+      "source": "kvamskogen-vel.no",
+      "reason": "Lokalt relevant innhold om trygghet og trafikk, men eldre og mindre prioritet enn de ferskere sakene.",
+      "angle": "Kort status om trygghet, innbrudd og trafikkulykker på Kvamskogen.",
       "lede": "",
-      "priority_score": 5
+      "priority_score": 56
     }
   ],
   "quick_notes": [
     {
-      "label": "Trafikk",
-      "title": "Glattføre og trafikkadvarsler",
-      "text": "Det ligger flere eldre trafikk- og ulykkessaker i materialet, men ingen er ferske nok til å konkurrere med dagens vær- og plansaker."
+      "label": "Utgått",
+      "title": "Eiendomsstoff holdes ute",
+      "text": "BT-sakene om hyttekjøp og prissalg er ikke valgt, siden eiendomsannonser og salgsoppgaver ikke skal brukes."
     },
     {
-      "label": "Plan/forvaltning",
-      "title": "Opprydding på Kvamskogen",
-      "text": "Saken om å droppe krav om opprydding er sterk nok til å være hovedsak i dag."
+      "label": "Vurdering",
+      "title": "Balanse i flaten",
+      "text": "Flaten har både egen sak og eksterne klipp, med sterk vekt på vær/føre og en aktuell vegsak."
     },
     {
-      "label": "Egne saker",
-      "title": "Snø og løyper",
-      "text": "De egne sakene om snø i romjulen og løypepreparering gir en god lokal forsideprofil."
+      "label": "Redaksjonelt",
+      "title": "Eldre saker",
+      "text": "'Nei til brøyting!' er eldre enn 7 dager, men er tatt inn som støtte fordi den fortsatt er faglig relevant for vei/trafikk og det ikke finnes en ferskere tilsvarende sak."
     }
   ]
 }
