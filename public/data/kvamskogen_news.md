@@ -65,6 +65,16 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
+### Kvamskogen 593 har skiftet eiere. Her er prisen.
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-21T20:28:44+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -145,22 +155,12 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### (+) Desse eigedomane i Kvam har fått ny eigar
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-11-04T08:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/393909
-- Bilde: https://image.hf.no/394264.jpg?imageId=394264&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Andel av Hjeltelia 47 (Gnr 25, bnr 61) er overdregen frå Odd Løvset til Tomas Løvset (01.10.2026)Hje ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
 ### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
 - Kilde: nrk.no
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
 - Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841154~hmac=0fc15f598adab83afc1fbf44c11b1b309dce54b46c091a4320119a989092c929
+- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829859698~hmac=84e4af960da1fb35fb1144325d86563bc0ad72eb20611d52da733b6502764b65
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet

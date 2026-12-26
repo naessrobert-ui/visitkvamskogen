@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-26T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger nært forestående værskifte og en fersk sak om opprydding på Kvamskogen, med støtte fra vei- og løypeinnhold.",
+  "summary": "Forsiden vektlegger ferskt vær- og førefokus, med en egen sak som hovedsak og en blanding av lokale forhold og eksterne medieklipp.",
   "rotation_seed": 20261226,
   "lead_story": {
     "id": "sno-i-romjulen-2026",
     "title": "Snøen kan endelig komme til Kvamskogen!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra 25. desember og svært relevant for vær/føre, som er høyest prioritert.",
-    "angle": "Vær/føre og forventning om snø i romjulen.",
+    "reason": "Fersk egen sak fra 25. desember, klart relevant for vær/føre og høy prioritet i romjulen.",
+    "angle": "Vær/føre",
     "lede": "",
     "priority_score": 5
   },
@@ -20,9 +20,19 @@
       "title": "(+) Droppar krav om opprydding på Kvamskogen",
       "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
       "source": "hf.no",
-      "reason": "Ferskeste eksterne sak med lokal relevans og klar Kvamskogen-kobling; passer godt som hovedsak eller toppsak på forsiden.",
-      "angle": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding.",
+      "reason": "Ferskeste eksterne sak i utvalget; lokal sak med direkte Kvamskogen-relevans.",
+      "angle": "Plan og miljø",
       "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
+      "priority_score": 5
+    },
+    {
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak om løyper/friluft som passer godt sammen med værskiftet og er fortsatt aktuell.",
+      "angle": "Løyper/friluft",
+      "lede": "",
       "priority_score": 5
     },
     {
@@ -30,47 +40,32 @@
       "title": "(+) – Nei til brøyting!",
       "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
       "source": "hf.no",
-      "reason": "Sterk vei/trafikk-sak som passer prioriteringene, men er eldre enn de ferskeste sakene og brukes derfor som støtte.",
-      "angle": "Debatt om vinterbrøyting av Byrkjesetevegen.",
+      "reason": "Knytter seg til vei/trafikk og lokal vinterbruk av veg, som er høyt prioritert tema.",
+      "angle": "Vei/trafikk",
       "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
       "priority_score": 7
-    },
-    {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som er relevant for løyper/friluft og kan løfte lokal aktivitet i forsiden sammen med værmeldingen.",
-      "angle": "Løypekjøring og status for preparering på Kvamskogen.",
-      "lede": "",
-      "priority_score": 5
     },
     {
       "id": "hvitt-men-for-lite-sno-desember-2026",
       "title": "Flere løyper er tromlet fra Furedalen",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen, litt eldre men fortsatt relevant sak som utfyller snø- og løypesituasjonen.",
-      "angle": "Status for tromlede strekninger og snømangel i terrenget.",
+      "reason": "Egen statusoppdatering om føre og løyper, relevant som støtte ved snø- og løypefokus.",
+      "angle": "Løyper/friluft",
       "lede": "",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Vær/føre",
-      "title": "Snø kan komme i romjulen",
-      "text": "Hold øye med utviklingen fra tirsdag 29. desember og videre inn i onsdagen."
+      "label": "Merk",
+      "title": "Hytteannonser holdt utenfor",
+      "text": "BT-sakene om hyttesalg er ikke valgt, siden salgsoppgaver og eiendomsannonser skal utelates."
     },
     {
       "label": "Trafikk",
-      "title": "Brøyte-/vegdebatt på Kvamskogen",
-      "text": "Saken om vinterbrøyting av Byrkjesetevegen er relevant som bakgrunnsstoff for trafikk og framkommelighet."
-    },
-    {
-      "label": "Løyper",
-      "title": "Preparering i gang",
-      "text": "Egen løypestatus kan brukes for å vise aktivitet og forhold i anlegget."
+      "title": "Tunnelnyhet vurdert, men ikke valgt",
+      "text": "Saken om Fossenbrattetunnelen er relevant, men får vike for ferskere og mer Kvamskogen-nære saker."
     }
   ]
 }

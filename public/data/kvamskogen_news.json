@@ -13,6 +13,19 @@
     "importance_reason": "Kildescore 5 for hf.no"
   },
   {
+    "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
+    "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
+    "source": "bt.no",
+    "snippet": "Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende",
+    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
+    "found_date": "2026-12-26",
+    "published_at": "2026-12-21T20:28:44+00:00",
+    "source_group": "core",
+    "feed_source": "Google News RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for bt.no"
+  },
+  {
     "title": "(+) – Nei til brøyting!",
     "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
     "source": "hf.no",
@@ -117,24 +130,11 @@
     "importance_reason": "Kildescore 5 for bt.no; Temaord: tunnel"
   },
   {
-    "title": "(+) Desse eigedomane i Kvam har fått ny eigar",
-    "url": "https://www.hf.no/nyhende/heimelsbyte-i-kvam/393909",
-    "source": "hf.no",
-    "snippet": "Andel av Hjeltelia 47 (Gnr 25, bnr 61) er overdregen frå Odd Løvset til Tomas Løvset (01.10.2026)Hje ...",
-    "image_url": "https://image.hf.no/394264.jpg?imageId=394264&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "found_date": "2026-12-26",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for hf.no"
-  },
-  {
     "title": "Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen",
     "url": "https://www.nrk.no/artikkel/den-siste-roturen-1530102",
     "source": "nrk.no",
     "snippet": "Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK",
-    "image_url": "https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841154~hmac=0fc15f598adab83afc1fbf44c11b1b309dce54b46c091a4320119a989092c929",
+    "image_url": "https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829859698~hmac=84e4af960da1fb35fb1144325d86563bc0ad72eb20611d52da733b6502764b65",
     "found_date": "2026-12-26",
     "published_at": "2026-10-24T07:00:00+00:00",
     "source_group": "core",
