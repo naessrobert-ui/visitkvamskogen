@@ -65,26 +65,6 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-25T09:03:13+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-25&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/light-rain.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 25. desember. Lett regn. 5°. Føles som 2°.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Prat med politistasjonssjef Terje Sperrevik
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-25T02:48:10+00:00
-- Lenke: http://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Prat%20med%20politistasjonssjef%20Terje%20Sperrevik&ID=57763&af=1&
-- Bilde: http://www.kvamskogen-vel.no/image/v2/photoalbum/4094/460373/11301218/image-2.png?autorotate=true&width=600
-- Kort sammendrag/snippet: Det er på alle måtar trygt å ha hytte på Kvamskogen . Det er meld om få innbrot og lite kriminalitet. Gjennom året har det vore nokre få trafikkulukker ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: hytte
-
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -165,6 +145,26 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
+### (+) Desse eigedomane i Kvam har fått ny eigar
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-04T08:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/393909
+- Bilde: https://image.hf.no/394264.jpg?imageId=394264&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Andel av Hjeltelia 47 (Gnr 25, bnr 61) er overdregen frå Odd Løvset til Tomas Løvset (01.10.2026)Hje ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen
+- Kilde: nrk.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
+- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829841154~hmac=0fc15f598adab83afc1fbf44c11b1b309dce54b46c091a4320119a989092c929
+- Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
+
 ### Nå er framtiden usikker
 - Kilde: studvest.no
 - Feed: Google News RSS
@@ -174,16 +174,6 @@
 - Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
 - Viktighetsscore: 3
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
-
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Brann i campingvogn på Kvamskogen
 - Kilde: hf.no
@@ -204,3 +194,13 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### (+) Desse eigedomane i Kvam fekk ny eigar i september
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-10-08T07:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532
+- Bilde: https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
