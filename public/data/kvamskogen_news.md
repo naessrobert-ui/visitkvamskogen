@@ -5,12 +5,22 @@
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-12-18T21:07:00+00:00
+- Publisert: 2026-12-18T08:00:00+00:00
 - Lenke: https://www.hf.no/nyhende/nei-til-broyting/375209
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T08:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
@@ -41,16 +51,6 @@
 - Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
-
-### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-10-19T07:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 
 ## Siste saker
@@ -85,35 +85,25 @@
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: hytte
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-24T09:05:28+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-24&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/partly-cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 24. desember. Sludd. 2°. Føles som 0°. 1 ( ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Kvamskogen 593 har skiftet eiere. Her er prisen.
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-21T20:28:44+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
 ### (+) – Nei til brøyting!
 - Kilde: hf.no
 - Feed: Google News RSS
-- Publisert: 2026-12-18T21:07:00+00:00
+- Publisert: 2026-12-18T08:00:00+00:00
 - Lenke: https://www.hf.no/nyhende/nei-til-broyting/375209
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
 - Kort sammendrag/snippet: Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: vei, veg
+
+### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T08:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
@@ -214,13 +204,3 @@
 - Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
-### (+) – Feil forståing av arbeidet
-- Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-09-27T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/matte-stoppa-arbeid-pa-kvamskogen/388958
-- Bilde: https://image.hf.no/389506.jpg?imageId=389506&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Kvam herad har stansa arbeidet med ein planlagd ladestasjon på Jonshøgdi. Johan Skeie AS meiner pålegget byggjer på feil forståing av arbeidet.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
