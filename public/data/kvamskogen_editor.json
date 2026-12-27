@@ -2,15 +2,15 @@
   "generated_at": "2026-12-27",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Valgte en fersk egen sak om snø og føre som hovedsak, supplert med relevante medieklipp om værvarsler, vinterforhold og en lokal sti-/oppryddingssak. Unngikk eiendomsannonser og eldre saker uten fersk relevans.",
+  "summary": "Forsiden prioriterer ferskt vær og føre, med en egen sak som hovedsak og et tydelig innslag av trafikk/veg og løype/friluft. Eldre hytte- og salgsstoff er holdt ute.",
   "rotation_seed": 20261227,
   "lead_story": {
     "id": "sno-i-romjulen-2026",
     "title": "Snøen kan endelig komme til Kvamskogen!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra i dag og klart mest relevant for forsiden gitt vær/føre-prioriteringen.",
-    "angle": "Værskifte og mulig overgang fra regn til snø i romjulen.",
+    "reason": "Fersk egen sak fra i dag, og vær/føre er høyeste prioritet. Den peker også direkte mot forhold som påvirker aktivitetene på Kvamskogen nå.",
+    "angle": "Værskifte og mulig snø i romjulen kan endre føret raskt på Kvamskogen.",
     "lede": "",
     "priority_score": 5
   },
@@ -20,57 +20,57 @@
       "title": "Værvarsel for Kvamskogen",
       "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-26&warning=true",
       "source": "tv2.no",
-      "reason": "Ferskt værvarsel som understøtter hovedsaken og gir nyttig føreinfo.",
-      "angle": "Fare for våte skred og skiftende nedbør i området.",
-      "lede": "Regn og milde temperaturer øker faren for at våte skred kan løsne av seg selv.",
+      "reason": "Ferskt eksternt varsel om vær og skredfare, svært relevant for leserne akkurat nå.",
+      "angle": "Praktisk vær- og fareinfo som utfyller egen hovedsak om snø og kulde.",
+      "lede": "Varslet peker på regn, milde temperaturer og økt fare for våte skred, mens nedbøren høyt til fjells kan komme som snø.",
       "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Skrekkvarsel: – Vi utsetter!",
-      "url": "https://www.ba.no/skrekkvarsel-vi-utsetter/s/80-8-169029",
-      "source": "ba.no",
-      "reason": "Aktuell sak om svært mye nedbør på Kvamskogen og i Eikedalen, relevant for både føre og vinterdrift.",
-      "angle": "Konsekvenser av kraftig regn for aktivitet og drift i området.",
-      "lede": "På Kvamskogen og i Eikedalen kan det fort komme mer enn 60 millimeter regn på et døgn.",
-      "priority_score": 4
     },
     {
       "id": "",
       "title": "Ser ikkje problem med arbeid på sti",
       "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
       "source": "hf.no",
-      "reason": "Lokal sak med Kvamskogen-tilknytning som gir bredde utover vær og føre.",
-      "angle": "Sti, opprydding og lokal bruk av området.",
-      "lede": "Droppar krav om opprydding på Kvamskogen.",
+      "reason": "Aktuell sak om sti og opprydding på Kvamskogen, relevant for plan/friluft og lokal forvaltning.",
+      "angle": "Friluft og arealbruk på Kvamskogen.",
+      "lede": "Artikkelen omtaler at det ikke blir stilt krav om opprydding på Kvamskogen.",
       "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "(+) – Nei til brøyting!",
+      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+      "source": "hf.no",
+      "reason": "Sterkt relevant vei-/trafikksak med tydelig lokal betydning, selv om den er eldre enn en uke.",
+      "angle": "Vintervei og uenighet om brøyting på Kvamskogen.",
+      "lede": "Artikkelen handler om motstand mot vinterbrøyting av Byrkjesetevegen på Kvamskogen.",
+      "priority_score": 4
     },
     {
       "id": "loypeprepareringen-har-startet-2026",
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak om løypearbeid, fortsatt relevant som bakgrunn for vinteraktiviteten.",
-      "angle": "Løypekjøring og status i terrenget.",
+      "reason": "Egen sak som styrker friluft/løyper og passer godt sammen med værskiftet. Litt eldre, men fortsatt relevant i sesongen.",
+      "angle": "Løypearbeid og hva som er kjørt på Kvamskogen.",
       "lede": "",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonelt",
-      "title": "Eldre hytte-/salgsaker er holdt utenfor",
-      "text": "BT-sakene om hytter er frasortert som mindre relevante og delvis nær eiendomsstoff. Ingen av dem bør inn på forsiden nå."
+      "label": "trafikk",
+      "title": "Mildvær og regn kan påvirke vegene raskt",
+      "text": "Hold øye med føre og mulig endring i vinterforholdene de neste døgnene."
     },
     {
-      "label": "Prioritering",
-      "title": "Vær/føre bør dominere",
-      "text": "Forsiden bør tydelig speile romjulsutviklingen: snø, regn, skredfare og konsekvenser for aktivitet på Kvamskogen."
+      "label": "friluft",
+      "title": "Løyper og sti saker er fortsatt aktuelle",
+      "text": "Kombinasjonen av egen løypeoppdatering og sti-saken gir god dekning for uteaktivitetene."
     },
     {
-      "label": "Blanding",
-      "title": "God miks av egen sak og medieklipp",
-      "text": "Hovedsak er egen, mens støttesakene dekker både værvarsler, lokal sti-sak og løypearbeid."
+      "label": "bakgrunn",
+      "title": "Unngå hytte-/salgsstoff på forsiden",
+      "text": "Hytteannonser og prisstoff er sortert ut fordi de ikke er prioritert redaksjonelt nå."
     }
   ]
 }

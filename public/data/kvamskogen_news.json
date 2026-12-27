@@ -186,7 +186,7 @@
     "url": "https://www.nrk.no/artikkel/den-siste-roturen-1530102",
     "source": "nrk.no",
     "snippet": "Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK",
-    "image_url": "https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829913839~hmac=3237dbc32d10156d0b37083da794935bbbb346cb95c684f3f9f61e319258812d",
+    "image_url": "https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829933248~hmac=32eca3e07d40a1750993dc767978408f50347425bb811027689e7b37bf0055c9",
     "found_date": "2026-12-27",
     "published_at": "2026-10-24T07:00:00+00:00",
     "source_group": "core",
@@ -232,18 +232,5 @@
     "feed_source": "Google News RSS",
     "importance_score": 5,
     "importance_reason": "Kildescore 5 for bt.no"
-  },
-  {
-    "title": "(+) Desse eigedomane i Kvam fekk ny eigar i september",
-    "url": "https://www.hf.no/nyhende/heimelsbyte-i-kvam/380532",
-    "source": "hf.no",
-    "snippet": "Byrkjesetevegen 300 (Gnr 21, bnr 664) er seld for kr 2.200.000 frå Ole Bjørnar Melkevik til Christin ...",
-    "image_url": "https://image.hf.no/391003.jpg?imageId=391003&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "found_date": "2026-12-27",
-    "published_at": "2026-10-08T07:00:00+00:00",
-    "source_group": "core",
-    "feed_source": "Google News RSS",
-    "importance_score": 6,
-    "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
   }
 ]
