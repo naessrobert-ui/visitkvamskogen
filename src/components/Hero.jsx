@@ -44,9 +44,9 @@ const Hero = ({ season, weather }) => {
   const snow = snowTakeoverActive(now);
   const src = snow ? { webp: SNOW_STORY.image } : heroSources(pick);
   const headline = snow ? {
-    eyebrow: 'Værutsikter · 25. desember · arkivfoto',
+    eyebrow: 'Værutsikter · 27. desember · arkivfoto',
     title: SNOW_STORY.title,
-    lede: 'Fra tirsdag kan regnet gå over i snø. Onsdag kan det komme mer, og på nyttårsaften ligger det an til kaldt og tørt vær.',
+    lede: 'Sludd og regn først, så kan nedbøren gå over i snø tirsdag og onsdag. På nyttårsaften er det varslet kaldt og tørt vær – kanskje får vi et flott vinterlandskap!',
   } : h;
   const lines = headline.title.split('\n');
   return (
