@@ -1,71 +1,76 @@
 {
-  "generated_at": "2026-12-26T00:00:00+00:00",
+  "generated_at": "2026-12-27T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden vektlegger ferskt vær- og førefokus, med en egen sak som hovedsak og en blanding av lokale forhold og eksterne medieklipp.",
-  "rotation_seed": 20261226,
+  "summary": "Forsiden vinkles mot vær og føre, med ferske oppdateringer om snø, regn og skredfare, samt en lokal sak om sti-arbeid og en kort note om at oppryddingskravet er droppet. Hovedsak blir den ferske egne saken om snø i romjulen, mens medieklippene brukes til å understøtte været og den lokale forvaltningen av Kvamskogen.",
+  "rotation_seed": 20261227,
   "lead_story": {
     "id": "sno-i-romjulen-2026",
     "title": "Snøen kan endelig komme til Kvamskogen!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra 25. desember, klart relevant for vær/føre og høy prioritet i romjulen.",
-    "angle": "Vær/føre",
+    "reason": "Fersk egen sak fra i dag og mest relevant for leserne nå; passer prioriteringen vær/føre best.",
+    "angle": "Romjulsvær og mulig skifte fra regn til snø på Kvamskogen.",
     "lede": "",
     "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "(+) Droppar krav om opprydding på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
-      "source": "hf.no",
-      "reason": "Ferskeste eksterne sak i utvalget; lokal sak med direkte Kvamskogen-relevans.",
-      "angle": "Plan og miljø",
-      "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
-      "priority_score": 5
-    },
-    {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak om løyper/friluft som passer godt sammen med værskiftet og er fortsatt aktuell.",
-      "angle": "Løyper/friluft",
-      "lede": "",
+      "title": "Værvarsel for Kvamskogen",
+      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-26&warning=true",
+      "source": "tv2.no",
+      "reason": "Ferskt medieklipp om vær og skredfare, direkte relevant for føre og trygg ferdsel.",
+      "angle": "Advarer om regn, mildvær og skredfare i området.",
+      "lede": "Regn og milde temperaturer øker faren for at våte skred kan løsne av seg selv.",
       "priority_score": 5
     },
     {
       "id": "",
-      "title": "(+) – Nei til brøyting!",
-      "url": "https://www.hf.no/nyhende/nei-til-broyting/375209",
+      "title": "Ser ikkje problem med arbeid på sti",
+      "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
       "source": "hf.no",
-      "reason": "Knytter seg til vei/trafikk og lokal vinterbruk av veg, som er høyt prioritert tema.",
-      "angle": "Vei/trafikk",
-      "lede": "Jannicke Lie og Svein-Tore Hovland går imot framlegget om vinterbrøyting av Byrkjesetevegen på Kvams ...",
-      "priority_score": 7
+      "reason": "Fersk lokal sak om sti-arbeid på Kvamskogen og hvordan oppryddingskravet håndteres.",
+      "angle": "Lokal forvaltning av stiarbeid og opprydding.",
+      "lede": "Droppar krav om opprydding på Kvamskogen .",
+      "priority_score": 5
     },
     {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen statusoppdatering om føre og løyper, relevant som støtte ved snø- og løypefokus.",
-      "angle": "Løyper/friluft",
-      "lede": "",
+      "id": "",
+      "title": "Skrekkvarsel: – Vi utsetter!",
+      "url": "https://www.ba.no/skrekkvarsel-vi-utsetter/s/80-8-169029",
+      "source": "ba.no",
+      "reason": "Relevant fersk sak om svært mye regn på Kvamskogen og konsekvenser for aktivitet.",
+      "angle": "Værutslag som påvirker drift og planlagte aktiviteter.",
+      "lede": "På Kvamskogen og i Eikedalen, kan det fort komme mer enn 60 millimeter regn på et døgn!",
+      "priority_score": 4
+    },
+    {
+      "id": "",
+      "title": "(+) Droppar krav om opprydding på Kvamskogen",
+      "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
+      "source": "hf.no",
+      "reason": "Lokal miljø-/forvaltningssak med Kvamskogen som tema og aktuell for området.",
+      "angle": "Miljødirektoratet trekker varsel om pålegg om ytterligere opprydding.",
+      "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Merk",
-      "title": "Hytteannonser holdt utenfor",
-      "text": "BT-sakene om hyttesalg er ikke valgt, siden salgsoppgaver og eiendomsannonser skal utelates."
+      "label": "Bakgrunn",
+      "title": "Snø og føre i romjulen",
+      "text": "Egen sak fra i dag kan løftes som hovedsak, med værklippene som støtte og kontekst."
     },
     {
-      "label": "Trafikk",
-      "title": "Tunnelnyhet vurdert, men ikke valgt",
-      "text": "Saken om Fossenbrattetunnelen er relevant, men får vike for ferskere og mer Kvamskogen-nære saker."
+      "label": "Redaksjon",
+      "title": "Balanse i toppsaker",
+      "text": "Miks egen sak og medieklipp; unngå hyttesalg og andre salgssaker, de tas ikke med."
+    },
+    {
+      "label": "Oppfølging",
+      "title": "Sti og opprydding",
+      "text": "Hold saken om stiarbeid og oppryddingskrav synlig som lokal forvaltningssak."
     }
   ]
 }

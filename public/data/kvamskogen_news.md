@@ -55,6 +55,46 @@
 
 ## Siste saker
 
+### Skrekkvarsel: – Vi utsetter!
+- Kilde: ba.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-26T21:00:42+00:00
+- Lenke: https://www.ba.no/skrekkvarsel-vi-utsetter/s/80-8-169029
+- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1798230460000/bergen/2026/12/25/20/BA01239.jpg?chk=4A8FA1
+- Kort sammendrag/snippet: På Kvamskogen og i Eikedalen, kan det fort komme mer enn 60 millimeter regn på et døgn! – Det er mye! sier Tsopouridis. Så mye, at Eikedalen ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
+
+### Ser ikkje problem med arbeid på sti
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-26T10:54:05+00:00
+- Lenke: https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Droppar krav om opprydding på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-26T09:03:15+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-26&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
+- Kort sammendrag/snippet: Regn og milde temperaturer øker faren for at våte skred kan løsne av seg selv. Høyt til fjells, der nedbøren kommer som snø kan det løsne tørre ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Mål og fokusområder
+- Kilde: kvamskogen-vel.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-25T20:26:40+00:00
+- Lenke: https://www.kvamskogen-vel.no/mal
+- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/498630/12372287/hero-kvamskogen.png?autorotate=true&width=2500&mode=max
+- Kort sammendrag/snippet: Vi skal medvirke til å utvikle og ivareta allmenne interesser som knytter seg til Kvamskogen som hytte-, rekreasjons- og friluftsområde – i alle ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: hytte
+
 ### (+) Droppar krav om opprydding på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -160,7 +200,7 @@
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
 - Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829859698~hmac=84e4af960da1fb35fb1144325d86563bc0ad72eb20611d52da733b6502764b65
+- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829884140~hmac=d6f842346e2f2e50f2367203a4ebb2cd1bf4df70f68a187e56100632cb14544f
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
