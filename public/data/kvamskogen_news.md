@@ -200,7 +200,7 @@
 - Feed: Google News RSS
 - Publisert: 2026-10-24T07:00:00+00:00
 - Lenke: https://www.nrk.no/artikkel/den-siste-roturen-1530102
-- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829884140~hmac=d6f842346e2f2e50f2367203a4ebb2cd1bf4df70f68a187e56100632cb14544f
+- Bilde: https://bilder.nrk.no/Z6RQ7BMVQFBObRcnDk1CCw?im=Crop%2Crect%3D((func%3DoriginalWidth*0.0241)%2C0%2C(func%3DoriginalWidth*0.9511)%2C(func%3DoriginalHeight*1))%2Cgravity%3DNorthWest%3BResize%2Cwidth%3D2000&token=exp=1829913839~hmac=3237dbc32d10156d0b37083da794935bbbb346cb95c684f3f9f61e319258812d
 - Kort sammendrag/snippet: Fem år etter ulukka i Tokagjelet - Mona så tre kjære forsvinne i fossen NRK
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for nrk.no; Temaord: Tokagjelet
