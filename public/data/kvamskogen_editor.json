@@ -1,61 +1,76 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Fokus på fersk snø- og føreutvikling, med to ferske medieklipp om opprydding/sti som støtte og én egen sak om løypepreparering.",
-  "rotation_seed": 20261228,
+  "summary": "Forsiden vektlegger fersk snø-/føreutvikling og en aktuell lokal avklaring om opprydding på Kvamskogen, med egne saker løftet høyt og medieklipp som støtte.",
+  "rotation_seed": 20261229,
   "lead_story": {
     "id": "sno-i-romjulen-2026",
     "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra i dag, høy relevans for vær/føre og tydelig nyhetsverdi rett før nyttår.",
-    "angle": "Snøprognosen peker mot godt vinterføre inn i nyttårshelgen.",
-    "lede": "Snøprognosen antyder rundt en halv meter snø på Kvamskogen ved nyttår, med minusgrader og oppholdsvær etterpå.",
-    "priority_score": 5
+    "reason": "Fersk egen sak fra 28. desember og svært relevant for kvamskogen nå; prioriterer vær/føre høyest. Bør løftes som hovedsak før eldre klipp.",
+    "angle": "Snøprognose og nyttårsføre på Kvamskogen.",
+    "lede": "",
+    "priority_score": 95
   },
   "featured_stories": [
-    {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som passer godt sammen med hovedsaken og styrker vinter-/føredekningen.",
-      "angle": "Løypekjøring og tidlig vinterberedskap på fjellet.",
-      "lede": "Tråkkemaskinen er ute på Kvamskogen, med bilder fra førerhuset og kart over hvor det er kjørt.",
-      "priority_score": 5
-    },
     {
       "id": "",
       "title": "Ser ikkje problem med arbeid på sti",
       "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
       "source": "hf.no",
-      "reason": "Ferskt medieklipp som berører sti/tiltak på Kvamskogen og gir lokal aktualitet uten å være reklame.",
-      "angle": "Lokal sak om arbeid på sti og krav om opprydding.",
-      "lede": "Hordaland Folkeblad skriver om en sak der det ikke blir sett problemer med arbeid på sti på Kvamskogen.",
-      "priority_score": 5
+      "reason": "Ferskt eksternt klipp fra 26. desember om en aktuell lokal sak på Kvamskogen; gir breddenivå og nylig nyhetsverdi.",
+      "angle": "Kort lokal avklaring om arbeid på sti.",
+      "lede": "",
+      "priority_score": 82
+    },
+    {
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak om løyper/friluft; fortsatt relevant for vinterføre og passer godt sammen med hovedsaken.",
+      "angle": "Status på preparering og hvilke løyper som er kjørt.",
+      "lede": "",
+      "priority_score": 74
     },
     {
       "id": "",
-      "title": "Droppar krav om opprydding på Kvamskogen",
+      "title": "(+) Droppar krav om opprydding på Kvamskogen",
       "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
       "source": "hf.no",
-      "reason": "Ferskt medieklipp med lokal forankring og relevans for plan/forvaltning på Kvamskogen.",
-      "angle": "Myndighetene trekker tilbake krav om ytterligere opprydding.",
-      "lede": "Miljødirektoratet har trukket varselet om pålegg om ytterligere opprydding ved det tidligere skyte- og øvingsområdet.",
-      "priority_score": 5
+      "reason": "Aktuell og lokal nyhetsoppdatering med stor relevans for Kvamskogen, selv om den er litt eldre enn dagens ferskeste saker.",
+      "angle": "Miljødirektoratets varsel om opprydding er trukket tilbake.",
+      "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og friluftsområdet.",
+      "priority_score": 68
+    },
+    {
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som fortsatt er nyttig for leserne om løype-/førestatus, men noe eldre enn de ferskeste oppdateringene.",
+      "angle": "Førestatus i terrenget og på vei etter siste tromling.",
+      "lede": "",
+      "priority_score": 62
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjonen",
-      "title": "Vinterpågang i forsiden",
-      "text": "Bruk snøprognosen som hovedinngang, og vis at løypekjøringen allerede er i gang."
+      "label": "Trafikk",
+      "title": "Tunnel og vegsaker på radar",
+      "text": "Eldre trafikk-/tunnelsaker finnes i utvalget, men ingen av dem er ferske nok til å konkurrere med dagens snø- og føreprioritering."
     },
     {
-      "label": "Redaksjonen",
-      "title": "Lokal forvaltning",
-      "text": "To ferske HF-saker gir god støtte under vinterstoffet uten å dominere forsiden."
+      "label": "Eiendom",
+      "title": "Hytteklipp er utelatt",
+      "text": "De to BT-klippene om hyttekjøp er ikke valgt som hovedstoff, siden de er eiendomsrelaterte og ikke passer som forsidesaker her."
+    },
+    {
+      "label": "Vær/føre",
+      "title": "Snøprognosen er styrende",
+      "text": "Forsiden bør tydelig signalisere forventning om snø og nyttårsforhold på Kvamskogen."
     }
   ]
 }
