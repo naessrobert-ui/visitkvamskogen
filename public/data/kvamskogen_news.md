@@ -32,28 +32,58 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Ser ikkje problem med arbeid på sti
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
-- Publisert: 2026-12-26T10:54:05+00:00
-- Lenke: https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Droppar krav om opprydding på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg ...
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-29T09:00:18+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
+- Kort sammendrag/snippet: Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak. Som skiløper er det krevende å ferdes ...
 - Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
-### (+) Droppar krav om opprydding på Kvamskogen
+### – Roleg julehelg
 - Kilde: hf.no
-- Feed: Google News RSS
-- Publisert: 2026-12-25T10:11:00+00:00
-- Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
-- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
-- Kort sammendrag/snippet: Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-28T20:43:53+00:00
+- Lenke: https://www.hf.no/nyhende/roleg-julehelg/401786
+- Bilde: https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen . nyhende kvam kvam samnanger og tysnes politistasjonsdistrikt ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 
 ## Siste saker
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-29T09:00:18+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
+- Kort sammendrag/snippet: Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak. Som skiløper er det krevende å ferdes ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
+### Furedalen Alpin - Skianlegg og skiutleie i Kvam
+- Kilde: opendi.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-29T02:45:51+00:00
+- Lenke: https://www.opendi.no/kvam/21411.html
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Furedalen Alpin i Kvamskogen med telefonnummer +4756558949, adresse og interaktivt kart.
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for opendi.no
+
+### – Roleg julehelg
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-28T20:43:53+00:00
+- Lenke: https://www.hf.no/nyhende/roleg-julehelg/401786
+- Bilde: https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen . nyhende kvam kvam samnanger og tysnes politistasjonsdistrikt ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 ### Kan bli glatt ved Fv 49 Kvamskogen i Kvam
 - Kilde: politipuls.no
@@ -64,6 +94,16 @@
 - Kort sammendrag/snippet: Sted: Fv 49 Kvamskogen i Kvam. Grunnlag: Tallene er fra Vegvesenets målestasjon. Om opplysningene. Politipuls skriver om vegpunkter rundt null ...
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for politipuls.no; Temaord: veg
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-28T11:02:18+00:00
+- Lenke: https://www.tv2.no/vaer/norge/hordaland-fylke/kvamskogen/I3U0c3IybmRmNDQwcCQxMzU3MTQ5OTk=?date=2026-12-28&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skiheis, Kvam, Hordaland Fylke, Norge. Visning: Været nå. 28. desember. Sludd. 2°. Føles som −4 ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Ser ikkje problem med arbeid på sti
 - Kilde: hf.no
@@ -89,8 +129,8 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-12-21T20:28:44+00:00
-- Lenke: https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUw2Z3ZmbmIwc3FxNkhLTERfZGJoVEVnZ3FmYTMzTUZBUmpzQ29wUk5QbW1sclQ1LXRDRjZyZE5XSklPY3A0d25aQ1ZPWm1uVGhpbnRrLU84Vk8zQlZ4VTRobFp0d0hfUjFjNVRtZ2x6TnRZZnl3Q0d2UE5oVEZvbjZRR2tzSEducDdnbjR1MnVtYm93cEtWWA?oc=5
-- Bilde: Mangler bilde fra kilde
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
 - Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no

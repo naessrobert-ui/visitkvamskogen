@@ -1,5 +1,44 @@
 [
   {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true",
+    "source": "tv2.no",
+    "snippet": "Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak. Som skiløper er det krevende å ferdes ...",
+    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg",
+    "found_date": "2026-12-29",
+    "published_at": "2026-12-29T09:00:18+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
+  },
+  {
+    "title": "Furedalen Alpin - Skianlegg og skiutleie i Kvam",
+    "url": "https://www.opendi.no/kvam/21411.html",
+    "source": "opendi.no",
+    "snippet": "Furedalen Alpin i Kvamskogen med telefonnummer +4756558949, adresse og interaktivt kart.",
+    "image_url": "",
+    "found_date": "2026-12-29",
+    "published_at": "2026-12-29T02:45:51+00:00",
+    "source_group": "other",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 3,
+    "importance_reason": "Kildescore 3 for opendi.no"
+  },
+  {
+    "title": "– Roleg julehelg",
+    "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
+    "source": "hf.no",
+    "snippet": "Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen . nyhende kvam kvam samnanger og tysnes politistasjonsdistrikt ...",
+    "image_url": "https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "found_date": "2026-12-29",
+    "published_at": "2026-12-28T20:43:53+00:00",
+    "source_group": "core",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for hf.no"
+  },
+  {
     "title": "Kan bli glatt ved Fv 49 Kvamskogen i Kvam",
     "url": "https://politipuls.no/nyheter/kvam/trafikk/kan-bli-glatt-ved-fv-49-kvamskogen-i-kvam-sthrtvmq",
     "source": "politipuls.no",
@@ -11,6 +50,19 @@
     "feed_source": "Google Alerts RSS",
     "importance_score": 4,
     "importance_reason": "Kildescore 3 for politipuls.no; Temaord: veg"
+  },
+  {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/hordaland-fylke/kvamskogen/I3U0c3IybmRmNDQwcCQxMzU3MTQ5OTk=?date=2026-12-28&warning=true",
+    "source": "tv2.no",
+    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skiheis, Kvam, Hordaland Fylke, Norge. Visning: Været nå. 28. desember. Sludd. 2°. Føles som −4 ...",
+    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg",
+    "found_date": "2026-12-29",
+    "published_at": "2026-12-28T11:02:18+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
   },
   {
     "title": "Ser ikkje problem med arbeid på sti",
@@ -40,10 +92,10 @@
   },
   {
     "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUw2Z3ZmbmIwc3FxNkhLTERfZGJoVEVnZ3FmYTMzTUZBUmpzQ29wUk5QbW1sclQ1LXRDRjZyZE5XSklPY3A0d25aQ1ZPWm1uVGhpbnRrLU84Vk8zQlZ4VTRobFp0d0hfUjFjNVRtZ2x6TnRZZnl3Q0d2UE5oVEZvbjZRR2tzSEducDdnbjR1MnVtYm93cEtWWA?oc=5",
+    "url": "https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen",
     "source": "bt.no",
     "snippet": "Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende",
-    "image_url": "",
+    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
     "found_date": "2026-12-29",
     "published_at": "2026-12-21T20:28:44+00:00",
     "source_group": "core",

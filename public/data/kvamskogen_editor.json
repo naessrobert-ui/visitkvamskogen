@@ -2,75 +2,70 @@
   "generated_at": "2026-12-29T00:00:00Z",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer fersk snø-/føreutvikling og trafikk, med en miks av egne saker og medieklipp. Egen sak om snø til nyttår er valgt som hovedsak; fersk trafikkmelding og en lokal sak om sti/arbeid følger som støtte. Eldre, men fortsatt relevante saker om løypepreparering og opprydding på Kvamskogen er tatt med for bredde.",
+  "summary": "Fersk vær- og føremelding dominerer forsiden, med støttesaker om trafikk/glatt føre, rolige forhold i julehelga og løype-/stiutvikling. Egen redaksjonell snøsak løftes som supplement til den eksterne værvarslingen.",
   "rotation_seed": 20261229,
   "lead_story": {
-    "id": "sno-i-romjulen-2026",
-    "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra 28.12 som treffer toppprioriteten vær/føre og er mest relevant for leserne nå.",
-    "angle": "Snøprognose og nyttårsføre på Kvamskogen.",
-    "lede": "",
-    "priority_score": 5
+    "id": "",
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true",
+    "source": "tv2.no",
+    "reason": "Ferskest og mest relevant for brukerne akkurat nå; kombinerer føre, snø og skredfare, som er toppprioritet for Kvamskogen.",
+    "angle": "Vær og føre med tydelig fokus på nysnø, fokksnø og skredfare.",
+    "lede": "Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak.",
+    "priority_score": 95
   },
   "featured_stories": [
+    {
+      "id": "sno-i-romjulen-2026",
+      "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som er fersk og direkte relevant for helga og nyttårsferien; passer godt som lokal vinkling ved siden av værvarslet.",
+      "angle": "Lokal snøprognose og forventninger til nyttårshelga.",
+      "lede": "",
+      "priority_score": 90
+    },
     {
       "id": "",
       "title": "Kan bli glatt ved Fv 49 Kvamskogen i Kvam",
       "url": "https://politipuls.no/nyheter/kvam/trafikk/kan-bli-glatt-ved-fv-49-kvamskogen-i-kvam-sthrtvmq",
       "source": "politipuls.no",
-      "reason": "Fersk trafikkmelding fra 28.12 som er direkte relevant for føre og sikkerhet.",
-      "angle": "Glatt vegforhold på Fv 49.",
-      "lede": "Politipuls skriver at det kan bli glatt ved Fv 49 Kvamskogen i Kvam.",
-      "priority_score": 4
+      "reason": "Trafikk/føre er høyt prioritert og dette er ferskt nok til å være relevant som varsel om glatt veg.",
+      "angle": "Glatt vegforhold på Fv 49 knyttet til vær og føre.",
+      "lede": "",
+      "priority_score": 78
     },
     {
       "id": "",
-      "title": "Ser ikkje problem med arbeid på sti",
-      "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
+      "title": "– Roleg julehelg",
+      "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
       "source": "hf.no",
-      "reason": "Relevant lokal sak om sti/friluft, og nyere enn mange alternativer i utvalget.",
-      "angle": "Arbeid på sti og reaksjoner lokalt.",
+      "reason": "Gir en kort oppdatering om situasjonen på Kvamskogen i julehelga, og balanserer vær/føre med faktisk trafikkbilde.",
+      "angle": "Rolig julehelg, men med en politirapportert klage på kjøring.",
       "lede": "",
-      "priority_score": 5
+      "priority_score": 72
     },
     {
       "id": "loypeprepareringen-har-startet-2026",
       "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som løfter friluft/løyper, selv om den er eldre enn toppsakene.",
-      "angle": "Tidlig løypepreparering og status på maskinen.",
+      "reason": "Egen sak som fortsatt er relevant når snøen bygger seg opp; gir nyttig lokalinfo om løypestatus.",
+      "angle": "Løypearbeid og preparering i sesongstarten.",
       "lede": "",
-      "priority_score": 5
-    },
-    {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Supplerer snø- og føremeldingen og gir nyttig status for skiløpere.",
-      "angle": "Status for tromlede strekninger og lite snø i terrenget.",
-      "lede": "",
-      "priority_score": 5
+      "priority_score": 68
     }
   ],
   "quick_notes": [
     {
-      "label": "Redaksjon",
-      "title": "Blanding i toppen",
-      "text": "Bra miks av egenprodusert og eksterne klipp; holder Kvamskogen-relevans høy."
+      "label": "Plan og hytteutvikling",
+      "title": "Ser ikkje problem med arbeid på sti",
+      "text": "Kort notis om at det er ro omkring arbeid på sti på Kvamskogen."
     },
     {
-      "label": "Redaksjon",
-      "title": "Unngå eiendom",
-      "text": "Eiendoms-/hyttesalg er utelatt i tråd med føringen."
-    },
-    {
-      "label": "Redaksjon",
-      "title": "Vær og føre",
-      "text": "Snøprognose og glatt veg bør få tydelig plass i ingress/uttrekk."
+      "label": "Miljø / opprydding",
+      "title": "Droppar krav om opprydding på Kvamskogen",
+      "text": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og øvingsfeltet."
     }
   ]
 }
