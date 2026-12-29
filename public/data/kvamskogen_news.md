@@ -2,16 +2,6 @@
 
 ## Viktig nå
 
-### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-14T08:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
-
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -52,8 +42,28 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
+### (+) Droppar krav om opprydding på Kvamskogen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-12-25T10:11:00+00:00
+- Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
 
 ## Siste saker
+
+### Kan bli glatt ved Fv 49 Kvamskogen i Kvam
+- Kilde: politipuls.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-28T12:52:27+00:00
+- Lenke: https://politipuls.no/nyheter/kvam/trafikk/kan-bli-glatt-ved-fv-49-kvamskogen-i-kvam-sthrtvmq
+- Bilde: https://politipuls.no/images/news/story/st_hrtvmq.png?v=e-detalj-is-veg&clean=1
+- Kort sammendrag/snippet: Sted: Fv 49 Kvamskogen i Kvam. Grunnlag: Tallene er fra Vegvesenets målestasjon. Om opplysningene. Politipuls skriver om vegpunkter rundt null ...
+- Viktighetsscore: 4
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for politipuls.no; Temaord: veg
 
 ### Ser ikkje problem med arbeid på sti
 - Kilde: hf.no
@@ -79,21 +89,11 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-12-21T20:28:44+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Lenke: https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUw2Z3ZmbmIwc3FxNkhLTERfZGJoVEVnZ3FmYTMzTUZBUmpzQ29wUk5QbW1sclQ1LXRDRjZyZE5XSklPY3A0d25aQ1ZPWm1uVGhpbnRrLU84Vk8zQlZ4VTRobFp0d0hfUjFjNVRtZ2x6TnRZZnl3Q0d2UE5oVEZvbjZRR2tzSEducDdnbjR1MnVtYm93cEtWWA?oc=5
+- Bilde: Mangler bilde fra kilde
 - Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
-
-### Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-14T08:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1v7PGJ/norheimsund-se-hva-ny-hytteeier-maatte-legge-paa-bordet-for-57-kvadratmeter
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Norheimsund: Se hva ny hytteeier måtte legge på bordet for 57 kvadratmeter Bergens Tidende
-- Viktighetsscore: 6
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Dette ble prisen for den lille hytta i Norheimsund
 - Kilde: bt.no
