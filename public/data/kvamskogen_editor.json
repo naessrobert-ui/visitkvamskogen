@@ -1,48 +1,28 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-30T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden bør toppes med fersk egen sak om snø og løypekjøring, supplert av relevante medieklipp om vær, trafikk og løypesaker. Eiendomsannonsen er utelatt.",
+  "summary": "Forsiden prioriterer fersk snø- og løypeoppdatering som hovedsak, med et lokalt medieklipp om politiets meldinger fra Kvamskogen og en eldre, men relevant sak om opprydding/tiltak på Kvamskogen som støttesaker. Rene medlems-/infosider fra Kvamskogen Vel er ikke brukt som nyhetssaker.",
   "rotation_seed": 20261230,
   "lead_story": {
     "id": "loyper-og-nysno-til-nyttaar-2026",
     "title": "Løypene kjøres, og mer snø er på vei!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak samme dag, og den treffer prioriterte temaer om føre og løyper. Den er den mest relevante hovedsaken for publikum akkurat nå.",
-    "angle": "Snøforholdene og løypekjøringen inn mot nyttårshelgen.",
-    "lede": "Det ligger rundt 20 cm snø ved riksveien og langt mer i høyden.",
+    "reason": "Fersk egen sak samme dag, treffer vær/føre og løyper/friluft, og er mest relevant for forsiden nå.",
+    "angle": "Snø og løypekjøring inn mot nyttårshelgen.",
+    "lede": "",
     "priority_score": 5
   },
   "featured_stories": [
     {
       "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true",
-      "source": "tv2.no",
-      "reason": "Ferskt værklipp som underbygger hovedsaken og er relevant for føre og sikker ferdsel.",
-      "angle": "Varsel om nysnø og skredfare i området.",
-      "lede": "Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak.",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "– Roleg julehelg",
+      "title": "Politiet: – Slagsmål, klage på køyring og helseoppdrag",
       "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
       "source": "hf.no",
-      "reason": "Relevant trafikk- og ordensnotis fra Kvamskogen i romjulen, nyttig som kort oppfølging på situasjonen i området.",
-      "angle": "Trafikk og stemning i julehelgen.",
+      "reason": "Ferskt lokalt medieklipp og relevant for trafikk/kjøring på Kvamskogen.",
+      "angle": "Lokale politimeldinger med direkte relevans for området.",
       "lede": "Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen.",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Meiner arbeid på sti er uproblematisk",
-      "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
-      "source": "hf.no",
-      "reason": "Støtter opp under prioriteringen om løyper/friluft og plan/areal, men er noe eldre enn de ferskeste sakene.",
-      "angle": "Sti- og friluftssak med lokal interesse.",
-      "lede": "Droppar krav om opprydding på Kvamskogen.",
       "priority_score": 5
     },
     {
@@ -50,27 +30,37 @@
       "title": "Droppar krav om opprydding på Kvamskogen",
       "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
       "source": "hf.no",
-      "reason": "Gir bakgrunn om plan/tiltak på Kvamskogen og er fersk nok til å kunne brukes som støtteartikkel.",
-      "angle": "Myndighetsvedtak og konsekvenser for området.",
+      "reason": "Relevans for plan, miljø og hytteutvikling; litt eldre enn en uke, men fortsatt aktuell fordi det gjelder et større lokalt sakskompleks.",
+      "angle": "Miljø- og forvaltningssak med betydning for området.",
       "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
+      "priority_score": 5
+    },
+    {
+      "id": "hvitt-men-for-lite-sno-desember-2026",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Egen sak som kompletterer hovedsaken med bakgrunn om løypeforholdene.",
+      "angle": "Status for løypene i lavlandet og terrenget.",
+      "lede": "",
       "priority_score": 5
     }
   ],
   "quick_notes": [
     {
-      "label": "Ikke valgt",
-      "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
-      "text": "Eiendomsannonse/salgsoppgave-lignende innhold skal ikke brukes på forsiden."
+      "label": "Internt",
+      "title": "Unngå medlems- og infosider som nyhetsstoff",
+      "text": "Sider som Vedtekter, Medlemsfordeler, Bli Medlem, Nyheter og Visit Kvamskogen er ikke nyhetssaker og bør ikke brukes som forsidesaker."
     },
     {
-      "label": "Bakgrunn",
-      "title": "Vedtekter",
-      "text": "Kan brukes som intern bakgrunn om Kvamskogen Vel, men er ikke forsideverdig i denne runden."
+      "label": "Internt",
+      "title": "Hytte-/eiendomssak ikke valgt",
+      "text": "BT-saken om hyttesalg er droppet fordi eiendomsannonser og salgsoppgaver ikke skal løftes på forsiden."
     },
     {
-      "label": "Bakgrunn",
-      "title": "Vinterløyper",
-      "text": "Kan vurderes som støtte ved behov, men er svakere enn vær-, føre- og trafikkstoffet i dag."
+      "label": "Internt",
+      "title": "Vurdering av ferskhet",
+      "text": "Ingen sak eldre enn 7 dager ble brukt som hovedsak; hovedsaken er publisert i dag."
     }
   ]
 }

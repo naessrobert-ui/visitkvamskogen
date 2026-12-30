@@ -12,13 +12,23 @@
 - Viktighetsscore: 7
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: høring, Kvamskogen Vel, utbygging, natur
 
+### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2026-11-22T08:00:00+00:00
+- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zbmw1a01yc0owUUNrNV91eHZkSlktcl8welN1TEZyR2I5OGRHLVl1S0w3Nk1FYjk0RFRncWFFZWRIV0w5SGhwUVhQRVQ5aWpUbEVmcGZJZGE3ekNBM21ySWlnR1Z5Z2tFOFY1djh3?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Glatt på Kvamskogen – to biler har sklidd av veien Bergens Tidende
+- Lenke: https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen
+- Bilde: https://akamai.vgc.no/v2/images/26cf7c61-210c-3968-b53a-c489d6a5efa0?fit=crop&h=675&upscale=true&w=1200&s=260d12fd4f5f6249c8b4448d425b0a2d20daccc5
+- Kort sammendrag/snippet: Politiet med klar oppfordring.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
 
@@ -26,9 +36,9 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGh3NXRROFhIYm00aXREWmNYalJWSnE2bGRUWndybndETkVlbDlxb3V1T2FGRklpanVESXpCa1RVZWFfM3l6NzB3eW5yZjRxQm9zUTZENl81SmN0aElDQy16aEl5Yy1GZ0xXclJWVC1CTy1LZGt0aVFDekxvQl9HeGUzQS1ha1N4TFc4RjFWeEx3NXhZZ002aXYxM1dKeHdFaHpv?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger Bergens Tidende
+- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
+- Bilde: https://akamai.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&h=675&upscale=true&w=1200&s=8c673c33ccf6b093801d7c28e19a3e2ccf41098c
+- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
@@ -39,16 +49,6 @@
 - Lenke: https://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Rabatt%20p%C3%A5%20medlemskontingent&ID=65125&af=1&
 - Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/516764/12640774/Rabatt_p%ef%bf%bd_medlemskap.png?autorotate=true&width=600
 - Kort sammendrag/snippet: Publisert av Karoline Oen den 16.11.26. Kvamskogen Vel tilbyr nå rabatt på medlemskap ut året for nye medlemmer! Pengene går direkte til bidrag til ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
-
-### Lavlandsløypen
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:01+00:00
-- Lenke: https://www.kvamskogen-vel.no/lavlandsloypen
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Kontakt; Om Oss. Om Kvamskogen Vel · Vedtekter · Styret · Nyheter · Mål og fokusområder · Visit Kvamskogen . Lavlandsløypen. © Kvamskogen Vel | Løsning ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
 
@@ -155,29 +155,9 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T09:00:18+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-29&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
-- Kort sammendrag/snippet: Mye nysnø de siste to dager gjør at tørre flakskred kan løsne av seg selv der vinden har dannet fokksnøflak. Som skiløper er det krevende å ferdes ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Furedalen Alpin - Skianlegg og skiutleie i Kvam
-- Kilde: opendi.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T02:45:51+00:00
-- Lenke: https://www.opendi.no/kvam/21411.html
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Furedalen Alpin i Kvamskogen med telefonnummer +4756558949, adresse og interaktivt kart.
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for opendi.no
-
-### – Roleg julehelg
+### Politiet: – Slagsmål, klage på køyring og helseoppdrag
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-28T20:43:53+00:00
 - Lenke: https://www.hf.no/nyhende/roleg-julehelg/401786
 - Bilde: https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
@@ -185,19 +165,9 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-28T11:02:18+00:00
-- Lenke: https://www.tv2.no/vaer/norge/hordaland-fylke/kvamskogen/I3U0c3IybmRmNDQwcCQxMzU3MTQ5OTk=?date=2026-12-28&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/snow.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skiheis, Kvam, Hordaland Fylke, Norge. Visning: Været nå. 28. desember. Sludd. 2°. Føles som −4 ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
-
-### Meiner arbeid på sti er uproblematisk
+### Ser ikkje problem med arbeid på sti
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-26T10:54:05+00:00
 - Lenke: https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
@@ -207,7 +177,7 @@
 
 ### Droppar krav om opprydding på Kvamskogen
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad forside
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-25T10:11:00+00:00
 - Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
@@ -219,8 +189,8 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-12-21T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUw2Z3ZmbmIwc3FxNkhLTERfZGJoVEVnZ3FmYTMzTUZBUmpzQ29wUk5QbW1sclQ1LXRDRjZyZE5XSklPY3A0d25aQ1ZPWm1uVGhpbnRrLU84Vk8zQlZ4VTRobFp0d0hfUjFjNVRtZ2x6TnRZZnl3Q0d2UE5oVEZvbjZRR2tzSEducDdnbjR1MnVtYm93cEtWWA?oc=5
-- Bilde: Mangler bilde fra kilde
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
 - Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
@@ -229,8 +199,8 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-12-10T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMingFBVV95cUxNdTM1N29GT1pmTUFYRVo0V19QTUJSanZxS3JWSkRyRXczQk9mMEFaVEF4MFpGbHVwcHl6dlhUd09zVWNKUmJpQUxFclIyRXU3M1ZSNGM5WUxKNHR6eWhiV1lGYnU2MHlPZzlvaVBFajFhSjlRT25yWVVpT001RVZaS1Zrc09uS0xUQVBEa1lYVTZPMzliOVZXaHVJWEcxdw?oc=5
-- Bilde: Mangler bilde fra kilde
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/1vBEPl/dette-ble-prisen-for-den-lille-hytta-i-norheimsund
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
 - Kort sammendrag/snippet: Dette ble prisen for den lille hytta i Norheimsund Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
@@ -239,9 +209,9 @@
 - Kilde: ba.no
 - Feed: Google News RSS
 - Publisert: 2026-12-05T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMikgFBVV95cUxNbG8wY2tlcEIwQXktYmNsWFVGNU5PSWlRWXdMNHUzaE1FdC0xV2xHc2huWXFMcGF2TFVMUXA1NUpTQmpXUmJJcmZJQl9ULUppbXkxTjE3OWttSTh1RjZzUk1fS1lnUThkUGFsc1pPellfb0xubG5JeDRFS0F3aW94c3RyZzJoMkFvMGNVUkphbGZLdw?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Kvamskogen, Furudalen | I dag skulle skisenteret åpne: – Været var ikke på vår side Bergensavisen
+- Lenke: https://www.ba.no/i-dag-skulle-skisenteret-apne-varet-var-ikke-pa-var-side/s/80-8-143104
+- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1796483231000/bergen/2026/12/5/15/IMG_0714.jpg?chk=7E97ED
+- Kort sammendrag/snippet: Det ble ingen skiåpning i Eikedalen denne lørdagen. Været var for surt og bløtt, men allerede til uken kan snøen lave ned.
 - Viktighetsscore: 4
 - Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
 
@@ -249,19 +219,19 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-11-22T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTFBEY0poSWMtYlNjMzBLQVd3dGJ2RVZ1aUlkX3otU2x0eFA4dEFzVHQyMktBVlBxc1ZXc3FfdWo0OEw5TkNGZHAtdjVETG9MLXEtVjVLVkZZVkdsY2JGUndRNC05dTNtZ1BpdzNOR1RB?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen Hordaland Folkeblad
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+- Lenke: https://www.hf.no/nyhende/tiltala-for-a-ha-koyrt-i-rus/393306
+- Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
+- Kort sammendrag/snippet: Ein mann frå Kvam er tiltala for brot på vegtrafikklova og legemiddellova. Det går fram av ei tiltal ...
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
 
 ### Glatt på Kvamskogen – to biler har sklidd av veien
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zbmw1a01yc0owUUNrNV91eHZkSlktcl8welN1TEZyR2I5OGRHLVl1S0w3Nk1FYjk0RFRncWFFZWRIV0w5SGhwUVhQRVQ5aWpUbEVmcGZJZGE3ekNBM21ySWlnR1Z5Z2tFOFY1djh3?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Glatt på Kvamskogen – to biler har sklidd av veien Bergens Tidende
+- Lenke: https://www.bt.no/trafikk/i/Lo08zp/trafikkulykke-i-kvamskogen
+- Bilde: https://akamai.vgc.no/v2/images/26cf7c61-210c-3968-b53a-c489d6a5efa0?fit=crop&h=675&upscale=true&w=1200&s=260d12fd4f5f6249c8b4448d425b0a2d20daccc5
+- Kort sammendrag/snippet: Politiet med klar oppfordring.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: vei
 
@@ -269,29 +239,39 @@
 - Kilde: ba.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUpscEVIVF9LbDBqel9LcFdBRVl5MmY4ZDVVSkl5cDBGNFhzMkZSYjU4OUxjRmtMRlF3bDE0NVNZbFhBS19iUDZnNTFKVGZBWm53b0NqN1ZRRkdNa2hTQmV1ZG1RX3ZmaXMyelVKdkFaMFVYSVNfVEl4dUJqUE93RWNTYVFMeE5hUTh3bE1ZYVRUQQ?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Nyheter, Kvamskogen | Politiet med klar oppfordring etter to ulykker på rappen Bergensavisen
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no
+- Lenke: https://www.ba.no/politiet-med-klar-oppfordring-etter-to-ulykker-pa-rappen/s/80-8-107619
+- Bilde: https://g.acdn.no/obscura/API/dynamic/r1/cue/tr_2000_2000_s_f/1794428124000/bergen/2026/11/11/20/1229056_1+%281%29.jpg?chk=019520
+- Kort sammendrag/snippet: Statens vegvesen sier de har fått ufattelige mange meldinger.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 4 for ba.no; Temaord: veg
 
 ### Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-11-11T08:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGh3NXRROFhIYm00aXREWmNYalJWSnE2bGRUWndybndETkVlbDlxb3V1T2FGRklpanVESXpCa1RVZWFfM3l6NzB3eW5yZjRxQm9zUTZENl81SmN0aElDQy16aEl5Yy1GZ0xXclJWVC1CTy1LZGt0aVFDekxvQl9HeGUzQS1ha1N4TFc4RjFWeEx3NXhZZ002aXYxM1dKeHdFaHpv?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Fossenbrattetunnelen skal rustes opp: –⁠ Blir flere nattestengninger Bergens Tidende
+- Lenke: https://www.bt.no/hendelser/i/4EdaeR/fossenbrattetunnelen-skal-rustes-opp-blir-flere-nattestengninger
+- Bilde: https://akamai.vgc.no/v2/images/3884b463-b2e9-3935-938a-fe68068a2ad1?fit=crop&h=675&upscale=true&w=1200&s=8c673c33ccf6b093801d7c28e19a3e2ccf41098c
+- Kort sammendrag/snippet: Arbeidet med tunnelen starter i november. I desember blir det flere nattestengninger.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
+
+### Nå er framtiden usikker
+- Kilde: studvest.no
+- Feed: Google News RSS
+- Publisert: 2026-10-24T07:00:00+00:00
+- Lenke: https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918
+- Bilde: https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
+- Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
 
 ### Brann i campingvogn på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-10-12T07:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQXFtWGlMT0Q5Szc1TGZkNGJ0My1DUFd1YWNMMnY0c2ZGZzF3WHlxRmV1MGNGNU1aNG1xMUlhdEhLYUFBSEVaeHp5U1lfS1NScWduTzg1WUpTa2Fic0JpSGtSNDA4bl9BTmxqQktveVZ4VGlV?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Brann i campingvogn på Kvamskogen Hordaland Folkeblad
+- Lenke: https://www.hf.no/nyhende/brann-i-campingvogn-pa-kvamskogen/391419
+- Bilde: https://image.hf.no/391491.jpg?imageId=391491&x=0&y=0&cropw=99.54&croph=100&panox=0&panoy=0&panow=99.54&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Brannvesenet rykte sundag kveld ut til brann i ei campingvogn med spikartelt på Fureberghovden campi ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
@@ -299,8 +279,8 @@
 - Kilde: bt.no
 - Feed: Google News RSS
 - Publisert: 2026-10-11T07:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMiekFVX3lxTE5POWZucDFPN2ozQnlTamRBc3JKRVVuWDNabTRDOXhHaVdMMHpPdmNQV3JkQmJ3aEdUdVBiX3R5ckVCMzBKajNhalFvenZ3R0h5SGNJR1laeEtkZFVJVGhjMjhWblJqeVRRWUFPb3hEWXB3Vi1Sa1VFZ2pn?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Brann i campingvogn og spikertelt Bergens Tidende
+- Lenke: https://www.bt.no/hendelser/i/Krjbv5/brann-i-campingvogn-og-spikertelt
+- Bilde: https://akamai.vgc.no/v2/images/476a86e0-dfe5-38e7-8231-f551435982ab?fit=crop&h=675&upscale=true&w=1200&s=d426e6dafcd139386802d0810c3b376e996029ea
+- Kort sammendrag/snippet: Kvamskogen: Brann i campingvogn og spikertelt
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
