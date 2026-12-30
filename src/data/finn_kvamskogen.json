@@ -1,5 +1,5 @@
 {
-  "oppdatert": "2026-12-30T14:00:16Z",
+  "oppdatert": "2026-12-30T23:29:31Z",
   "annonser": [
     {
       "finnkode": "483429459",
@@ -696,22 +696,6 @@
       "updated_at": "2026-04-06T16:23:00Z"
     },
     {
-      "finnkode": "321539585",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 6649,
-      "price_text": "Fra 6649 kr pr. natt",
-      "size": null,
-      "lat": 60.375156,
-      "lon": 5.9759154,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/321539585/novasol/61797774/2023_09_22T20_19_33Z_core_6a5_6a5c0c56_6f23_44de_91fe_daad134e9171_6a5c0c56_6f23_44de_91fe_daad134e9171_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=321539585",
-      "description": "5 soverom • 10 sengeplasser",
-      "updated_at": "2026-12-12T03:33:00Z"
-    },
-    {
       "finnkode": "300250731",
       "source": "finn",
       "type": "hytteleie",
@@ -728,20 +712,20 @@
       "updated_at": "2026-10-26T06:54:00Z"
     },
     {
-      "finnkode": "300216983",
+      "finnkode": "300372584",
       "source": "finn",
       "type": "hytteleie",
-      "title": "Feriehjem - Tysse",
-      "address": "Norge, Tysse",
-      "price": 745,
-      "price_text": "Fra 745 kr pr. natt",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1928,
+      "price_text": "Fra 1928 kr pr. natt",
       "size": null,
-      "lat": 60.39636,
-      "lon": 5.91483,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300216983/novasol/617668/2023_04_22T14_05_14Z_core_019_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300216983",
-      "description": "8 soverom • 21 sengeplasser",
-      "updated_at": "2026-10-26T06:48:00Z"
+      "lat": 60.36573,
+      "lon": 5.9759974,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300372584/novasol/61769895/2023_04_22T14_05_05Z_core_d01_d0157fdf_6a41_418c_97e6_6b2631e936b0_d0157fdf_6a41_418c_97e6_6b2631e936b0_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300372584",
+      "description": "5 soverom • 10 sengeplasser",
+      "updated_at": "2026-12-12T03:20:00Z"
     },
     {
       "finnkode": "300238173",
@@ -758,6 +742,38 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300238173",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-10-26T06:52:00Z"
+    },
+    {
+      "finnkode": "321539585",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 6649,
+      "price_text": "Fra 6649 kr pr. natt",
+      "size": null,
+      "lat": 60.375156,
+      "lon": 5.9759154,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/321539585/novasol/61797774/2023_09_22T20_19_33Z_core_6a5_6a5c0c56_6f23_44de_91fe_daad134e9171_6a5c0c56_6f23_44de_91fe_daad134e9171_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=321539585",
+      "description": "5 soverom • 10 sengeplasser",
+      "updated_at": "2026-12-12T03:33:00Z"
+    },
+    {
+      "finnkode": "300459943",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Strandebarm",
+      "address": "Norge, Strandebarm",
+      "price": 1440,
+      "price_text": "Fra 1440 kr pr. natt",
+      "size": null,
+      "lat": 60.2977,
+      "lon": 6.0312977,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300459943/novasol/61785393/2023_07_28T19_43_59Z_core_24e_24ef8f07_dcfa_487d_9cda_46ae4591b934_24ef8f07_dcfa_487d_9cda_46ae4591b934_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300459943",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-12-12T03:28:00Z"
     },
     {
       "finnkode": "363090025",
@@ -792,54 +808,6 @@
       "updated_at": "2026-12-12T03:43:00Z"
     },
     {
-      "finnkode": "300463977",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1330,
-      "price_text": "Fra 1330 kr pr. natt",
-      "size": null,
-      "lat": 60.36641,
-      "lon": 5.975953,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300463977/novasol/61785697/2023_04_22T08_04_06Z_core_34d_34d55dfc_0065_4637_8221_921570d4de15_34d55dfc_0065_4637_8221_921570d4de15_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300463977",
-      "description": "5 soverom • 10 sengeplasser",
-      "updated_at": "2026-12-12T03:27:00Z"
-    },
-    {
-      "finnkode": "300459943",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Strandebarm",
-      "address": "Norge, Strandebarm",
-      "price": 1440,
-      "price_text": "Fra 1440 kr pr. natt",
-      "size": null,
-      "lat": 60.2977,
-      "lon": 6.0312977,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300459943/novasol/61785393/2023_07_28T19_43_59Z_core_24e_24ef8f07_dcfa_487d_9cda_46ae4591b934_24ef8f07_dcfa_487d_9cda_46ae4591b934_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300459943",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-12-12T03:28:00Z"
-    },
-    {
-      "finnkode": "300372584",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1928,
-      "price_text": "Fra 1928 kr pr. natt",
-      "size": null,
-      "lat": 60.36573,
-      "lon": 5.9759974,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300372584/novasol/61769895/2023_04_22T14_05_05Z_core_d01_d0157fdf_6a41_418c_97e6_6b2631e936b0_d0157fdf_6a41_418c_97e6_6b2631e936b0_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300372584",
-      "description": "5 soverom • 10 sengeplasser",
-      "updated_at": "2026-12-12T03:20:00Z"
-    },
-    {
       "finnkode": "300289592",
       "source": "finn",
       "type": "hytteleie",
@@ -854,6 +822,38 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300289592",
       "description": "4 soverom • 8 sengeplasser",
       "updated_at": "2026-09-21T03:44:00Z"
+    },
+    {
+      "finnkode": "300216983",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Tysse",
+      "address": "Norge, Tysse",
+      "price": 745,
+      "price_text": "Fra 745 kr pr. natt",
+      "size": null,
+      "lat": 60.39636,
+      "lon": 5.91483,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300216983/novasol/617668/2023_04_22T14_05_14Z_core_019_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_0194d28c_0d56_4d16_9ba3_bf3c5fc1e4d4_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300216983",
+      "description": "8 soverom • 21 sengeplasser",
+      "updated_at": "2026-10-26T06:48:00Z"
+    },
+    {
+      "finnkode": "300463977",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1330,
+      "price_text": "Fra 1330 kr pr. natt",
+      "size": null,
+      "lat": 60.36641,
+      "lon": 5.975953,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300463977/novasol/61785697/2023_04_22T08_04_06Z_core_34d_34d55dfc_0065_4637_8221_921570d4de15_34d55dfc_0065_4637_8221_921570d4de15_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300463977",
+      "description": "5 soverom • 10 sengeplasser",
+      "updated_at": "2026-12-12T03:27:00Z"
     },
     {
       "finnkode": "290778516",
@@ -1446,6 +1446,34 @@
       "url": "https://www.finn.no/recommerce/forsale/item/317155979"
     },
     {
+      "finnkode": "483564404",
+      "source": "finn",
+      "type": "torget",
+      "title": "Atomic Sweet Stuff Rosa alpinski med binding 80 cm",
+      "address": "",
+      "price": 699,
+      "price_text": "699 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/480w/item/483564404/4e67fc7f-047a-4f75-90b6-915c81f6d04d",
+      "url": "https://www.finn.no/recommerce/forsale/item/483564404"
+    },
+    {
+      "finnkode": "483564618",
+      "source": "finn",
+      "type": "torget",
+      "title": "Madshus langrennski med bindinger og staver.",
+      "address": "",
+      "price": 350,
+      "price_text": "350 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/480w/item/483564618/bea4883f-b643-496b-a2ca-8dfe57552e1b",
+      "url": "https://www.finn.no/recommerce/forsale/item/483564618"
+    },
+    {
       "finnkode": "458012672",
       "source": "finn",
       "type": "torget",
@@ -1458,6 +1486,48 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/480w/item/458012672/2d760191-ca71-4568-b4be-739efdb6cc58",
       "url": "https://www.finn.no/recommerce/forsale/item/458012672"
+    },
+    {
+      "finnkode": "483565198",
+      "source": "finn",
+      "type": "torget",
+      "title": "Madshus ButterFly langrennsski 190 cm med bindinger",
+      "address": "",
+      "price": 400,
+      "price_text": "400 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483565198/23fd17be-d702-4d6e-836c-a586c1d0fc2c",
+      "url": "https://www.finn.no/recommerce/forsale/item/483565198"
+    },
+    {
+      "finnkode": "483564273",
+      "source": "finn",
+      "type": "torget",
+      "title": "Elan RC 100 Pro alpinski 100 cm med bindinger",
+      "address": "",
+      "price": 799,
+      "price_text": "799 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483564273/942531c8-5586-4d04-ae77-8231502b8ed5",
+      "url": "https://www.finn.no/recommerce/forsale/item/483564273"
+    },
+    {
+      "finnkode": "483564058",
+      "source": "finn",
+      "type": "torget",
+      "title": "Rossignol barneski 80 cm med støvler og staver",
+      "address": "",
+      "price": 899,
+      "price_text": "899 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483564058/16788fd5-7c55-46a1-8688-d83573aa646a",
+      "url": "https://www.finn.no/recommerce/forsale/item/483564058"
     },
     {
       "finnkode": "461440789",
@@ -1474,6 +1544,20 @@
       "url": "https://www.finn.no/recommerce/forsale/item/461440789"
     },
     {
+      "finnkode": "483566130",
+      "source": "finn",
+      "type": "torget",
+      "title": "BULA V 51 SB alpinhjelm 56 Small, olivengrønn",
+      "address": "",
+      "price": 350,
+      "price_text": "350 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483566130/eb16d145-4531-49ae-8ff2-307dd2377b71",
+      "url": "https://www.finn.no/recommerce/forsale/item/483566130"
+    },
+    {
       "finnkode": "481435332",
       "source": "finn",
       "type": "torget",
@@ -1486,20 +1570,6 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/481435332/3e3b1779-0c78-402f-a102-52823fb94195",
       "url": "https://www.finn.no/recommerce/forsale/item/481435332"
-    },
-    {
-      "finnkode": "483533390",
-      "source": "finn",
-      "type": "torget",
-      "title": "Malm Kommode med 6 skuffer, eikefarget",
-      "address": "",
-      "price": null,
-      "price_text": "Gis bort",
-      "size": null,
-      "lat": null,
-      "lon": null,
-      "image": "https://images.finncdn.no/dynamic/default/item/483533390/1d5edb80-b145-4d61-a1e5-c4b60ec95341",
-      "url": "https://www.finn.no/recommerce/forsale/item/483533390"
     },
     {
       "finnkode": "478656725",
@@ -1696,6 +1766,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/2021/7/vertical-0/30/9/871/404/89_1423224310.jpg",
       "url": "https://www.finn.no/recommerce/forsale/item/87140489"
+    },
+    {
+      "finnkode": "448304117",
+      "source": "finn",
+      "type": "torget",
+      "title": "Honda HSS 970 AEDT 2025",
+      "address": "",
+      "price": 62000,
+      "price_text": "62 000 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/448304117/9bd6b5dc-9dea-4e38-a93f-9698465dce19",
+      "url": "https://www.finn.no/recommerce/forsale/item/448304117"
     },
     {
       "finnkode": "398629196",
