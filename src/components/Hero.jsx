@@ -29,8 +29,8 @@ const HEADLINES = {
   autumn: { eyebrow: 'Høst på Kvamskogen', title: 'Klar luft og rolig\nvann i Kjelen.', lede: 'Mose, lyng og de første rim­morgenene. Sopp i skogen, og kvelder som blir mørke nok til å se stjerner.' },
 };
 
-export const SNOW_STORY_ID = 'sno-i-romjulen-2026';
-const SNOW_TAKEOVER_UNTIL = new Date('2027-01-01T00:00:00+01:00');
+export const SNOW_STORY_ID = 'loyper-og-nysno-til-nyttaar-2026';
+const SNOW_TAKEOVER_UNTIL = new Date('2027-01-04T00:00:00+01:00');
 export const snowTakeoverActive = (now = new Date()) => now < SNOW_TAKEOVER_UNTIL;
 const SNOW_STORY = EGNE_SAKER.find(story => story.id === SNOW_STORY_ID);
 
@@ -44,9 +44,9 @@ const Hero = ({ season, weather }) => {
   const snow = snowTakeoverActive(now);
   const src = snow ? { webp: SNOW_STORY.image } : heroSources(pick);
   const headline = snow ? {
-    eyebrow: 'Værutsikter · 28. desember · arkivfoto',
+    eyebrow: 'Løyper og føre · 30. desember · arkivfoto',
     title: SNOW_STORY.title,
-    lede: 'Snøprognosen antyder rundt en halv meter snø på Kvamskogen ved nyttår. Høyere opp kan det bli mer. Temperaturen rundt null gir fortsatt usikkerhet.',
+    lede: SNOW_STORY.lede,
   } : h;
   const lines = headline.title.split('\n');
   return (
@@ -70,7 +70,7 @@ const Hero = ({ season, weather }) => {
         <div className="hero-actions">
           {snow ? (
             <>
-              <Link className="btn btn-primary" to={`/aktuelt/sak/${SNOW_STORY_ID}`}>Les snøsaken</Link>
+              <Link className="btn btn-primary" to={`/aktuelt/sak/${SNOW_STORY_ID}`}>Les løypesaken</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
               <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>
