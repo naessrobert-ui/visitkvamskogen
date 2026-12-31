@@ -1,5 +1,31 @@
 [
   {
+    "title": "Kan få reglar for reklameskilt",
+    "url": "https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104",
+    "source": "hf.no",
+    "snippet": "Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.",
+    "image_url": "https://image.hf.no/402109.jpg?imageId=402109&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "found_date": "2026-12-31",
+    "published_at": "2026-12-31T15:00:56+00:00",
+    "source_group": "core",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 6,
+    "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
+  },
+  {
+    "title": "Værvarsel for Kvamskogen",
+    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true",
+    "source": "tv2.no",
+    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.",
+    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg",
+    "found_date": "2026-12-31",
+    "published_at": "2026-12-31T08:55:10+00:00",
+    "source_group": "bonus",
+    "feed_source": "Google Alerts RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for tv2.no"
+  },
+  {
     "title": "Politiet: – Slagsmål, klage på køyring og helseoppdrag",
     "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
     "source": "hf.no",
@@ -13,7 +39,7 @@
     "importance_reason": "Kildescore 5 for hf.no"
   },
   {
-    "title": "Ser ikkje problem med arbeid på sti",
+    "title": "Meiner arbeid på sti er uproblematisk",
     "url": "https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039",
     "source": "hf.no",
     "snippet": "Droppar krav om opprydding på Kvamskogen . © Copyright Hordaland Folkeblad. Alt innhald er opphavsrettsleg verna. Hordaland Folkeblad rettar seg ...",
@@ -21,7 +47,7 @@
     "found_date": "2026-12-31",
     "published_at": "2026-12-26T10:54:05+00:00",
     "source_group": "core",
-    "feed_source": "Hordaland Folkeblad nyhende",
+    "feed_source": "Hordaland Folkeblad forside",
     "importance_score": 5,
     "importance_reason": "Kildescore 5 for hf.no"
   },
@@ -46,6 +72,19 @@
     "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
     "found_date": "2026-12-31",
     "published_at": "2026-12-21T08:00:00+00:00",
+    "source_group": "core",
+    "feed_source": "Google News RSS",
+    "importance_score": 5,
+    "importance_reason": "Kildescore 5 for bt.no"
+  },
+  {
+    "title": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.",
+    "url": "https://www.bt.no/husoghjem/hyttesalg/i/Br3lrg/hytta-i-norheimsund-er-57-kvadratmeter-naa-er-den-solgt-for-200-000-kroner",
+    "source": "bt.no",
+    "snippet": "Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen. Bergens Tidende",
+    "image_url": "https://cdn.bt.no/bt/BT-share.jpeg",
+    "found_date": "2026-12-31",
+    "published_at": "2026-12-14T08:00:00+00:00",
     "source_group": "core",
     "feed_source": "Google News RSS",
     "importance_score": 5,
@@ -144,10 +183,10 @@
   },
   {
     "title": "Brann i campingvogn på Kvamskogen",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQXFtWGlMT0Q5Szc1TGZkNGJ0My1DUFd1YWNMMnY0c2ZGZzF3WHlxRmV1MGNGNU1aNG1xMUlhdEhLYUFBSEVaeHp5U1lfS1NScWduTzg1WUpTa2Fic0JpSGtSNDA4bl9BTmxqQktveVZ4VGlV?oc=5",
+    "url": "https://www.hf.no/nyhende/brann-i-campingvogn-pa-kvamskogen/391419",
     "source": "hf.no",
-    "snippet": "Brann i campingvogn på Kvamskogen Hordaland Folkeblad",
-    "image_url": "",
+    "snippet": "Brannvesenet rykte sundag kveld ut til brann i ei campingvogn med spikartelt på Fureberghovden campi ...",
+    "image_url": "https://image.hf.no/391491.jpg?imageId=391491&x=0&y=0&cropw=99.54&croph=100&panox=0&panoy=0&panow=99.54&panoh=100&width=1200&height=683",
     "found_date": "2026-12-31",
     "published_at": "2026-10-12T07:00:00+00:00",
     "source_group": "core",

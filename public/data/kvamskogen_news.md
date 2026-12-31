@@ -2,6 +2,16 @@
 
 ## Viktig nå
 
+### Kan få reglar for reklameskilt
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-31T15:00:56+00:00
+- Lenke: https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104
+- Bilde: https://image.hf.no/402109.jpg?imageId=402109&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,19 +52,29 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
-### Politiet: – Slagsmål, klage på køyring og helseoppdrag
-- Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
-- Publisert: 2026-12-28T20:43:53+00:00
-- Lenke: https://www.hf.no/nyhende/roleg-julehelg/401786
-- Bilde: https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen . nyhende kvam kvam samnanger og tysnes politistasjonsdistrikt ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
 
 ## Siste saker
 
+### Kan få reglar for reklameskilt
+- Kilde: hf.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-31T15:00:56+00:00
+- Lenke: https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104
+- Bilde: https://image.hf.no/402109.jpg?imageId=402109&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2026-12-31T08:55:10+00:00
+- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg
+- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
+
 ### Politiet: – Slagsmål, klage på køyring og helseoppdrag
 - Kilde: hf.no
 - Feed: Hordaland Folkeblad nyhende
@@ -65,9 +85,9 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Ser ikkje problem med arbeid på sti
+### Meiner arbeid på sti er uproblematisk
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-26T10:54:05+00:00
 - Lenke: https://www.hf.no/nyhende/ser-ikkje-problem-med-arbeid-pa-sti/399039
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
@@ -92,6 +112,16 @@
 - Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
 - Bilde: https://cdn.bt.no/bt/BT-share.jpeg
 - Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
+
+### Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-12-14T08:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/Br3lrg/hytta-i-norheimsund-er-57-kvadratmeter-naa-er-den-solgt-for-200-000-kroner
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen. Bergens Tidende
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
@@ -169,9 +199,9 @@
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-10-12T07:00:00+00:00
-- Lenke: https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQXFtWGlMT0Q5Szc1TGZkNGJ0My1DUFd1YWNMMnY0c2ZGZzF3WHlxRmV1MGNGNU1aNG1xMUlhdEhLYUFBSEVaeHp5U1lfS1NScWduTzg1WUpTa2Fic0JpSGtSNDA4bl9BTmxqQktveVZ4VGlV?oc=5
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Brann i campingvogn på Kvamskogen Hordaland Folkeblad
+- Lenke: https://www.hf.no/nyhende/brann-i-campingvogn-pa-kvamskogen/391419
+- Bilde: https://image.hf.no/391491.jpg?imageId=391491&x=0&y=0&cropw=99.54&croph=100&panox=0&panoy=0&panow=99.54&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Brannvesenet rykte sundag kveld ut til brann i ei campingvogn med spikartelt på Fureberghovden campi ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
