@@ -247,8 +247,11 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
   function dybdeFor(dato){const d=SNODYBDE&&(SNODYBDE.dager||[]).find(x=>x.dato===dato); return d&&d.snodybde_cm!=null?Math.round(d.snodybde_cm):null}
   function dybdeHTML(){
     const s=SNODYBDE; if(!s) return '';
-    const nå=s.malt_cm!=null?s.malt_cm:s.start_cm; if(nå==null) return '';
-    const deler=[`<span class="dy-now"><b>${Math.round(nå)} cm</b> snødybde nå</span><span class="muted">${s.malt_cm!=null?`målt ved Kvamskogen${s.moh?`, ${Math.round(s.moh)} moh`:''}`:'anslått'}</span>`];
+    const nå=s.malt_cm!=null?s.malt_cm:s.start_cm;
+    const t=s.malt_tid?new Date(s.malt_tid):null;
+    const tid=t&&Number.isFinite(t.getTime())?new Intl.DateTimeFormat('nb-NO',{timeZone:'Europe/Oslo',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}).format(t):'';
+    const kilde=s.malt_cm!=null?`sist målt${tid?' '+tid:''} ved Kvamskogen${s.moh?`, ${Math.round(s.moh)} moh`:''}`:'anslått';
+    const deler=[nå==null?`<span class="dy-now"><b>–</b> snødybde</span><span class="muted">Mangler gyldig måling</span>`:`<span class="dy-now"><b>${Math.round(nå)} cm</b> snødybde</span><span class="muted">${kilde}</span>`];
     if(s.saata_cm!=null) deler.push(`<span class="dy-saata"><b>${s.saata_cm} cm</b> på Såta <span class="muted">(800 moh, seNorge)</span></span>`);
     return `<div class="dybde">${deler.join('')}</div>`;
   }
