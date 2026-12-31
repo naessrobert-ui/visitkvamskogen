@@ -44,7 +44,7 @@ const Hero = ({ season, weather }) => {
   const snow = snowTakeoverActive(now);
   const src = snow ? { webp: SNOW_STORY.image } : heroSources(pick);
   const headline = snow ? {
-    eyebrow: 'Løyper og føre · 30. desember · arkivfoto',
+    eyebrow: 'Løyper og føre · 31. desember · ferskt webkamerabilde',
     title: SNOW_STORY.title,
     lede: SNOW_STORY.lede,
   } : h;
@@ -70,7 +70,7 @@ const Hero = ({ season, weather }) => {
         <div className="hero-actions">
           {snow ? (
             <>
-              <Link className="btn btn-primary" to={`/aktuelt/sak/${SNOW_STORY_ID}`}>Les løypesaken</Link>
+              <Link className="btn btn-primary" to={`/aktuelt/sak/${SNOW_STORY_ID}/`}>Les løypesaken</Link>
               <Link className="btn-ghost on-dark" to="/loype">Se prepareringskartet →</Link>
               <Link className="btn-ghost on-dark" to="/skisentre">Skisentrene →</Link>
               <Link className="btn-ghost on-dark" to="/snovarsel">Snøvarsel →</Link>
