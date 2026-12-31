@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import Icon from './Icons.jsx';
 import { TRAIL_LEVELS, TRAIL_SEASONS } from '../lib/trailSuggestions.js';
+import { isWinterTourSeason } from '../lib/season.js';
 
 const AddTrailModal = ({ onClose, onSubmit }) => {
   const [submitted, setSubmitted] = useState(false);
@@ -9,7 +10,7 @@ const AddTrailModal = ({ onClose, onSubmit }) => {
   const [form, setForm] = useState({
     title: '',
     area: '',
-    season: 'Sommer',
+    season: isWinterTourSeason() ? 'Vinter' : 'Sommer',
     level: 'Middels',
     duration: '',
     distance: '',

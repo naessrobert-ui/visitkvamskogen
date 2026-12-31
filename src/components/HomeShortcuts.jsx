@@ -1,5 +1,6 @@
 import Icon from './Icons.jsx';
 import Link from './Link.jsx';
+import { isWinterTourSeason } from '../lib/season.js';
 
 const SHORTCUTS = [
   {
@@ -58,7 +59,7 @@ const HomeShortcuts = () => (
           >
             <span className="home-shortcut-icon"><Icon name={item.icon} size={22}/></span>
             <span className="home-shortcut-title">{item.title}</span>
-            <span className="home-shortcut-text">{item.text}</span>
+            <span className="home-shortcut-text">{item.to === "/turforslag" && isWinterTourSeason() ? "Skiturer, familieturer og toppturer. Har du vært på tur i dag? Del et tips!" : item.text}</span>
             <span className="home-shortcut-action">{item.action} <Icon name="arrow-right" size={15}/></span>
           </Link>
         ))}

@@ -21,7 +21,7 @@ export const PAGES = {
   turforslag: {
     path: '/turforslag',
     title: `Turforslag på ${SITE}`,
-    description: 'Fjellturer, utsiktspunkt og korte turer på Kvamskogen — med lengde, høydemeter og tidsbruk. Foreslå gjerne din egen favorittur.',
+    description: 'Skiturer, preparerte løyper, familieturer, toppturer og sommerturer på Kvamskogen. Har du vært på tur i dag? Del ditt turforslag.',
   },
   vinter: {
     path: '/vinter',

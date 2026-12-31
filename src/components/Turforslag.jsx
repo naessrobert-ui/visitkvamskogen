@@ -5,16 +5,19 @@ import TrailSuggestionModal from './TrailSuggestionModal.jsx';
 import Link from './Link.jsx';
 import { TURER } from '../data/turer.js';
 import { pathFor } from '../lib/routes.js';
+import { isWinterTourSeason } from '../lib/season.js';
+import WinterGuide from './WinterGuide.jsx';
+import TrailList from './TrailList.jsx';
 
 const INNSENDING = [
   'Startsted eller møtested',
   'Minst ett bilde, gjerne flere',
-  'Kort beskrivelse av turen',
+  'Kort beskrivelse av turen og føret',
   'Vanskelighetsgrad og ca. tidsbruk',
   'GPX-spor hvis du har det',
 ];
 
-const FILTERS = ['Alle', 'Sommer', 'Lett', 'Middels', 'Krevende'];
+const FILTERS = ['Alle', 'Vinter', 'Sommer', 'Helår', 'Lett', 'Middels', 'Krevende'];
 
 const scrollToId = (id) => {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -40,11 +43,13 @@ const suggestionToCard = (suggestion) => ({
 const matchesFilter = (tur, filter) => {
   if (filter === 'Alle') return true;
   if (filter === 'Sommer') return tur.season === 'Sommer' || tur.season === 'Helår';
+  if (filter === 'Vinter' || filter === 'Helår') return tur.season === filter;
   return tur.level === filter;
 };
 
 const Turforslag = ({ onAdd, suggestions = [] }) => {
-  const [filter, setFilter] = useState('Alle');
+  const winterNow = isWinterTourSeason();
+  const [filter, setFilter] = useState(() => winterNow ? 'Vinter' : 'Alle');
   const [openTrail, setOpenTrail] = useState(null);
 
   const allTurer = useMemo(() => {
@@ -62,40 +67,42 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
       <div className="container">
         <div className="trail-suggestions-hero">
           <div>
-            <div className="eyebrow summer"><span className="dot"/>Turforslag</div>
-            <h1>Finn en tur som passer dagen.</h1>
+            <div className={winterNow ? "eyebrow winter" : "eyebrow summer"}><span className="dot"/>{winterNow ? "Turforslag · Vinter" : "Turforslag"}</div>
+            <h1>{winterNow ? "Hvor går skituren i dag?" : "Finn en tur som passer dagen."}</h1>
             <p>
-              Start med sommerturene, og bygg videre med vinterruter, GPX-spor og tips fra folk som
-              kjenner Kvamskogen godt.
+              {winterNow ? "Finn preparerte skiløyper, familieturer og toppturer på Kvamskogen. Sjekk oppdatert føremelding før du drar. Sommerturene finner du fortsatt lenger nede." : "Finn fjellturer, utsiktspunkt, GPX-spor og tips fra folk som kjenner Kvamskogen godt."}
             </p>
             <div className="trail-suggestions-actions">
-              <button className="btn btn-primary" type="button" onClick={() => scrollToId('turene')}>Se turene</button>
-              <button className="btn btn-secondary" type="button" onClick={onAdd}>Foreslå tur</button>
+              <button className="btn btn-primary" type="button" onClick={() => scrollToId(winterNow ? 'vinterturer' : 'turene')}>{winterNow ? "Se skiturene" : "Se turene"}</button>
+              <button className="btn btn-secondary" type="button" onClick={onAdd}>Del turen din</button>
+              {winterNow && <Link className="btn-ghost" to="/skiloyper">Sjekk løypekartet →</Link>}
             </div>
           </div>
           <div className="trail-submit-panel" id="foresla-tur">
-            <span>Foreslå en tur</span>
-            <h2>Del en favorittur</h2>
+            <span>Tips fra turgåere</span>
+            <h2>Har du vært på tur i dag?</h2>
             <p>
-              En enkel innsending med bilder, startsted og valgfritt GPX-spor.
-              Bidrag blir moderert før publisering.
+              Del favoritturen, hvordan føret var og gjerne et bilde. Det er nyttig for andre som planlegger sin neste tur. Bidrag blir moderert før publisering.
             </p>
             <ul>
               {INNSENDING.map((item) => <li key={item}>{item}</li>)}
             </ul>
             <button className="btn btn-accent" type="button" onClick={onAdd}>
               <Icon name="plus" size={15} style={{ marginRight: 6, verticalAlign: -2 }} />
-              Foreslå tur
+              Del turforslag
             </button>
           </div>
         </div>
 
-        <LavlandsloypeCard />
+      </div>
+      {winterNow && <><WinterGuide compact/><TrailList compact/></>}
+      <div className="container">
+        {!winterNow && <LavlandsloypeCard />}
 
         <div className="trail-suggestions-head" id="turene">
           <div>
-            <div className="eyebrow summer"><span className="dot"/>Sommer først</div>
-            <h2>Flere turer å bygge ut.</h2>
+            <div className={filter === "Vinter" ? "eyebrow winter" : "eyebrow summer"}><span className="dot"/>Turforslag fra lokalkjente</div>
+            <h2>{filter === "Vinter" ? "Del gode vinterturer." : "Finn flere turopplevelser."}</h2>
           </div>
           <div className="trail-filter-row" aria-label="Turforslag filtre">
             {FILTERS.map((item) => (
@@ -103,6 +110,7 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
                 key={item}
                 type="button"
                 className={'chip' + (filter === item ? ' active' : '')}
+                aria-pressed={filter === item}
                 onClick={() => setFilter(item)}
               >
                 {item}
@@ -111,6 +119,7 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
           </div>
         </div>
 
+        {visibleTurer.length === 0 && <div className="trail-submit-panel" style={{marginBottom:24}}><h3>{filter === "Vinter" ? "Vi vil gjerne ha flere vinterturer!" : "Ingen turer med dette filteret ennå."}</h3><p>Har du et godt turforslag? Fortell oss hvor du gikk, hvordan forholdene var, og legg gjerne ved bilder.</p><button className="btn btn-accent" type="button" onClick={onAdd}>Del et turforslag</button>{filter !== "Alle" && <button className="btn btn-secondary" type="button" style={{marginLeft:8}} onClick={() => setFilter("Alle")}>Se alle turforslag</button>}</div>}
         <div className="trail-suggestion-grid">
           {visibleTurer.map((tur) => (
             <article className="trail-suggestion-card" key={tur.id || tur.title}>

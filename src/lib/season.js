@@ -9,3 +9,6 @@ const BY_MONTH = {
 };
 
 export const seasonFor = (date = new Date()) => BY_MONTH[date.getMonth() + 1];
+
+// Skisesongen på Kvamskogen varer ofte inn i påsken. Bruk egen sesong for turforslag.
+export const isWinterTourSeason = (date = new Date()) => date.getMonth() >= 10 || date.getMonth() <= 3;

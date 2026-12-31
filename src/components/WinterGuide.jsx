@@ -10,6 +10,8 @@ const WINTER_AREAS = [
     image: '/assets/photos/winter/modalen-vinter.webp',
     body: 'Korte skiturer og lune mål der det er plass til pauser, kakao og barn som bruker litt tid.',
     places: ['Mødalssetrene', 'Steinskvanndalen', 'Furedalen-Mødal', 'Lavere skogsløyper'],
+    action: 'Se prepareringskartet',
+    route: 'skiloyper',
   },
   {
     icon: 'mountain',
@@ -27,7 +29,7 @@ const WINTER_AREAS = [
     kicker: 'Preppede spor',
     image: '/assets/photos/winter/preparerte-loyper.webp',
     body: 'Et stort sammenhengende løypenett gjør det mulig å velge alt fra rolige runder til lange dagsturer.',
-    places: ['65 km preparert løypenett', 'Løypemaskiner på nattkjøring', 'Runder fra flere parkeringsplasser', 'Førestatus før tur'],
+    places: ['Om lag 65 km løypenett', 'Se hvilke løyper som er kjørt', 'Runder fra flere parkeringsplasser', 'Førestatus før tur'],
     stat: '65 km',
   },
   {
@@ -42,13 +44,13 @@ const WINTER_AREAS = [
   },
 ];
 
-const WinterGuide = () => (
-  <section className="winter-guide section" id="vinter">
+const WinterGuide = ({ compact = false }) => (
+  <section className="winter-guide section" id={compact ? "vinterturer" : "vinter"} style={compact ? {paddingTop:24, paddingBottom:24} : undefined}>
     <div className="container">
       <div className="winter-guide-head">
         <div>
           <div className="eyebrow winter"><span className="dot"/>Vinter på Kvamskogen</div>
-          <h2>Fire måter å bruke snøen på.</h2>
+          <h2>{compact ? "Skiturer for alle nivåer." : "Fire måter å bruke snøen på."}</h2>
         </div>
         <p className="lede">
           Fra korte turer med barn til toppturer, langrenn og alpin. Her samler vi vinteren slik folk faktisk planlegger helgen.
@@ -56,7 +58,7 @@ const WinterGuide = () => (
       </div>
 
       <div className="winter-guide-grid">
-        {WINTER_AREAS.map((area) => (
+        {(compact ? [WINTER_AREAS[2], WINTER_AREAS[0], WINTER_AREAS[1], WINTER_AREAS[3]] : WINTER_AREAS).map((area) => (
           <article className="winter-guide-card" key={area.title}>
             <div className="winter-guide-photo" style={{ backgroundImage: `url('${area.image}')` }}>
               <span className="winter-guide-kicker">{area.kicker}</span>
