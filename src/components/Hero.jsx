@@ -44,7 +44,7 @@ const Hero = ({ season, weather }) => {
   const snow = snowTakeoverActive(now);
   const src = snow ? { webp: SNOW_STORY.image } : heroSources(pick);
   const headline = snow ? {
-    eyebrow: 'Løyper og føre · 31. desember · ferskt webkamerabilde',
+    eyebrow: 'Løyper og føre · 31. desember · vinterstemning',
     title: SNOW_STORY.title,
     lede: SNOW_STORY.lede,
   } : h;
