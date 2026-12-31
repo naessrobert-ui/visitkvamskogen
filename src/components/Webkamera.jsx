@@ -236,6 +236,26 @@ const Webkamera = () => {
         </div>
       </section>}
 
+      <section aria-labelledby="nyttaar-bilder-title" style={{margin:'0 0 48px'}}>
+        <div className="eyebrow winter" style={{marginBottom:6}}><span className="dot"/>Stillbilder · 31. desember 2026</div>
+        <h2 id="nyttaar-bilder-title" style={{margin:'0 0 8px'}}>Vinterbilder fra nyttårsaften</h2>
+        <p className="lede" style={{marginBottom:20}}>Mens vi venter på flere kamerabilder, kan du se hvordan det så ut på Kvamskogen nyttårsaften. Dette er stillbilder, ikke direktekamera.</p>
+        <div style={{display:'flex', flexWrap:'wrap', gap:20, alignItems:'flex-start', maxWidth:960}}>
+          {[
+            {src:'/assets/photos/winter/nyttaar-2026-sol-pa-fjellet.jpg', alt:'Sollys på snøkledde fjell over et hvitt vinterlandskap på Kvamskogen', caption:'Sol på fjelltoppene', flex:'1.777 1 320px', width:1536, height:1152},
+            {src:'/assets/photos/winter/nyttaar-2026-skispor.jpg', alt:'Skispor gjennom nysnø med fjell og hytter i bakgrunnen', caption:'Vinterføre og skispor', flex:'1 1 180px', width:1152, height:1536},
+          ].map(photo => (
+            <figure key={photo.src} style={{margin:0, flex:photo.flex, minWidth:0}}>
+              <a href={photo.src} target="_blank" rel="noopener" aria-label={`Se stort bilde: ${photo.caption}`}>
+                <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" style={{display:'block', width:'100%', height:'auto', borderRadius:8}}/>
+              </a>
+              <figcaption style={{marginTop:8, fontSize:13, color:'var(--color-fg-muted)'}}>{photo.caption} · 31. desember</figcaption>
+            </figure>
+          ))}
+        </div>
+        <p style={{marginTop:16, fontSize:14}}><Link to="/aktuelt/sak/loyper-og-nysno-til-nyttaar-2026" className="btn-ghost" style={{padding:0, fontWeight:600}}>Les dagens føremelding →</Link></p>
+      </section>
+
       {CAMERAS.map((g, gi) => (
         <div key={gi} style={{marginBottom: gi === CAMERAS.length - 1 ? 0 : 56}}>
           <div className={'eyebrow ' + g.eyebrowClass} style={{marginBottom:6}}><span className="dot"/>{g.group}</div>
