@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-12-30T00:00:00+00:00",
+  "generated_at": "2026-12-31T00:00:00+00:00",
   "model": "gpt-5.4-mini",
   "source": "openai",
-  "summary": "Forsiden prioriterer fersk snø- og løypeoppdatering som hovedsak, med et lokalt medieklipp om politiets meldinger fra Kvamskogen og en eldre, men relevant sak om opprydding/tiltak på Kvamskogen som støttesaker. Rene medlems-/infosider fra Kvamskogen Vel er ikke brukt som nyhetssaker.",
-  "rotation_seed": 20261230,
+  "summary": "Forsiden vektlegger fersk egen sak om gode nyttårsforhold i løypene, støttet av snøprognose og en aktuell trafikk-/politinyhet fra Kvamskogen. Eldre saker om hytteutvikling og plan/rydding holdes utenfor fordi de er mindre ferske enn vinterføre- og løypesaker.",
+  "rotation_seed": 20261231,
   "lead_story": {
     "id": "loyper-og-nysno-til-nyttaar-2026",
-    "title": "Løypene kjøres, og mer snø er på vei!",
+    "title": "Store deler av løypenettet er kjørt – fine forhold på nyttårsaften!",
     "url": "",
     "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak samme dag, treffer vær/føre og løyper/friluft, og er mest relevant for forsiden nå.",
-    "angle": "Snø og løypekjøring inn mot nyttårshelgen.",
+    "reason": "Fersk egen redaksjonell sak fra i dag, direkte relevant for vær/føre og løyper/friluft, og klart mest aktuell for nyttårsaften.",
+    "angle": "Status på løypenettet og skiføre på Kvamskogen nyttårsaften.",
     "lede": "",
-    "priority_score": 5
+    "priority_score": 98
   },
   "featured_stories": [
+    {
+      "id": "sno-i-romjulen-2026",
+      "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Fersk egen sak fra 28. desember som bygger opp under hovedsaken og gir prognosekontekst.",
+      "angle": "Snøprognose og værutsikter inn mot nyttår.",
+      "lede": "",
+      "priority_score": 92
+    },
     {
       "id": "",
       "title": "Politiet: – Slagsmål, klage på køyring og helseoppdrag",
       "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
       "source": "hf.no",
-      "reason": "Ferskt lokalt medieklipp og relevant for trafikk/kjøring på Kvamskogen.",
-      "angle": "Lokale politimeldinger med direkte relevans for området.",
-      "lede": "Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen.",
-      "priority_score": 5
+      "reason": "Aktuell ekstern sak om politihendelser på Kvamskogen, relevant for vei/trafikk og lokal situasjon.",
+      "angle": "Trafikk- og ordenssak fra Kvamskogen i julehelga.",
+      "lede": "Politiet fikk blant annet en klage på kjøring på Kvamskogen natt til 28. desember.",
+      "priority_score": 78
     },
     {
-      "id": "",
-      "title": "Droppar krav om opprydding på Kvamskogen",
-      "url": "https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165",
-      "source": "hf.no",
-      "reason": "Relevans for plan, miljø og hytteutvikling; litt eldre enn en uke, men fortsatt aktuell fordi det gjelder et større lokalt sakskompleks.",
-      "angle": "Miljø- og forvaltningssak med betydning for området.",
-      "lede": "Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...",
-      "priority_score": 5
-    },
-    {
-      "id": "hvitt-men-for-lite-sno-desember-2026",
-      "title": "Flere løyper er tromlet fra Furedalen",
+      "id": "loypeprepareringen-har-startet-2026",
+      "title": "Løypeprepareringen har startet!",
       "url": "",
       "source": "visitkvamskogen.no",
-      "reason": "Egen sak som kompletterer hovedsaken med bakgrunn om løypeforholdene.",
-      "angle": "Status for løypene i lavlandet og terrenget.",
+      "reason": "Egen sak om løypearbeid som fortsatt er relevant som bakgrunn, selv om den er eldre enn de ferskeste sakene.",
+      "angle": "Tidlig sesongstart for løypepreparering.",
       "lede": "",
-      "priority_score": 5
+      "priority_score": 70
     }
   ],
   "quick_notes": [
     {
-      "label": "Internt",
-      "title": "Unngå medlems- og infosider som nyhetsstoff",
-      "text": "Sider som Vedtekter, Medlemsfordeler, Bli Medlem, Nyheter og Visit Kvamskogen er ikke nyhetssaker og bør ikke brukes som forsidesaker."
+      "label": "Plan og hytteutvikling",
+      "title": "Droppar krav om opprydding på Kvamskogen",
+      "text": "Kan brukes som kort oppdatering om miljø- og oppryddingssaken, men ikke som toppsak i dag."
     },
     {
-      "label": "Internt",
-      "title": "Hytte-/eiendomssak ikke valgt",
-      "text": "BT-saken om hyttesalg er droppet fordi eiendomsannonser og salgsoppgaver ikke skal løftes på forsiden."
+      "label": "Eiendom",
+      "title": "Kvamskogen 593 har skiftet eiere. Her er prisen.",
+      "text": "Eiendomssak fra BT; ikke prioritert høyere enn ferske vinter- og trafikknyheter."
     },
     {
-      "label": "Internt",
-      "title": "Vurdering av ferskhet",
-      "text": "Ingen sak eldre enn 7 dager ble brukt som hovedsak; hovedsaken er publisert i dag."
+      "label": "Vær/føre",
+      "title": "Flere løyper er tromlet fra Furedalen",
+      "text": "Eldre egen sak om føre og tromlede strekninger, aktuell som bakgrunn hvis redaksjonen ønsker mer løypehistorikk."
     }
   ]
 }

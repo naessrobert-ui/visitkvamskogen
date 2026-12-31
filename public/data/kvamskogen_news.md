@@ -2,16 +2,6 @@
 
 ## Viktig nå
 
-### Vedtekter
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:01+00:00
-- Lenke: https://www.kvamskogen-vel.no/vedtekter
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Foreningen skal herunder arbeide med naturvern, utbygging og anvendelse av området. Kvamskogen Vel ønsker å være høringspart i saker som vedrører ...
-- Viktighetsscore: 7
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: høring, Kvamskogen Vel, utbygging, natur
-
 ### (+) Tiltala for ruskøyring: – Hadde fleinsopp i bilen
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -42,118 +32,28 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Vinterløyper
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:04+00:00
-- Lenke: https://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Rabatt%20p%C3%A5%20medlemskontingent&ID=65125&af=1&
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/516764/12640774/Rabatt_p%ef%bf%bd_medlemskap.png?autorotate=true&width=600
-- Kort sammendrag/snippet: Publisert av Karoline Oen den 16.11.26. Kvamskogen Vel tilbyr nå rabatt på medlemskap ut året for nye medlemmer! Pengene går direkte til bidrag til ...
+### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
+- Kilde: bt.no
+- Feed: Google News RSS
+- Publisert: 2026-10-19T07:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
+
+### Politiet: – Slagsmål, klage på køyring og helseoppdrag
+- Kilde: hf.no
+- Feed: Hordaland Folkeblad nyhende
+- Publisert: 2026-12-28T20:43:53+00:00
+- Lenke: https://www.hf.no/nyhende/roleg-julehelg/401786
+- Bilde: https://image.hf.no/359946.jpg?imageId=359946&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen . nyhende kvam kvam samnanger og tysnes politistasjonsdistrikt ...
 - Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
 
 ## Siste saker
-
-### Vinterløyper
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:04+00:00
-- Lenke: https://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Rabatt%20p%C3%A5%20medlemskontingent&ID=65125&af=1&
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/516764/12640774/Rabatt_p%ef%bf%bd_medlemskap.png?autorotate=true&width=600
-- Kort sammendrag/snippet: Publisert av Karoline Oen den 16.11.26. Kvamskogen Vel tilbyr nå rabatt på medlemskap ut året for nye medlemmer! Pengene går direkte til bidrag til ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
-
-### Medlemsfordeler
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:03+00:00
-- Lenke: https://www.kvamskogen-vel.no/medlemsfordeler
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/398972/9759144/arna_jordsortering_logo.jpg?autorotate=true&width=800
-- Kort sammendrag/snippet: Kontakt; Om Oss. Om Kvamskogen Vel · Vedtekter · Styret · Nyheter · Mål og fokusområder · Visit Kvamskogen . Medlemsfordeler. © Kvamskogen Vel | ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: Kvamskogen Vel
-
-### Lavlandsløypen
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:01+00:00
-- Lenke: https://www.kvamskogen-vel.no/lavlandsloypen
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Kontakt; Om Oss. Om Kvamskogen Vel · Vedtekter · Styret · Nyheter · Mål og fokusområder · Visit Kvamskogen . Lavlandsløypen. © Kvamskogen Vel | Løsning ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
-
-### Vedtekter
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:01+00:00
-- Lenke: https://www.kvamskogen-vel.no/vedtekter
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Foreningen skal herunder arbeide med naturvern, utbygging og anvendelse av området. Kvamskogen Vel ønsker å være høringspart i saker som vedrører ...
-- Viktighetsscore: 7
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: høring, Kvamskogen Vel, utbygging, natur
-
-### Endringer i styret!
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:07:00+00:00
-- Lenke: https://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Endringer%20i%20styret%21&ID=63234&af=1&
-- Bilde: https://i.styreweb.com/v1/photoalbum/12372237/nytt_styre.png?width=600&autorotate=true
-- Kort sammendrag/snippet: Kvamskogen Vel er en medlemsorganisasjon, og styrets oppgaver er å arbeide for det flertallet ønsker at de skal bruke tid på. Jeg ubeskjeden nok til å ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: Kvamskogen Vel
-
-### Nyheter
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:06:59+00:00
-- Lenke: https://www.kvamskogen-vel.no/nyheter
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/516764/12640774/Rabatt_p%ef%bf%bd_medlemskap.png?autorotate=true&width=600
-- Kort sammendrag/snippet: Prat med politistasjonssjef Terje Sperrevik. 12.01.26 17:18 av Edvard Skagen. I samtale med Karl Ole Midtbø, styremedlem Kvamskogen Vel.
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: Kvamskogen Vel
-
-### Visit Kvamskogen
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:06:58+00:00
-- Lenke: https://www.kvamskogen-vel.no/visit_kvamskogen
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/498630/12372287/hero-kvamskogen.png?autorotate=true&width=2500&mode=max
-- Kort sammendrag/snippet: Leder i styret har laget siden Visit Kvamskogen , hvor vi samler nyttig informasjon om Kvamskogen . Det ble blant annet kjøpt inn to viltkamera av ...
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no
-
-### Vinterløyper
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:06:58+00:00
-- Lenke: https://www.kvamskogen-vel.no/vinterl%C3%B8yper
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Kvamskogen Vel. Hjem; Medlemskap. Medlemsfordeler · Bli Medlem · Parkering; Løyper. Vinterløyper · Lavlandsløypen · Kontakt; Om Oss. Om Kvamskogen Vel ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
-
-### Bli Medlem
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:06:57+00:00
-- Lenke: https://www.kvamskogen-vel.no/bli-medlem
-- Bilde: Mangler bilde fra kilde
-- Kort sammendrag/snippet: Kontakt; Om Oss. Om Kvamskogen Vel · Vedtekter · Styret · Nyheter · Mål og fokusområder · Visit Kvamskogen . Bli Medlem. © Kvamskogen Vel | Løsning: ...
-- Viktighetsscore: 4
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: Kvamskogen Vel
-
-### Vinterløyper
-- Kilde: kvamskogen-vel.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-29T23:06:56+00:00
-- Lenke: https://www.kvamskogen-vel.no/informasjon/nyheter/vis/?T=Ny%20hjemmeside&ID=64527&af=1&
-- Bilde: https://www.kvamskogen-vel.no/image/v2/photoalbum/4094/511807/12556035/Skjermbilde_2026-10-24_074749.png?autorotate=true&width=600
-- Kort sammendrag/snippet: Publisert av Karoline Oen den 24.10.26. Vi har siste tiden i Kvamskogen Vel jobbet med en ny og mer brukervennlig hjemmeside, og nå er ...
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for kvamskogen-vel.no; Temaord: løype, Kvamskogen Vel
 
 ### Politiet: – Slagsmål, klage på køyring og helseoppdrag
 - Kilde: hf.no
@@ -177,7 +77,7 @@
 
 ### Droppar krav om opprydding på Kvamskogen
 - Kilde: hf.no
-- Feed: Hordaland Folkeblad nyhende
+- Feed: Hordaland Folkeblad forside
 - Publisert: 2026-12-25T10:11:00+00:00
 - Lenke: https://www.hf.no/nyhende/droppar-krav-om-opprydding-pa-kvamskogen/400165
 - Bilde: https://www.hf.no/view-resources/dachser2/public/hordalandfolkeblad/apple-touch-icon.png
@@ -255,23 +155,23 @@
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: tunnel
 
-### Nå er framtiden usikker
-- Kilde: studvest.no
+### Hytte solgt i Norheimsund – så mye måtte kjøperen ut med
+- Kilde: bt.no
 - Feed: Google News RSS
-- Publisert: 2026-10-24T07:00:00+00:00
-- Lenke: https://www.studvest.no/nyhet/ville-selge-sammen-hytten-matte-utsette/181918
-- Bilde: https://image.studvest.no/114147.jpg?imageId=114147&x=0&y=28.33&cropw=100&croph=71.67&panox=0&panoy=28.33&panow=100&panoh=71.67&width=1200&height=683
-- Kort sammendrag/snippet: Arbeidsutvalget i Velferdstinget Vest ville selge Sammen-hytta, som har skapt reaksjoner blant studentene. Nå krever NHH-delegatene mer informasjon.
-- Viktighetsscore: 3
-- Hvorfor saken ble vurdert som viktig: Kildescore 3 for studvest.no
+- Publisert: 2026-10-19T07:00:00+00:00
+- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/58v8EK/hytte-solgt-i-norheimsund-saa-mye-maatte-kjoeperen-ut-med
+- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
+- Kort sammendrag/snippet: Hytte solgt i Norheimsund – så mye måtte kjøperen ut med Bergens Tidende
+- Viktighetsscore: 6
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no; Temaord: hytte
 
 ### Brann i campingvogn på Kvamskogen
 - Kilde: hf.no
 - Feed: Google News RSS
 - Publisert: 2026-10-12T07:00:00+00:00
-- Lenke: https://www.hf.no/nyhende/brann-i-campingvogn-pa-kvamskogen/391419
-- Bilde: https://image.hf.no/391491.jpg?imageId=391491&x=0&y=0&cropw=99.54&croph=100&panox=0&panoy=0&panow=99.54&panoh=100&width=1200&height=683
-- Kort sammendrag/snippet: Brannvesenet rykte sundag kveld ut til brann i ei campingvogn med spikartelt på Fureberghovden campi ...
+- Lenke: https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQXFtWGlMT0Q5Szc1TGZkNGJ0My1DUFd1YWNMMnY0c2ZGZzF3WHlxRmV1MGNGNU1aNG1xMUlhdEhLYUFBSEVaeHp5U1lfS1NScWduTzg1WUpTa2Fic0JpSGtSNDA4bl9BTmxqQktveVZ4VGlV?oc=5
+- Bilde: Mangler bilde fra kilde
+- Kort sammendrag/snippet: Brann i campingvogn på Kvamskogen Hordaland Folkeblad
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
