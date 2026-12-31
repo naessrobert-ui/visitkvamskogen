@@ -28,7 +28,7 @@ const PhoneList = ({ title, numbers }) => (
     <ul style={{listStyle:'none', padding:0, margin:0, lineHeight:1.9, color:'var(--color-fg-muted)', fontSize:16}}>
       {numbers.map((n) => (
         <li key={n.label} style={{display:'flex', justifyContent:'space-between', gap:16, maxWidth:420}}>
-          <span>{n.label}</span>
+          {n.url ? <a href={n.url} target="_blank" rel="noreferrer" style={linkStyle}>{n.label}</a> : <span>{n.label}</span>}
           <a href={'tel:' + n.tel.replace(/\s/g, '')} style={{...linkStyle, fontVariantNumeric:'tabular-nums', whiteSpace:'nowrap'}}>{n.tel}</a>
         </li>
       ))}
@@ -48,7 +48,7 @@ const NYTTIGE_NUMMER = [
   { label: 'Norheimsund Legesenter', tel: '56 55 39 40' },
   { label: 'Politiet i Kvam', tel: '56 55 35 00' },
   { label: 'Kvam Kraftverk (vakt)', tel: '56 55 33 33' },
-  { label: 'Veterinærvakt', tel: '88 00 56 55' },
+  { label: 'Veterinærvakt (døgnvakt)', tel: '815 14 055', url: 'https://www.kvamvet.no/smadyrklinikk/' },
   { label: 'Falck bilberging', tel: '02 222' },
   { label: 'NAF bilberging', tel: '08 505' },
   { label: 'Kvam herad (09-15)', tel: '56 55 30 00' },
