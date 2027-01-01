@@ -1,6 +1,20 @@
 {
-  "oppdatert": "2027-01-01T14:49:43Z",
+  "oppdatert": "2027-01-01T23:28:00Z",
   "annonser": [
+    {
+      "finnkode": "Ukensbolig-483429459",
+      "source": "finn",
+      "type": "fritidsbolig",
+      "title": "Kvamskogen - Kvamskogen Camping",
+      "address": "Kvamskogen camping, Norheimsund",
+      "price": 81500,
+      "price_text": "",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/480w/item/483429459/efeac079-32c0-4962-8408-ef0b859f14fb",
+      "url": "https://www.finn.no/realestate/leisuresale/ad.html?finnkode=Ukensbolig-483429459"
+    },
     {
       "finnkode": "483429459",
       "source": "finn",
@@ -600,22 +614,6 @@
       "updated_at": "2026-08-19T09:02:00Z"
     },
     {
-      "finnkode": "372975771",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Strandebarm i Hardanger - Helårshytte i nydelig turområde 1,5 t fra Bergen",
-      "address": "Norge, Vestland, Kvam, Strandebarm",
-      "price": 1850,
-      "price_text": "Fra 1850 kr pr. natt",
-      "size": null,
-      "lat": 60.3081742,
-      "lon": 6.0146889,
-      "image": "https://images.finncdn.no/dynamic/default/2024/9/vertical-0/29/1/372/975/771_e46f02a9-e462-4ddc-8f57-94a5625ab198.jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=372975771",
-      "description": "3 soverom • 6 sengeplasser",
-      "updated_at": "2024-09-29T21:54:00Z"
-    },
-    {
       "finnkode": "88277245",
       "source": "finn",
       "type": "hytteleie",
@@ -630,6 +628,22 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=88277245",
       "description": "4 soverom • 11 sengeplasser",
       "updated_at": "2026-05-24T06:55:00Z"
+    },
+    {
+      "finnkode": "372975771",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Strandebarm i Hardanger - Helårshytte i nydelig turområde 1,5 t fra Bergen",
+      "address": "Norge, Vestland, Kvam, Strandebarm",
+      "price": 1850,
+      "price_text": "Fra 1850 kr pr. natt",
+      "size": null,
+      "lat": 60.3081742,
+      "lon": 6.0146889,
+      "image": "https://images.finncdn.no/dynamic/default/2024/9/vertical-0/29/1/372/975/771_e46f02a9-e462-4ddc-8f57-94a5625ab198.jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=372975771",
+      "description": "3 soverom • 6 sengeplasser",
+      "updated_at": "2024-09-29T21:54:00Z"
     },
     {
       "finnkode": "449799186",
@@ -744,20 +758,20 @@
       "updated_at": "2026-09-21T03:44:00Z"
     },
     {
-      "finnkode": "363090025",
+      "finnkode": "300372584",
       "source": "finn",
       "type": "hytteleie",
       "title": "Feriehjem - Norheimsund",
       "address": "Norge, Norheimsund",
-      "price": 1703,
-      "price_text": "Fra 1703 kr pr. natt",
+      "price": 1928,
+      "price_text": "Fra 1928 kr pr. natt",
       "size": null,
-      "lat": 60.41123,
-      "lon": 5.920935,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/363090025/novasol/617111639/2024_07_24T11_44_20Z_core_1a0_1a06b52f_65f3_4349_b6cc_d1c25b5fdaf3_1a06b52f_65f3_4349_b6cc_d1c25b5fdaf3_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=363090025",
-      "description": "4 soverom • 8 sengeplasser",
-      "updated_at": "2026-12-12T03:44:00Z"
+      "lat": 60.36573,
+      "lon": 5.9759974,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/300372584/novasol/61769895/2023_04_22T14_05_05Z_core_d01_d0157fdf_6a41_418c_97e6_6b2631e936b0_d0157fdf_6a41_418c_97e6_6b2631e936b0_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300372584",
+      "description": "5 soverom • 10 sengeplasser",
+      "updated_at": "2026-12-12T03:20:00Z"
     },
     {
       "finnkode": "300216983",
@@ -824,6 +838,22 @@
       "updated_at": "2026-10-26T06:52:00Z"
     },
     {
+      "finnkode": "363090025",
+      "source": "finn",
+      "type": "hytteleie",
+      "title": "Feriehjem - Norheimsund",
+      "address": "Norge, Norheimsund",
+      "price": 1703,
+      "price_text": "Fra 1703 kr pr. natt",
+      "size": null,
+      "lat": 60.41123,
+      "lon": 5.920935,
+      "image": "https://images.finncdn.no/dynamic/default/fhh/363090025/novasol/617111639/2024_07_24T11_44_20Z_core_1a0_1a06b52f_65f3_4349_b6cc_d1c25b5fdaf3_1a06b52f_65f3_4349_b6cc_d1c25b5fdaf3_jpg",
+      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=363090025",
+      "description": "4 soverom • 8 sengeplasser",
+      "updated_at": "2026-12-12T03:44:00Z"
+    },
+    {
       "finnkode": "321539585",
       "source": "finn",
       "type": "hytteleie",
@@ -838,22 +868,6 @@
       "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=321539585",
       "description": "5 soverom • 10 sengeplasser",
       "updated_at": "2026-12-12T03:33:00Z"
-    },
-    {
-      "finnkode": "300372584",
-      "source": "finn",
-      "type": "hytteleie",
-      "title": "Feriehjem - Norheimsund",
-      "address": "Norge, Norheimsund",
-      "price": 1928,
-      "price_text": "Fra 1928 kr pr. natt",
-      "size": null,
-      "lat": 60.36573,
-      "lon": 5.9759974,
-      "image": "https://images.finncdn.no/dynamic/default/fhh/300372584/novasol/61769895/2023_04_22T14_05_05Z_core_d01_d0157fdf_6a41_418c_97e6_6b2631e936b0_d0157fdf_6a41_418c_97e6_6b2631e936b0_jpg",
-      "url": "https://www.finn.no/reise/feriehus-hytteutleie/ad.html?finnkode=300372584",
-      "description": "5 soverom • 10 sengeplasser",
-      "updated_at": "2026-12-12T03:20:00Z"
     },
     {
       "finnkode": "448642757",
@@ -1488,6 +1502,20 @@
       "url": "https://www.finn.no/recommerce/forsale/item/458012672"
     },
     {
+      "finnkode": "483644225",
+      "source": "finn",
+      "type": "torget",
+      "title": "2 elektriske ovner gis vekk",
+      "address": "",
+      "price": null,
+      "price_text": "Gis bort",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483644225/cc7f71c2-b68c-4944-86f3-7e48062a7bb2",
+      "url": "https://www.finn.no/recommerce/forsale/item/483644225"
+    },
+    {
       "finnkode": "483565198",
       "source": "finn",
       "type": "torget",
@@ -1626,6 +1654,20 @@
       "lon": null,
       "image": "https://images.finncdn.no/dynamic/default/item/481616139/f5701863-da47-4d3e-9a83-43f4370b6184",
       "url": "https://www.finn.no/recommerce/forsale/item/481616139"
+    },
+    {
+      "finnkode": "483657645",
+      "source": "finn",
+      "type": "torget",
+      "title": "Atomic ryggbeskyttervest, JL og JS, svart/rød, 2 stk.",
+      "address": "",
+      "price": 500,
+      "price_text": "500 kr",
+      "size": null,
+      "lat": null,
+      "lon": null,
+      "image": "https://images.finncdn.no/dynamic/default/item/483657645/5640ae4f-8608-4ec8-b9b7-472c8b56b125",
+      "url": "https://www.finn.no/recommerce/forsale/item/483657645"
     },
     {
       "finnkode": "446617277",
