@@ -466,10 +466,9 @@ const App = () => {
           <>
             <PageIntro
               eyebrow="Vær"
-              title="Snøvarsel for Kvamskogen"
+              title="Snø på Kvamskogen – snødybde og snøvarsel"
               text="Hvor mye snø legger seg, og hvor mye smelter? Prognosen bygger på Yr de første ti døgnene og Google WeatherNext videre til 15 døgn, med startdybde fra målestasjonen. Velg høyde for å se forholdene lenger opp, for eksempel på Såta."
             />
-            <SnokartLenke/>
             <Snovarsel/>
           </>
         )}

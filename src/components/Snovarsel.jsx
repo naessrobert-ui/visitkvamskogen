@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import {SnowForecastOverview} from './SnowOverview.jsx';
 
 const KILDE = 'https://blirdetfint.no';
 
@@ -31,6 +32,8 @@ const Snovarsel = () => {
   const src = `${KILDE}/varsel-kvamskogen?embed=1${høyde ? `&hoyde=${høyde}` : ''}`;
 
   return (
+    <>
+    <SnowForecastOverview/>
     <section className="section tight snovarsel">
       <div className="container">
         <div className="snovarsel-ramme">
@@ -48,6 +51,7 @@ const Snovarsel = () => {
         </p>
       </div>
     </section>
+    </>
   );
 };
 

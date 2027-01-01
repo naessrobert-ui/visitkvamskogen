@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import PageIntro from './PageIntro.jsx';
+import {SnowDepthTable} from './SnowOverview.jsx';
 
 const Snokart = () => {
   const iframe = useRef(null);
@@ -20,6 +21,7 @@ const Snokart = () => {
         <iframe ref={iframe} title="Interaktivt snøkart for Kvamskogen" src="/assets/snokart/index.html" style={{border:0,width:'100%',height,display:'block'}}/>
         <noscript>For å bruke snøkartet må JavaScript være aktivert.</noscript>
       </section>
+      <SnowDepthTable/>
     </>
   );
 };

@@ -40,13 +40,13 @@ export const PAGES = {
   },
   snovarsel: {
     path: '/snovarsel',
-    title: `Snøvarsel for ${SITE} — snødybde 15 døgn frem`,
+    title: `Snø på ${SITE} – snødybde, nysnø og snøvarsel`,
     description: 'Hvor mye snø blir det på Kvamskogen? Prognose for snødybde, nysnø og smelting time for time og 15 døgn frem, også for Såta og høyere terreng.',
   },
   webkamera: {
     path: '/webkamera',
-    title: `Webkamera på ${SITE}`,
-    description: 'Se hvordan det ser ut på Kvamskogen nå: ferske fjellkamerabilder og direktestrømmer fra Eikedalen og Furedalen.',
+    title: `Webkamera på ${SITE} – snø og skiføre nå`,
+    description: 'Se webkamera på Kvamskogen, målt snødybde, nysnø og snøvarsel. Fjellkamerabilder og direktestrømmer fra Eikedalen og Furedalen.',
   },
   marked: {
     path: '/marked',

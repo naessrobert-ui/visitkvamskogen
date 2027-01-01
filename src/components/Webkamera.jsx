@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { loadWildlifeCameras, WILDLIFE_CAMERA_DEFINITIONS } from '../lib/wildlifeCameras.js';
 import Link from './Link.jsx';
+import {SnowStatus} from './SnowOverview.jsx';
 
 // Sett til true for å skjule alle egne fjellkameraer ved driftsstans.
 const LOCAL_CAMERAS_PAUSED = false;
@@ -216,11 +217,8 @@ const Webkamera = () => {
           <strong>Våre egne fjellkameraer er midlertidig ute av drift.</strong> Vi har tekniske problemer med kameraene, men jobber med saken og håper å ha dem oppe igjen snart.
         </p>
       )}
-      <p style={{marginBottom:40, fontSize:14}}>
-        <Link to="/vaer" className="btn-ghost" style={{padding:0, fontSize:14, fontWeight:600}}>
-          Se også værvarsel for Kvamskogen →
-        </Link>
-      </p>
+      <SnowStatus/>
+
 
       {!LOCAL_CAMERAS_PAUSED && <section className="wildlife-camera-section" aria-labelledby="viltkamera-title">
         <div className="eyebrow summer"><span className="dot"/>Fjellkamera · siste bilder</div>

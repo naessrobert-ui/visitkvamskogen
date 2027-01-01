@@ -74,6 +74,7 @@ export const loadWildlifeCameras = async (client = supabase) => {
       avif: '',
       alt: `Bilde fra ${camera.name} på Kvamskogen`,
       received: receivedLabel(image.received_at),
+      receivedAt: image.received_at,
     });
   }
 
