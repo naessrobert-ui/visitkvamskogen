@@ -1,4 +1,4 @@
-import {GRID_URL,snowDepthDisplay,cm} from './snowOverview.js';
+import {GRID_URL,snowDepthDisplay,cm as formatSnowDepth} from './snowOverview.js';
 // Detaljert værside for de faste stedene, portert fra prisanalyse.no/ver/varsel.
 // Data kommer fra prisanalyse sine API-er (Yr, MET Nowcast/radar, Google, Frost),
 // som gir CORS-tilgang til visitkvamskogen.no. Siden tegnes imperativt som på
@@ -253,7 +253,7 @@ export function startVaerside(root, { sted, api = VAERSIDE_API, places = VAERSID
     if(STED!=='kvamskogen')return '';
     const s=SNODYBDE||{};
     const d=snowDepthDisplay(SNOGRID,s,DATA);
-    const deler=[`<span class="dy-now"><b>${cm(d.number)}</b> ${d.label.toLowerCase()}</span><span class="muted">${d.detail}${d.notice?' · '+d.notice:''}</span>`];
+    const deler=[`<span class="dy-now"><b>${formatSnowDepth(d.number)}</b> ${d.label.toLowerCase()}</span><span class="muted">${d.detail}${d.notice?' · '+d.notice:''}</span>`];
     if(Number.isFinite(s.saata_cm)&&s.saata_cm>=0) deler.push(`<span class="dy-saata"><b>${s.saata_cm} cm</b> på Såta <span class="muted">(800 moh, seNorge)</span></span>`);
     return `<div class="dybde">${deler.join('')}</div>`;
   }
