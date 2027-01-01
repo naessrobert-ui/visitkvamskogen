@@ -7,6 +7,8 @@ import TrailList from './components/TrailList.jsx';
 import Turforslag from './components/Turforslag.jsx';
 import WeatherForecast from './components/WeatherForecast.jsx';
 import Snovarsel from './components/Snovarsel.jsx';
+import Snokart from './components/Snokart.jsx';
+import SnokartLenke from './components/SnokartLenke.jsx';
 import SnovarselLenke from './components/SnovarselLenke.jsx';
 import Footer from './components/Footer.jsx';
 import AddActivityModal from './components/AddActivityModal.jsx';
@@ -389,6 +391,7 @@ const App = () => {
         {route === 'tur' && <TurDetalj slug={location.param}/>}
         {route === 'vinter' && (
           <>
+            <SnokartLenke/>
             <WinterGuide/>
             <TrailList/>
             <Skisentre/>
@@ -454,6 +457,7 @@ const App = () => {
               title="Været på Kvamskogen"
               text="Værvarselet gjelder Kvamskogen, om lag 455 moh. Øverst ser du hvor mye snø som er ventet de neste dagene, og om det kommer som snø, sludd eller regn. Du ser også om det regner de neste to timene med radar, Yr og Google side om side time for time, inntil 15 døgn fremover og en turvurdering. Med «Finn værluke» kan du søke deg frem til tørt vær som passer turen. Været på fjellet kan skifte raskt, så sjekk igjen rett før du drar."
             />
+            <SnokartLenke/>
             <SnovarselLenke/>
             <WeatherForecast/>
           </>
@@ -465,9 +469,11 @@ const App = () => {
               title="Snøvarsel for Kvamskogen"
               text="Hvor mye snø legger seg, og hvor mye smelter? Prognosen bygger på Yr de første ti døgnene og Google WeatherNext videre til 15 døgn, med startdybde fra målestasjonen. Velg høyde for å se forholdene lenger opp, for eksempel på Såta."
             />
+            <SnokartLenke/>
             <Snovarsel/>
           </>
         )}
+        {route === 'snokart' && <Snokart/>}
         {route === 'webkamera' && <Webkamera/>}
         {route === 'loype' && <TrailReports/>}
         {route === 'skiloyper' && <SkiTrails/>}

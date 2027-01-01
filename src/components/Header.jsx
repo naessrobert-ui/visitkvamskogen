@@ -18,7 +18,7 @@ const NAV = [
   { key: 'aktuelt', to: '/aktuelt', label: 'Aktuelt', also: ['sak'] },
   { key: 'aktiviteter', to: '/aktiviteter', label: 'Aktiviteter' },
   { key: 'turforslag', to: '/turforslag', label: 'Turforslag', also: ['tur'] },
-  { key: 'vinter', to: '/vinter', label: 'Vinter', also: ['loype', 'skiloyper', 'skisentre'] },
+  { key: 'vinter', to: '/vinter', label: 'Vinter', also: ['loype', 'skiloyper', 'skisentre', 'snokart'] },
   { key: 'vaer', to: '/vaer', label: 'Vær', weather: true },
   { key: 'webkamera', to: '/webkamera', label: 'Webkamera' },
   { key: 'marked', to: '/marked', label: 'Marked' },

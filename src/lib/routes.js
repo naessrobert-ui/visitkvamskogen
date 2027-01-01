@@ -33,6 +33,11 @@ export const PAGES = {
     title: `Vær på ${SITE} — varsel time for time`,
     description: 'Været på Kvamskogen: radar for de neste to timene, Yr og Google time for time, 15 døgn fremover og søk etter tørre værluker.',
   },
+  snokart: {
+    path: '/snokart',
+    title: 'Snøkart for Kvamskogen — snødybde og nysnø i fjellet',
+    description: 'Interaktivt snøkart for Kvamskogen, Byrkjefjell, Såta, Fuglafjellet, Byrkjesete, Myklavatnet og Torefjell. Se snødybde, nysnø, normal, snøtilstand og prognose fra seNorge/NVE.',
+  },
   snovarsel: {
     path: '/snovarsel',
     title: `Snøvarsel for ${SITE} — snødybde 15 døgn frem`,

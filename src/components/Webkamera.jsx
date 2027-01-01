@@ -228,9 +228,6 @@ const Webkamera = () => {
         <p className="lede">
           Kameraene sender bilder jevnlig. Nye bilder hentes hver time mellom kl. 06 og 23, og siste bilde vises først.
         </p>
-        <p className="wildlife-camera-notice wildlife-camera-notice--page" role="status">
-          <strong>Kameraet mot Såta er i drift igjen. Nytt kamera mot Byrkjefjell.</strong> Kameraene i Møddalen og mot Steinskvanndalen er fortsatt ute av drift. Vi jobber med å få dem i gang igjen.
-        </p>
         <div className="wildlife-camera-grid" style={wildlifeCameras.length === 1 ? {maxWidth:'min(100%, 720px)'} : undefined}>
           {wildlifeCameras.map((camera) => <WildlifeCamera key={camera.id} camera={camera}/>) }
         </div>

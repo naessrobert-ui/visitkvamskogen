@@ -15,6 +15,7 @@ on:
       - Oppdater FINN-annonser Kvamskogen
       - Oppdater Kvamskogen-mediesaker
       - Hent viltkamerabilder
+      - Oppdater snøkart Kvamskogen
     types: [completed]
 
 permissions:

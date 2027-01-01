@@ -16,6 +16,8 @@ const WINTER_AREAS = [
   {
     icon: 'mountain',
     title: 'Toppturer',
+    action: 'Se snøkartet',
+    route: 'snokart',
     kicker: 'Høyere fjell',
     image: '/assets/photos/winter/saata-nysno-toppturarar.webp',
     body: 'Kvamskogen har flere klassiske topper for erfarne skifolk. Vær, skredfare og sikt må alltid vurderes før avgang.',
