@@ -1,14 +1,10 @@
-import { snowTakeoverActive, SNOW_STORY_ID } from './Hero.jsx';
 import EGNE_SAKER from '../data/aktuelt_saker.json';
 import Icon from './Icons.jsx';
 import Link from './Link.jsx';
 import { SAK_PATH_PREFIX, formatDate } from '../lib/aktueltFeed.js';
 
 // Styres med id slik at forsiden viser det redaksjonen velger, ikke bare nyeste sak.
-// Vis en annen datert sak mens snøvarselet står i hero.
-const TEASER_ID = snowTakeoverActive()
-  ? 'loypeprepareringen-har-startet-2026'
-  : SNOW_STORY_ID;
+const TEASER_ID = 'over-to-meter-sno-i-hoyden-nyttaarsdag-2027';
 
 const HomeNewsTeaser = () => {
   const story = EGNE_SAKER.find((item) => item.id === TEASER_ID);

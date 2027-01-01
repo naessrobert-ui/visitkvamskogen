@@ -1,5 +1,19 @@
 [
   {
+    "id": "over-to-meter-sno-i-hoyden-nyttaarsdag-2027",
+    "type": "Nyhet",
+    "date": "2027-01-01",
+    "section": "Vær",
+    "image": "/assets/photos/winter/nyttaarsdag-2027-byrkjefjell.jpg",
+    "imageCredit": "Utsikt mot Byrkjefjell, mottatt nyttårsdag kl. 08.59. Kameraets klokke går én time foran.",
+    "shareImage": "/assets/photos/winter/nyttaarsdag-2027-byrkjefjell.jpg",
+    "title": "Over to meter snø i høyden på Kvamskogen!",
+    "lede": "Det nye snøkartet vårt viser store forskjeller mellom snømengdene nede ved veien og oppe på fjellet. Mens målestasjonen på 500 moh. sist målte 33 cm, anslår seNorge over to meter snø i området rundt Fuglafjellet.",
+    "body": "## Beregnet snødybde på nyttårsdag\n\n| Sted | Beregnet snødybde |\n| --- | ---: |\n| Fuglafjellet | 211 cm |\n| Iendafjellet | 194 cm |\n| Tveitakvitingen | 181 cm |\n| Høganova | 157 cm |\n| Byrkjefjell | 74 cm |\n| Såta | 66 cm |\n| Mødalsgrenda | 46 cm |\n\nMye av snøen har dessuten kommet i romjulen. På Fuglafjellet beregner seNorge hele 114 cm nysnø siste uke, mens det på Tveitakvitingen har falt 88 cm. Det er altså mye fersk snø i fjellet!\n\nNysnøen er gjerne mindre kompakt enn eldre snø, men vind og temperatur kan gi store lokale forskjeller. Vær derfor oppmerksom på at snødybden ikke alene forteller hvor gode skiforholdene er. Sjekk alltid skredvarselet før toppturen.\n\nTallene er modellberegninger og prognoser fra seNorge/NVE for områder på én kvadratkilometer, ikke faktiske målinger på fjelltoppene. Tabellen viser originalverdiene fra seNorge 1. januar 2027, avrundet til nærmeste centimeter. Siste faktiske måling ved målestasjonen (500 moh.) var 33 cm den 31. desember kl. 10.00.\n\n## Utforsk det nye snøkartet vårt\n\nPå kartet kan du se snødybde, nysnø og prognoser rundt akkurat ditt turmål.",
+    "ctaUrl": "/snokart/",
+    "ctaLabel": "Åpne det interaktive snøkartet"
+  },
+  {
     "id": "loyper-og-nysno-til-nyttaar-2026",
     "type": "Nyhet",
     "date": "2026-12-31",
