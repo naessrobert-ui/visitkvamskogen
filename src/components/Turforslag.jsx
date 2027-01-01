@@ -8,6 +8,7 @@ import { pathFor } from '../lib/routes.js';
 import { isWinterTourSeason } from '../lib/season.js';
 import WinterGuide from './WinterGuide.jsx';
 import TrailList from './TrailList.jsx';
+import '../styles/featured-peak.css';
 
 const INNSENDING = [
   'Startsted eller møtested',
@@ -66,7 +67,7 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
     <section className="trail-suggestions-page">
       <div className="container">
         <div className="trail-suggestions-hero">
-          <div>
+          <div className="trail-suggestions-intro">
             <div className={winterNow ? "eyebrow winter" : "eyebrow summer"}><span className="dot"/>{winterNow ? "Turforslag · Vinter" : "Turforslag"}</div>
             <h1>{winterNow ? "Hvor går skituren i dag?" : "Finn en tur som passer dagen."}</h1>
             <p>
@@ -75,10 +76,18 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
             <div className="trail-suggestions-actions">
               <button className="btn btn-primary" type="button" onClick={() => scrollToId(winterNow ? 'vinterturer' : 'turene')}>{winterNow ? "Se skiturene" : "Se turene"}</button>
               <button className="btn btn-secondary" type="button" onClick={onAdd}>Del turen din</button>
-              <Link className="btn-ghost" to="/byrkjefjell/">Byrkjefjell →</Link>
               {winterNow && <Link className="btn-ghost" to="/skiloyper">Sjekk løypekartet →</Link>}
             </div>
           </div>
+          <Link className="trail-featured-peak" to="/byrkjefjell/" aria-label="Les om Byrkjefjell: webkamera, snødybde, værvarsel og turkart">
+            <img src="/assets/photos/winter/nyttaarsdag-2027-byrkjefjell-sol.jpg" alt="Sol på den snøkledde fjellsiden mot Byrkjefjell" width="1280" height="960" loading="lazy"/>
+            <div className="trail-featured-peak-body">
+              <span className="eyebrow winter"><span className="dot"/>Utvalgt turmål · 1 047 moh.</span>
+              <h2>Byrkjefjell</h2>
+              <p>Planlegg toppturen: siste webkamerabilde, snødybde, værvarsel på toppen og turkart.</p>
+            </div>
+            <span className="trail-featured-peak-cta">Se Byrkjefjell <Icon name="arrow-right" size={16}/></span>
+          </Link>
           <div className="trail-submit-panel" id="foresla-tur">
             <span>Tips fra turgåere</span>
             <h2>Har du vært på tur i dag?</h2>
