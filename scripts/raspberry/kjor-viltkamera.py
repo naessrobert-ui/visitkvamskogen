@@ -130,12 +130,12 @@ def search_uids(mailbox, state, uidvalidity, lookback_days):
 
 
 def raw_message_for_uid(mailbox, uid):
-    status, fetched = mailbox.uid("fetch", uid, "(RFC822)")
+    status, fetched = mailbox.uid("fetch", uid, "(RFC822 INTERNALDATE)")
     if status != "OK" or not fetched:
         raise RuntimeError(f"Kunne ikke hente Gmail-melding med UID {uid.decode('ascii')}")
     for item in fetched:
         if isinstance(item, tuple) and len(item) > 1:
-            return item[1]
+            return item[1], CORE.imap_received_at(fetched)
     raise RuntimeError(f"Gmail-melding med UID {uid.decode('ascii')} manglet innhold")
 
 
@@ -146,6 +146,9 @@ def process_result(result):
 
 
 def main():
+    if sys.argv[1:] not in ([], ["--backfill-cam000"]):
+        raise RuntimeError("Ukjent parameter")
+    backfill_cam000 = sys.argv[1:] == ["--backfill-cam000"]
     gmail_address = CORE.required_env("GMAIL_ADDRESS")
     gmail_app_password = CORE.required_env("GMAIL_APP_PASSWORD").replace(" ", "")
     supabase = Supabase(CORE.required_env("SUPABASE_URL"), supabase_key())
@@ -168,17 +171,27 @@ def main():
 
         uidvalidity = mailbox_value(mailbox, "UIDVALIDITY")
         uidnext = int(mailbox_value(mailbox, "UIDNEXT"))
-        uids, incremental = search_uids(mailbox, state, uidvalidity, lookback_days)
+        if backfill_cam000:
+            # Ingen endring i ordinær UID-status; bare trygge CAM000-bilder.
+            status, data = mailbox.uid("search", None, "SINCE", "01-Jan-2027", "SUBJECT", "VKUP")
+            if status != "OK":
+                raise RuntimeError("Gmail-søket etter CAM000 mislyktes")
+            uids = data[0].split() if data and data[0] else []
+            incremental = False
+        else:
+            uids, incremental = search_uids(mailbox, state, uidvalidity, lookback_days)
 
         for uid in uids:
             kwargs = {"reclassify_since": reclassify_since} if reclassify_since else {}
-            result = CORE.process_message(supabase, raw_message_for_uid(mailbox, uid), **kwargs)
+            raw_message, imap_time = raw_message_for_uid(mailbox, uid)
+            result = CORE.process_message(supabase, raw_message, imap_time=imap_time, only_cam000=backfill_cam000, **kwargs)
             uploaded, reclassified = process_result(result)
             total_uploaded += uploaded
             total_reclassified += reclassified
-            save_state(state_path, uidvalidity, int(uid))
+            if not backfill_cam000:
+                save_state(state_path, uidvalidity, int(uid))
 
-        if not incremental and (not uids or int(uids[-1]) < uidnext - 1):
+        if not backfill_cam000 and not incremental and (not uids or int(uids[-1]) < uidnext - 1):
             save_state(state_path, uidvalidity, uidnext - 1)
 
     print(

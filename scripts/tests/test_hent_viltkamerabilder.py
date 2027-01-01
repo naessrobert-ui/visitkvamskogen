@@ -1,5 +1,8 @@
 import importlib.util
 import unittest
+import os
+import hashlib
+from unittest.mock import patch
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -32,8 +35,8 @@ class RecordingSupabase:
     def processed_image(self, message_id, attachment_index):
         return self.existing_image
 
-    def update_camera_id(self, image_id, camera_id):
-        self.camera_updates.append((image_id, camera_id))
+    def update_camera_id(self, image_id, camera_id, received_at=None):
+        self.camera_updates.append((image_id, camera_id) if received_at is None else (image_id, camera_id, received_at))
 
     def upload(self, path, content, mime_type):
         self.uploads.append((path, content, mime_type))
@@ -139,6 +142,77 @@ class ProcessMessageTests(unittest.TestCase):
         other = RecordingSupabase()
         MODULE.process_message(other, message.as_bytes())
         self.assertEqual(other.metadata[0]["camera_id"], "byrkjefjell")
+
+    @patch.object(MODULE, "CAM000_FIRST_SHA256", hashlib.sha256(JPEG_CONTENT).hexdigest())
+    @patch.dict(os.environ, {"WILDLIFE_BYRKJEFJELL_DEVICE_ID": "CAM000", "WILDLIFE_BYRKJEFJELL_ENABLE_SINCE": "2027-01-01T06:00:00+00:00"})
+    def test_cam000_accepts_only_verified_new_frames_and_uses_imap_receipt(self):
+        filename = "VKUP2027-0101-081216_000147.JPG"
+        subject = filename
+        received = MODULE.datetime(2027, 1, 1, 6, 12, tzinfo=MODULE.timezone.utc)
+        for name, message_subject, sender, body, content, matches in (
+            (filename, subject, MODULE.CAM000_SENDER, "CamID:CAM000\nBattery:49%\nMode:Timelapse", JPEG_CONTENT, True),
+            ("VKUP2027-0101-101216_000148.JPG", "VKUP2027-0101-101216_000148.JPG", MODULE.CAM000_SENDER, "CamID:CAM000", JPEG_CONTENT, True),
+            ("VKUP2026-1231-124536_000143.JPG", "VKUP2026-1231-124536_000143.JPG", MODULE.CAM000_SENDER, "CamID:CAM000", JPEG_CONTENT, False),
+            ("VKUP2027-0101-010940_000146.JPG", "VKUP2027-0101-010940_000146.JPG", MODULE.CAM000_SENDER, "CamID:CAM000", JPEG_CONTENT, False),
+            (filename, subject, "unverified@example.com", "CamID:CAM000", JPEG_CONTENT, False),
+            (filename, subject, MODULE.CAM000_SENDER, "CamID:CAM004", JPEG_CONTENT, False),
+            ("unrelated.JPG", subject, MODULE.CAM000_SENDER, "CamID:CAM000", JPEG_CONTENT, False),
+            (filename, "Fwd: " + subject, MODULE.CAM000_SENDER, "CamID:CAM000", JPEG_CONTENT, False),
+            (filename, subject, MODULE.CAM000_SENDER, "CamID:CAM000", b"not-a-jpeg", False),
+        ):
+            with self.subTest(name=name, subject=message_subject, body=body):
+                message = EmailMessage()
+                message.set_content(body)
+                message["Subject"] = message_subject
+                message["From"] = sender
+                message["Date"] = "Fri, 01 Jan 2027 08:12:16 +0800"
+                message["Received"] = "from camera by smtp.gmail.com with ESMTPSA; Fri, 01 Jan 2027 06:12:00 +0000"
+                message.add_attachment(content, maintype="image", subtype="jpeg", filename=name)
+                fresh = RecordingSupabase()
+                MODULE.process_message(fresh, message.as_bytes(), imap_time=received)
+                self.assertEqual(fresh.metadata[0]["camera_id"], MODULE.CAM000_ID if matches else "kamera-01")
+                backfill = RecordingSupabase({"id": "one", "camera_id": "kamera-01"})
+                MODULE.process_message(backfill, message.as_bytes(), imap_time=received, only_cam000=True)
+                self.assertEqual(backfill.camera_updates, [("one", MODULE.CAM000_ID, received)] if matches else [])
+                self.assertEqual(backfill.uploads, [])
+                if matches:
+                    self.assertEqual(fresh.metadata[0]["received_at"], received.isoformat())
+                    other_camera = RecordingSupabase({"id": "old", "camera_id": "byrkjefjell"})
+                    MODULE.process_message(other_camera, message.as_bytes(), only_cam000=True)
+                    self.assertEqual(other_camera.camera_updates, [])
+
+    @patch.object(MODULE, "CAM000_FIRST_SHA256", hashlib.sha256(JPEG_CONTENT).hexdigest())
+    def test_gmail_smtp_received_timestamp_preferred_to_camera_clock_and_internaldate(self):
+        message = EmailMessage()
+        message["From"] = MODULE.CAM000_SENDER
+        message["Subject"] = "VKUP2027-0101-081216_000147.JPG"
+        message["Date"] = "Fri, 01 Jan 2027 08:12:34 +0800"
+        message["Received"] = "from camera by smtp.gmail.com with ESMTPSA; Thu, 31 Dec 2026 22:12:37 -0800 (PST)"
+        message.set_content("CamID:CAM000")
+        message.add_attachment(JPEG_CONTENT, maintype="image", subtype="jpeg", filename=message["Subject"])
+        wrong_internaldate = MODULE.datetime(2027, 1, 1, 0, 12, 34, tzinfo=MODULE.timezone.utc)
+        fresh = RecordingSupabase()
+        MODULE.process_message(fresh, message.as_bytes(), imap_time=wrong_internaldate)
+        self.assertEqual(fresh.metadata[0]["received_at"], "2027-01-01T06:12:37+00:00")
+
+    @patch.dict(os.environ, {"WILDLIFE_BYRKJEFJELL_DEVICE_ID": "", "WILDLIFE_BYRKJEFJELL_ENABLE_SINCE": ""})
+    def test_future_requires_unique_device_or_explicit_optin(self):
+        message = EmailMessage()
+        message["From"] = MODULE.CAM000_SENDER
+        message["Subject"] = "VKUP2027-0101-101216_000148.JPG"
+        message["Received"] = "from camera by smtp.gmail.com with ESMTPSA; Fri, 01 Jan 2027 08:12:37 +0000"
+        message.set_content("CamID:CAM000")
+        self.assertFalse(MODULE.cam000_message(message, message["Subject"]))
+        with patch.dict(os.environ, {"WILDLIFE_BYRKJEFJELL_DEVICE_ID": "BYRKJE", "WILDLIFE_BYRKJEFJELL_ENABLE_SINCE": "2027-01-01T08:00:00Z"}):
+            self.assertFalse(MODULE.cam000_message(message, message["Subject"]))
+            message.set_content("CamID:BYRKJE")
+            self.assertTrue(MODULE.cam000_message(message, message["Subject"]))
+        with patch.dict(os.environ, {"WILDLIFE_BYRKJEFJELL_DEVICE_ID": "BYRKJE", "WILDLIFE_BYRKJEFJELL_ENABLE_SINCE": "2027-01-01T09:00:00Z"}):
+            self.assertFalse(MODULE.cam000_message(message, message["Subject"]))
+
+    def test_imap_receipt_timestamp(self):
+        response = [(b'5 (UID 149 INTERNALDATE "01-Jan-2027 07:12:34 +0100" RFC822 {100}', b'message')]
+        self.assertEqual(MODULE.imap_received_at(response), MODULE.datetime(2027, 1, 1, 6, 12, 34, tzinfo=MODULE.timezone.utc))
 
     def test_reclassifies_recent_processed_image_from_sender(self):
         message = message_with_attachment(JPEG_CONTENT, "PICT_20260830_1956.jpg", "image", "jpeg")

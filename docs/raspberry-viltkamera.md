@@ -85,3 +85,35 @@ For bilder én gang i timen er systemd-timeren enklere, rimeligere og lettere å
 
 - [Gmail API push notifications](https://developers.google.com/workspace/gmail/api/guides/push)
 - [Supabase API keys](https://supabase.com/docs/guides/getting-started/api-keys)
+
+## Nytt Byrkjefjell-kamera
+
+Ny ID i portalen er `byrkjefjell-cam000`. Eldre private testbilder skal ikke
+flyttes eller publiseres. Første ramme (`VKUP2027-0101-081216_000147.JPG`)
+godtas bare med verifisert SHA-256, avsender, CAM000 i meldingsteksten, korrekt
+vedlegg og autentisert Gmail SMTP-mottak. Alle senere bilder krever eksplisitt
+aktivering i `/etc/visitkvamskogen/viltkamera.env`:
+
+```ini
+WILDLIFE_BYRKJEFJELL_DEVICE_ID=BYRKJE
+WILDLIFE_BYRKJEFJELL_ENABLE_SINCE=2027-01-01T08:00:00+01:00
+```
+
+Bruk faktisk ID som er bekreftet i neste e-post, og godkjent starttid. CAM000
+kan brukes midlertidig hvis dette er eneste generiske CAM000 på denne kontoen.
+Ved ny montering eller annet kamera må publisering stoppes eller kamera-ID endres.
+Gmail SMTP-tid brukes, ikke kameraets egen klokke eller feil tidssone i Date.
+
+Etter oppdatering av programfiler kan manglende godkjente bilder importeres
+uten å endre eksisterende UID-status eller andre kameraer:
+
+```sh
+sudo systemctl stop hent-viltkamerabilder.timer
+sudo systemctl stop hent-viltkamerabilder.service
+sudo systemd-run --wait --collect --uid=visitkvamskogen --gid=visitkvamskogen \
+  --property=EnvironmentFile=/etc/visitkvamskogen/viltkamera.env \
+  /usr/bin/python3 /opt/visitkvamskogen/scripts/raspberry/kjor-viltkamera.py --backfill-cam000
+sudo systemctl start hent-viltkamerabilder.timer
+```
+
+Utvid kun eksisterende lesepolicy med ny ID: `supabase/byrkjefjell_cam000.sql`.

@@ -9,6 +9,12 @@ export const WILDLIFE_CAMERA_DEFINITIONS = [
     rotation: 1.5,
   },
   {
+    id: 'byrkjefjell-cam000',
+    name: 'Utsikt mot Byrkjefjell',
+    description: 'Nytt fjellkamera mot Byrkjefjell. Stillbilder fra kameraet, ikke direktestrøm.',
+    rotation: 0,
+  },
+  {
     id: 'moddalen',
     name: 'Møddalen mot Såta',
     description: 'Kamera i Møddalen med utsikt oppover mot Såta.',
@@ -31,31 +37,33 @@ const receivedLabel = (value) => {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
-  })} kl. ${date.toLocaleTimeString('no-NO', { hour: '2-digit', minute: '2-digit' })}`;
+    timeZone: 'Europe/Oslo',
+  })} kl. ${date.toLocaleTimeString('no-NO', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Oslo' })}`;
 };
 
-export const loadWildlifeCameras = async () => {
+export const loadWildlifeCameras = async (client = supabase) => {
   const cameras = new Map(WILDLIFE_CAMERA_DEFINITIONS.map((camera) => [
     camera.id,
     { ...camera, images: [] },
   ]));
 
-  if (!hasSupabaseConfig || !supabase) return [...cameras.values()];
+  if (!client || (client === supabase && !hasSupabaseConfig)) return [...cameras.values()];
 
-  const { data, error } = await supabase
+  // Hvert aktivt kamera får sin egen historikk, også når andre sender oftere.
+  const responses = await Promise.all(WILDLIFE_CAMERA_DEFINITIONS.filter((camera) => !camera.paused).map((camera) => client
     .from('wildlife_camera_images')
     .select('id,camera_id,image_path,received_at')
-    .in('camera_id', WILDLIFE_CAMERA_DEFINITIONS.map((camera) => camera.id))
+    .eq('camera_id', camera.id)
     .order('received_at', { ascending: false })
-    .limit(48);
-
+    .limit(12)));
+  const error = responses.find((response) => response.error)?.error;
   if (error) throw error;
 
-  for (const image of data || []) {
+  for (const image of responses.flatMap((response) => response.data || [])) {
     const camera = cameras.get(image.camera_id);
     if (!camera || camera.images.length >= 12) continue;
 
-    const { data: publicUrl } = supabase.storage
+    const { data: publicUrl } = client.storage
       .from('wildlife-camera-images')
       .getPublicUrl(image.image_path);
     if (!publicUrl?.publicUrl) continue;
