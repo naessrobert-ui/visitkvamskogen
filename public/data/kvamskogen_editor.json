@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T13:44:34+00:00",
+  "generated_at": "2027-01-01T21:22:14+00:00",
   "model": "gpt-5.4-mini",
   "source": "fallback etter API-feil",
   "summary": "Redaktørfilen er laget fra kilde, dato og viktighetsscore. Legg inn OPENAI_API_KEY for språk- og vinklingsvurdering.",
   "rotation_seed": 2027001,
   "lead_story": {
     "id": "",
-    "title": "Kan få reglar for reklameskilt",
+    "title": "Kan få eigne reglar for reklameskilt",
     "url": "https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104",
     "source": "hf.no",
     "reason": "Kildescore 5 for hf.no; Temaord: veg",
@@ -46,12 +46,12 @@
       "priority_score": 5
     },
     {
-      "id": "",
-      "title": "Værvarsel for Kvamskogen",
-      "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true",
-      "source": "tv2.no",
-      "reason": "Kildescore 5 for tv2.no",
-      "angle": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.",
+      "id": "sno-i-romjulen-2026",
+      "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Prioritert etter kilde, dato og lokale temaord.",
+      "angle": "Nå antyder snøprognosen rundt en halv meter snø på Kvamskogen ved nyttår. Høyere opp i fjellet kan det bli enda mer. Etter snøfallet kan nyttårsaften by på minusgrader og oppholdsvær.",
       "lede": "",
       "priority_score": 5
     }

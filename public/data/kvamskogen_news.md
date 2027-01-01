@@ -2,9 +2,9 @@
 
 ## Viktig nå
 
-### Kan få reglar for reklameskilt
+### Kan få eigne reglar for reklameskilt
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-31T15:00:56+00:00
 - Lenke: https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104
 - Bilde: https://image.hf.no/402109.jpg?imageId=402109&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
@@ -65,25 +65,15 @@
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
 
-### Kan få reglar for reklameskilt
+### Kan få eigne reglar for reklameskilt
 - Kilde: hf.no
-- Feed: Google Alerts RSS
+- Feed: Hordaland Folkeblad nyhende
 - Publisert: 2026-12-31T15:00:56+00:00
 - Lenke: https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104
 - Bilde: https://image.hf.no/402109.jpg?imageId=402109&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
 - Kort sammendrag/snippet: Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.
 - Viktighetsscore: 6
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no; Temaord: veg
-
-### Værvarsel for Kvamskogen
-- Kilde: tv2.no
-- Feed: Google Alerts RSS
-- Publisert: 2026-12-31T08:55:10+00:00
-- Lenke: https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true
-- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg
-- Kort sammendrag/snippet: Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Politiet: – Slagsmål, klage på køyring og helseoppdrag
 - Kilde: hf.no

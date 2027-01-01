@@ -13,7 +13,7 @@
     "importance_reason": "Kildescore 5 for hf.no"
   },
   {
-    "title": "Kan få reglar for reklameskilt",
+    "title": "Kan få eigne reglar for reklameskilt",
     "url": "https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104",
     "source": "hf.no",
     "snippet": "Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.",
@@ -21,22 +21,9 @@
     "found_date": "2027-01-01",
     "published_at": "2026-12-31T15:00:56+00:00",
     "source_group": "core",
-    "feed_source": "Google Alerts RSS",
+    "feed_source": "Hordaland Folkeblad nyhende",
     "importance_score": 6,
     "importance_reason": "Kildescore 5 for hf.no; Temaord: veg"
-  },
-  {
-    "title": "Værvarsel for Kvamskogen",
-    "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true",
-    "source": "tv2.no",
-    "snippet": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.",
-    "image_url": "https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy.svg",
-    "found_date": "2027-01-01",
-    "published_at": "2026-12-31T08:55:10+00:00",
-    "source_group": "bonus",
-    "feed_source": "Google Alerts RSS",
-    "importance_score": 5,
-    "importance_reason": "Kildescore 5 for tv2.no"
   },
   {
     "title": "Politiet: – Slagsmål, klage på køyring og helseoppdrag",
