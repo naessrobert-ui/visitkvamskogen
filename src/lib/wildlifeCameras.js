@@ -5,13 +5,13 @@ export const WILDLIFE_CAMERA_DEFINITIONS = [
   {
     id: 'modalen',
     name: 'Utsikt mot Såta',
-    description: 'Utsikt mot Såta, oppdatert med et nytt bilde én gang i døgnet.',
+    description: 'Stillbilder mot Såta, oppdateres når kameraet sender nye bilder.',
     rotation: 1.5,
   },
   {
     id: 'byrkjefjell-cam000',
     name: 'Utsikt mot Byrkjefjell',
-    description: 'Nytt fjellkamera mot Byrkjefjell. Stillbilder fra kameraet, ikke direktestrøm.',
+    description: 'Stillbilder mot Byrkjefjell, oppdateres når kameraet sender nye bilder.',
     rotation: 0,
   },
   {

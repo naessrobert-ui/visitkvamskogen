@@ -223,9 +223,9 @@ const Webkamera = () => {
 
       {!LOCAL_CAMERAS_PAUSED && <section className="wildlife-camera-section" aria-labelledby="viltkamera-title">
         <div className="eyebrow summer"><span className="dot"/>Fjellkamera · siste bilder</div>
-        <h2 id="viltkamera-title">Akkurat nå på Kvamskogen.</h2>
+        <h2 id="viltkamera-title">Siste bilder fra Kvamskogen.</h2>
         <p className="lede">
-          Kameraene sender bilder jevnlig. Nye bilder hentes hver time mellom kl. 06 og 23, og siste bilde vises først.
+          Vi sjekker om det er kommet nye bilder hver time mellom kl. 06 og 23. Siste mottatte bilde vises først, med tidspunkt for mottak.
         </p>
         <div className="wildlife-camera-grid" style={wildlifeCameras.length === 1 ? {maxWidth:'min(100%, 720px)'} : undefined}>
           {wildlifeCameras.map((camera) => <WildlifeCamera key={camera.id} camera={camera}/>) }
