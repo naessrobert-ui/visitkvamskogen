@@ -1,0 +1,54 @@
+.peak-page {padding-top:42px;padding-bottom:52px;max-width:1280px}
+.peak-page h1 {font-family:var(--font-display);font-weight:500;font-size:clamp(40px,5.2vw,70px);letter-spacing:-.04em;line-height:1;margin:8px 0 14px}
+.peak-intro {font-size:17px;color:var(--color-fg-muted);line-height:1.55;max-width:78ch;margin:0 0 22px}
+.peak-grid {display:grid;gap:18px;align-items:stretch;margin:0 0 20px}
+.peak-top {grid-template-columns:1.5fr 1fr}
+.peak-data,.peak-tour {grid-template-columns:1fr 1fr}
+.peak-camera {margin:0;background:#fff;border:1px solid var(--color-border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.peak-camera>a {display:flex;flex:1;min-height:240px;background:var(--fjord-100)}
+.peak-camera img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;max-height:420px}
+.peak-camera figcaption {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;padding:12px 14px;font-size:13px;color:var(--color-fg-muted)}
+.peak-camera figcaption small {display:block;font-size:12px;margin-top:4px}
+.peak-page a:not(.btn) {color:var(--fjord-700);text-underline-offset:3px}
+.peak-panel {padding:20px;border-radius:14px;border:1px solid var(--color-border);background:var(--color-bg-elevated);min-width:0}
+.peak-snow {background:#eff6fa;border-color:var(--fjord-100);display:flex;flex-direction:column;justify-content:center}
+.peak-panel h2,.peak-share h2 {font-family:var(--font-display);font-weight:500;font-size:clamp(24px,3vw,34px);line-height:1.15;margin:4px 0 9px;letter-spacing:-.025em}
+.peak-panel p {font-size:14px;color:var(--color-fg-muted);line-height:1.55}
+.peak-source {margin:0 0 12px;font-size:12px!important}
+.peak-metrics {display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.peak-metrics div {background:#fff;border:1px solid var(--fjord-100);border-radius:9px;padding:12px}
+.peak-metrics dt {font-weight:600;font-size:12px}
+.peak-metrics dd {font-weight:700;font-size:clamp(25px,3vw,36px);color:var(--fjord-700);margin:3px 0 0}
+.peak-note {font-size:12px!important;line-height:1.5;color:var(--color-fg-muted)}
+.peak-warning {padding:13px 16px;border-left:4px solid var(--sol-600);background:var(--sol-50);border-radius:5px;font-size:14px;line-height:1.5;margin:0 0 20px}
+.peak-table {width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.peak-table th,.peak-table td {padding:9px 5px;border-bottom:1px solid var(--color-border);text-align:right}
+.peak-table th:first-child {text-align:left}
+.peak-table thead th {background:var(--fjord-100);font-size:12px}
+.peak-table tbody th {font-weight:500}
+.peak-table td:nth-child(2) {font-weight:650;color:var(--fjord-700)}
+.peak-tour-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.peak-tour-facts div {background:var(--granskog-50);padding:10px;border-radius:7px}
+.peak-tour-facts dt {font-size:11px;font-weight:600}
+.peak-tour-facts dd {font-size:22px;font-weight:650;margin:4px 0 0;color:var(--granskog-700)}
+.peak-map-wrap {border:1px solid var(--color-border);border-radius:14px;overflow:hidden;background:white}
+.peak-map {height:350px;position:relative;z-index:0}
+.peak-map-wrap p {margin:11px;font-size:12px;color:var(--color-fg-muted)}
+.peak-share {display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--granskog-50);border-radius:14px;padding:20px;margin-bottom:20px}
+.peak-share p {font-size:14px;margin:6px 0}
+.peak-links {padding-top:10px}
+@media (max-width:760px) {
+ .peak-page {padding-top:22px;padding-bottom:30px}
+ .peak-grid {grid-template-columns:1fr;gap:12px;margin-bottom:14px}
+ .peak-intro {font-size:14px}
+ .peak-camera>a {min-height:0}
+ .peak-camera img {max-height:290px}
+ .peak-panel {padding:14px}
+ .peak-metrics div {padding:9px}
+ .peak-metrics dd {font-size:26px}
+ .peak-panel .btn {white-space:normal;font-size:13px;line-height:1.4}
+ .peak-table {font-size:12px}
+ .peak-table th,.peak-table td {padding:8px 3px}
+ .peak-map {height:265px}
+ .peak-share {flex-direction:column;align-items:stretch}
+}

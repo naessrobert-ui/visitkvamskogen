@@ -73,7 +73,7 @@ const WinterGuide = ({ compact = false }) => (
               </div>
               <p>{area.body}</p>
               <ul>
-                {area.places.map((place) => <li key={place}>{place}</li>)}
+                {area.places.map((place) => <li key={place}>{place === 'Byrkjefjell' ? <Link to="/byrkjefjell/">Byrkjefjell →</Link> : place}</li>)}
               </ul>
               {area.route && (
                 <Link className="btn-ghost" to={pathFor(area.route)}>

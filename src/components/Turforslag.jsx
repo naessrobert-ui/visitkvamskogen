@@ -75,6 +75,7 @@ const Turforslag = ({ onAdd, suggestions = [] }) => {
             <div className="trail-suggestions-actions">
               <button className="btn btn-primary" type="button" onClick={() => scrollToId(winterNow ? 'vinterturer' : 'turene')}>{winterNow ? "Se skiturene" : "Se turene"}</button>
               <button className="btn btn-secondary" type="button" onClick={onAdd}>Del turen din</button>
+              <Link className="btn-ghost" to="/byrkjefjell/">Byrkjefjell →</Link>
               {winterNow && <Link className="btn-ghost" to="/skiloyper">Sjekk løypekartet →</Link>}
             </div>
           </div>

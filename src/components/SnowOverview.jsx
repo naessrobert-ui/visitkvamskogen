@@ -93,7 +93,7 @@ export function SnowDepthTable(){
     <h2>Hvor mye snø er det i høyden?</h2>
     <p>Snødybde ved populære turmål på Kvamskogen{date?' · modellberegninger for '+dateLabel(date):''}. Originale seNorge-verdier for 1 km² ruter, ikke målinger på fjelltoppene. Kartets lokale målejustering kan gi litt andre tall.</p>
     {rows.length>0?<table className="snow-depth-table"><thead><tr><th scope="col">Sted</th><th scope="col">Snødybde</th><th scope="col">Nysnø<br/>modelldøgn</th><th scope="col">Rutens<br/>snitthøyde</th></tr></thead>
-      <tbody>{rows.map(r=><tr key={r.name}><th scope="row">{r.name}</th><td>{cm(r.depth)}</td><td>{cm(r.fresh)}</td><td>{r.alt===null?'–':Math.round(r.alt)+' m'}</td></tr>)}</tbody></table>:<p>Modellverdier ikke tilgjengelige ennå.</p>}
+      <tbody>{rows.map(r=><tr key={r.name}><th scope="row">{r.name==='Byrkjefjell'?<Link to="/byrkjefjell/">Byrkjefjell →</Link>:r.name}</th><td>{cm(r.depth)}</td><td>{cm(r.fresh)}</td><td>{r.alt===null?'–':Math.round(r.alt)+' m'}</td></tr>)}</tbody></table>:<p>Modellverdier ikke tilgjengelige ennå.</p>}
     <SnowLinks page="snokart"/>
   </div></section>;
 }

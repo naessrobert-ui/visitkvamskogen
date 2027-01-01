@@ -43,6 +43,12 @@ export const PAGES = {
     title: `Snø på ${SITE} – snødybde, nysnø og snøvarsel`,
     description: 'Hvor mye snø blir det på Kvamskogen? Prognose for snødybde, nysnø og smelting time for time og 15 døgn frem, også for Såta og høyere terreng.',
   },
+  byrkjefjell: {
+    path: '/byrkjefjell',
+    title: 'Byrkjefjell (1 047 moh.) – webkamera, snødybde, vær og topptur',
+    description: 'Se webkamera mot Byrkjefjell på Kvamskogen, snødybde og nysnø fra seNorge, værvarsel på toppen og turkart fra Jonshøgdi. Oppdatert automatisk.',
+    image: '/assets/photos/winter/nyttaarsdag-2027-byrkjefjell-sol.jpg',
+  },
   webkamera: {
     path: '/webkamera',
     title: `Webkamera på ${SITE} – snø og skiføre nå`,

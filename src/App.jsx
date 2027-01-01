@@ -8,6 +8,7 @@ import Turforslag from './components/Turforslag.jsx';
 import WeatherForecast from './components/WeatherForecast.jsx';
 import Snovarsel from './components/Snovarsel.jsx';
 import Snokart from './components/Snokart.jsx';
+import Byrkjefjell from './components/Byrkjefjell.jsx';
 import SnokartLenke from './components/SnokartLenke.jsx';
 import SnovarselLenke from './components/SnovarselLenke.jsx';
 import Footer from './components/Footer.jsx';
@@ -473,6 +474,7 @@ const App = () => {
           </>
         )}
         {route === 'snokart' && <Snokart/>}
+        {route === 'byrkjefjell' && <Byrkjefjell onAdd={() => setShowAddTrail(true)}/>}
         {route === 'webkamera' && <Webkamera/>}
         {route === 'loype' && <TrailReports/>}
         {route === 'skiloyper' && <SkiTrails/>}
@@ -518,6 +520,7 @@ const App = () => {
         <AddTrailModal
           onClose={() => setShowAddTrail(false)}
           onSubmit={addTrailSuggestion}
+          initialTitle={route === 'byrkjefjell' ? 'Tur til Byrkjefjell' : ''}
         />
       )}
     </div>

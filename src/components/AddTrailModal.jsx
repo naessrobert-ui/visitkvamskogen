@@ -3,12 +3,12 @@ import Icon from './Icons.jsx';
 import { TRAIL_LEVELS, TRAIL_SEASONS } from '../lib/trailSuggestions.js';
 import { isWinterTourSeason } from '../lib/season.js';
 
-const AddTrailModal = ({ onClose, onSubmit }) => {
+const AddTrailModal = ({ onClose, onSubmit, initialTitle = '' }) => {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [form, setForm] = useState({
-    title: '',
+    title: initialTitle,
     area: '',
     season: isWinterTourSeason() ? 'Vinter' : 'Sommer',
     level: 'Middels',

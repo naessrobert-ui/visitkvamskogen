@@ -105,6 +105,7 @@ const WildlifeCamera = ({ camera }) => {
         <div>
           <h3>{camera.name}</h3>
           <p>{camera.description}</p>
+          {camera.id === 'byrkjefjell-cam000' && <Link to="/byrkjefjell/" className="btn-ghost" style={{padding:0,fontSize:13}}>Snøforhold og tur til Byrkjefjell →</Link>}
         </div>
         <span className="wildlife-camera-count">
           {camera.images.length ? `${camera.images.length} ${camera.images.length === 1 ? 'bilde' : 'bilder'}` : 'Venter på bilde'}
