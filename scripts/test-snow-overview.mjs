@@ -27,3 +27,31 @@ const image={receivedAt:new Date(Date.now()-10000).toISOString()};
 const candidates=[{paused:true,images:[{receivedAt:new Date().toISOString()}]},{id:'ok',images:[image]}];
 assert.equal(newestCamera(candidates).camera.id,'ok');
 console.log('Snøoversikt: kildematching, null/0, foreldelse, fersk måling, prognose og kamera OK');
+
+const {snowDepthDisplay,latestStationTemperature,measurementTime}=await import('../src/lib/snowOverview.js');
+const modelGrid=structuredClone(grid);
+modelGrid.observation=null;
+const sample={frost_id:'SN50310',malt_cm:31,moh:500,malt_tid:new Date(now-3600000).toISOString()};
+const detail=snowDepthDisplay(modelGrid,sample,null,now);
+assert.equal(detail.kind,'measured');assert.equal(detail.number,31);
+assert.match(detail.detail,/Målt i dag kl/);
+const reserve={...sample,malt_tid:new Date(now-12*3600000).toISOString()};
+const reserveView=snowDepthDisplay(modelGrid,reserve,null,now);
+assert.equal(reserveView.kind,'reserve');assert.equal(reserveView.number,31);assert.match(reserveView.notice,/Venter på ny/);
+const stationWeather={place:{id:'kvamskogen'},observed:{station:'Kvamskogen - Jonshøgdi'},today:[
+ {past:true,time:new Date(now-2*3600000).toISOString(),obs_temp:1.2},
+ {past:true,time:new Date(now-3600000).toISOString(),obs_temp:-2.8},
+ {past:false,time:new Date(now+3600000).toISOString(),temp:8,obs_temp:8}
+]};
+assert.equal(latestStationTemperature(stationWeather,now).temp,-2.8);
+assert.match(snowDepthDisplay(modelGrid,reserve,stationWeather,now).notice,/plussgrader/);
+assert.equal(latestStationTemperature({...stationWeather,observed:{station:'annen'}},now),null);
+assert.equal(latestStationTemperature(stationWeather,now+5*3600000),null);
+assert.equal(latestStationTemperature({...stationWeather,today:[{past:true,time:sample.malt_tid,obs_temp:null,temp:12}]},now),null);
+const expired={...sample,malt_tid:new Date(now-49*3600000).toISOString()};
+const model=snowDepthDisplay(modelGrid,expired,null,now);assert.equal(model.kind,'model');assert.match(model.detail,/seNorge/);
+assert.equal(snowDepthDisplay(null,expired,null,now).number,null);
+assert.equal(snowDepthDisplay(modelGrid,{...sample,malt_cm:0},null,now).number,0);
+assert.equal(snowDepthDisplay(modelGrid,{...sample,malt_cm:null},null,now).kind,'model');
+assert.match(measurementTime(reserve.malt_tid,now),/i går|i dag/);
+console.log('Fersk/reserve/utløpt måling, 0 cm, ny modell, målt temperatur og mildvær OK');

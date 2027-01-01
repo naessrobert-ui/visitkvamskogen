@@ -1,12 +1,13 @@
 import {useEffect,useState} from 'react';
 import Link from './Link.jsx';
 import {loadWildlifeCameras} from '../lib/wildlifeCameras.js';
-import {GRID_URL,SNOW_API,cm,dateLabel,timeLabel,summarizeSnow,newestCamera} from '../lib/snowOverview.js';
+import {GRID_URL,SNOW_API,WEATHER_API,cm,dateLabel,measurementTime,summarizeSnow,newestCamera,snowDepthDisplay,latestStationTemperature} from '../lib/snowOverview.js';
 import '../styles/snow-overview.css';
 
-function useSnowData(){
+function useSnowData({station=false}={}){
   const [grid,setGrid]=useState(null);
   const [api,setApi]=useState(null);
+  const [weather,setWeather]=useState(null);
   const [now,setNow]=useState(Date.now);
   useEffect(()=>{
     let active=true;
@@ -15,19 +16,19 @@ function useSnowData(){
         const r=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(12000)});
         if(!r.ok) return;
         const data=await r.json();
-        if(active&&!data.error) set(data);
+        if(active&&!data.error){set(data);setNow(Date.now());}
       }catch{}
     };
     const refresh=()=>{
       setNow(Date.now());
       get(GRID_URL,setGrid);
-      get(SNOW_API,setApi);
+      if(station){get(SNOW_API,setApi);get(WEATHER_API,setWeather);}
     };
     refresh();
     const timer=setInterval(refresh,15*60*1000);
     return()=>{active=false;clearInterval(timer)};
-  },[]);
-  return summarizeSnow(grid,api,now);
+  },[station]);
+  return {...summarizeSnow(grid,api,now),depth:snowDepthDisplay(grid,api,weather,now),temperature:latestStationTemperature(weather,now),now};
 }
 
 function SnowLinks({page}){
@@ -40,17 +41,17 @@ function SnowLinks({page}){
   </nav>;
 }
 
-function Metric({label,number,detail}){
-  return <div className="snow-metric"><dt>{label}</dt><dd>{cm(number)}</dd><small>{detail}</small></div>;
+function Metric({label,number,detail,notice,kind}){
+  return <div className={'snow-metric'+(kind?' snow-'+kind:'')}><dt>{label}</dt><dd>{cm(number)}</dd><small>{detail}</small>{notice&&<small className="snow-notice">{notice}</small>}</div>;
 }
 
 export function SnowStatus({page='webkamera'}){
-  const s=useSnowData();
-  const obs=s.obs;
+  const s=useSnowData({station:true});
+  const t=s.temperature;
   return <section className="snow-status" aria-label="Snø på Kvamskogen">
-    <h2>Snø på Kvamskogen nå</h2>
+    <div className="snow-status-heading"><h2>Snø på Kvamskogen</h2><span className="snow-temperature">{t?<><strong>{t.temp.toLocaleString('nb-NO',{maximumFractionDigits:1})} °C</strong> · målt {measurementTime(t.measuredAt,s.now)} · 500 moh.</>:<>Temperatur: ingen fersk måling</>}</span></div>
     <dl className="snow-metrics">
-      <Metric label="Snødybde målt" number={obs?.cm} detail={obs? '500 moh. · '+timeLabel(obs.measuredAt):'Ingen fersk måling'}/>
+      <Metric {...s.depth}/>
       <Metric label="Nysnø siste døgn" number={s.lastSnow} detail="seNorge · modelldøgn ved målestasjonen"/>
       <Metric label="Nysnø neste 2 døgn" number={s.nextSnow} detail="seNorge · 2 kommende modelldøgn"/>
       <Metric label="Snø ved Fuglafjellet" number={s.high} detail="seNorge · modell"/>
