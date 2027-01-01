@@ -1,76 +1,71 @@
 {
-  "generated_at": "2026-12-31T00:00:00Z",
+  "generated_at": "2027-01-01T13:44:34+00:00",
   "model": "gpt-5.4-mini",
-  "source": "openai",
-  "summary": "Valgt hovedsak om snø og løypeforhold på nyttårsaften, med vær- og trafikkvinkling som støtte. Ferske egne saker er prioritert, og eiendomsannonser er utelatt.",
-  "rotation_seed": 20261231,
+  "source": "fallback etter API-feil",
+  "summary": "Redaktørfilen er laget fra kilde, dato og viktighetsscore. Legg inn OPENAI_API_KEY for språk- og vinklingsvurdering.",
+  "rotation_seed": 2027001,
   "lead_story": {
-    "id": "loyper-og-nysno-til-nyttaar-2026",
-    "title": "Store deler av løypenettet er kjørt – fine forhold på nyttårsaften!",
-    "url": "",
-    "source": "visitkvamskogen.no",
-    "reason": "Fersk egen sak fra i dag, og den dekker det viktigste leserne trenger nå: føre, snø og aktivitet på Kvamskogen.",
-    "angle": "Vinterføre og nyttårsutfart",
-    "lede": "Det er rundt 35 centimeter snø i de lavere delene av Kvamskogen, og store deler av løypenettet er kjørt.",
-    "priority_score": 5
+    "id": "",
+    "title": "Kan få reglar for reklameskilt",
+    "url": "https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104",
+    "source": "hf.no",
+    "reason": "Kildescore 5 for hf.no; Temaord: veg",
+    "angle": "Her ser me reklame ved fylkesveg 49 på Kvamskogen . Charlotte Svendsen. Kan få reglar for reklameskilt. Sigbjørn Linga Sigbjørn Linga Bladstyrar.",
+    "lede": "",
+    "priority_score": 6
   },
   "featured_stories": [
+    {
+      "id": "",
+      "title": "(+) – Kunne ikkje fått det betre",
+      "url": "https://www.hf.no/sport/kunne-ikkje-fatt-det-betre/402337",
+      "source": "hf.no",
+      "reason": "Kildescore 5 for hf.no",
+      "angle": "Nyttårsaftan var det full aktivitet og vinterleg hjå Eikedalen Skisenter på Kvamskogen, etter ei våt romjul. I Furedalen vert det liv fredag.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "over-to-meter-sno-i-hoyden-nyttaarsdag-2027",
+      "title": "Over to meter snø i høyden på Kvamskogen!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Prioritert etter kilde, dato og lokale temaord.",
+      "angle": "Det nye snøkartet vårt viser store forskjeller mellom snømengdene nede ved veien og oppe på fjellet. Mens målestasjonen på 500 moh. sist målte 33 cm, anslår seNorge over to meter snø i området rundt Fuglafjellet.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "loyper-og-nysno-til-nyttaar-2026",
+      "title": "Store deler av løypenettet er kjørt – fine forhold på nyttårsaften!",
+      "url": "",
+      "source": "visitkvamskogen.no",
+      "reason": "Prioritert etter kilde, dato og lokale temaord.",
+      "angle": "Det ligger nå rundt 35 cm snø i de lavere delene av Kvamskogen og mer i høyden. Store deler av løypenettet er kjørt, og med svak vind, temperaturer rundt null og stort sett oppholdsvær ligger det an til en fin skidag på nyttårsaften.",
+      "lede": "",
+      "priority_score": 5
+    },
     {
       "id": "",
       "title": "Værvarsel for Kvamskogen",
       "url": "https://www.tv2.no/vaer/norge/vestland/kvamskogen/I3U0c3B4YzV1eXIyNSQxMzUzNDk1MTA=?date=2026-12-31&warning=true",
       "source": "tv2.no",
-      "reason": "Ferskt medieklipp i dag med direkte relevans for føre og sikkerhet, inkludert snøskredfare.",
-      "angle": "Vær, føre og trygg ferdsel",
-      "lede": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.",
-      "priority_score": 5
-    },
-    {
-      "id": "",
-      "title": "Kan få reglar for reklameskilt",
-      "url": "https://www.hf.no/nyhende/kan-fa-reglar-for-reklameskilt/402104",
-      "source": "hf.no",
-      "reason": "Dagens ferskeste lokale medieklipp med mulig betydning for vei- og landskapsbildet på Kvamskogen.",
-      "angle": "Regulering langs fylkesveg 49",
-      "lede": "Her ser me reklame ved fylkesveg 49 på Kvamskogen .",
-      "priority_score": 4
-    },
-    {
-      "id": "",
-      "title": "Politiet: – Slagsmål, klage på køyring og helseoppdrag",
-      "url": "https://www.hf.no/nyhende/roleg-julehelg/401786",
-      "source": "hf.no",
-      "reason": "Relevant trafikk- og ordenssak fra romjulen, fortsatt aktuell fordi den gjelder kjøring på Kvamskogen.",
-      "angle": "Trafikk og hendelser i romjula",
-      "lede": "Litt over midnatt natt til 28. desember fekk politiet ein klage på køyring på Kvamskogen .",
-      "priority_score": 3
-    },
-    {
-      "id": "loypeprepareringen-har-startet-2026",
-      "title": "Løypeprepareringen har startet!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Egen sak som kan supplere hovedsaken og styrke løype-/friluftsvinklingen.",
-      "angle": "Løypearbeid og sesongstart",
+      "reason": "Kildescore 5 for tv2.no",
+      "angle": "Posisjon ikke tilgjengelig. Kvamskogen . Snøskredfare. Skogområde, Kvam, Vestland, Norge. Visning: Været nå. 31. desember. Skyet. −5°. Føles som −9°.",
       "lede": "",
-      "priority_score": 3
+      "priority_score": 5
     }
   ],
   "quick_notes": [
     {
       "label": "Redaksjon",
-      "title": "Hold eiendomssaker unna forsiden",
-      "text": "BT-sakene om hyttesalg er utelatt siden de er rene eiendoms- og salgsoppgaver."
+      "title": "Kildekontroll først",
+      "text": "Eksterne saker vises med lenke til originalkilden og bør ikke omskrives som egne fakta uten kontroll."
     },
     {
-      "label": "Redaksjon",
-      "title": "Sterk vintervinkel i dag",
-      "text": "Forsiden bør vinkles mot snø, føre og sikker ferdsel, med trafikk som sekundærvinkel."
-    },
-    {
-      "label": "Redaksjon",
-      "title": "Egen sak løftet",
-      "text": "Den ferske egen saken om kjørte løyper bør brukes som hovedsak fremfor eldre klipp."
+      "label": "Rullering",
+      "title": "Forsiden får daglig variasjon",
+      "text": "Når flere saker har lik score, brukes dagens dato som rotasjon slik at mindre saker ikke alltid havner nederst."
     }
   ]
 }

@@ -55,6 +55,16 @@
 
 ## Siste saker
 
+### (+) – Kunne ikkje fått det betre
+- Kilde: hf.no
+- Feed: Google News RSS
+- Publisert: 2027-01-01T03:00:00+00:00
+- Lenke: https://www.hf.no/sport/kunne-ikkje-fatt-det-betre/402337
+- Bilde: https://image.hf.no/402354.jpg?imageId=402354&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683
+- Kort sammendrag/snippet: Nyttårsaftan var det full aktivitet og vinterleg hjå Eikedalen Skisenter på Kvamskogen, etter ei våt romjul. I Furedalen vert det liv fredag.
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
 ### Kan få reglar for reklameskilt
 - Kilde: hf.no
 - Feed: Google Alerts RSS
