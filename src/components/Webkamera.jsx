@@ -232,24 +232,24 @@ const Webkamera = () => {
         </div>
       </section>}
 
-      <section aria-labelledby="nyttaar-bilder-title" style={{margin:'0 0 48px'}}>
-        <div className="eyebrow winter" style={{marginBottom:6}}><span className="dot"/>Stillbilder · 31. desember 2026</div>
-        <h2 id="nyttaar-bilder-title" style={{margin:'0 0 8px'}}>Vinterbilder fra nyttårsaften</h2>
-        <p className="lede" style={{marginBottom:20}}>Mens vi venter på flere kamerabilder, kan du se hvordan det så ut på Kvamskogen nyttårsaften. Dette er stillbilder, ikke direktekamera.</p>
-        <div style={{display:'flex', flexWrap:'wrap', gap:20, alignItems:'flex-start', maxWidth:960}}>
+      <section aria-labelledby="loypebilder-title" style={{margin:'0 0 48px'}}>
+        <div className="eyebrow winter" style={{marginBottom:6}}><span className="dot"/>Stillbilder · 2. januar 2027</div>
+        <h2 id="loypebilder-title" style={{margin:'0 0 8px'}}>Dagens løypebilder</h2>
+        <p className="lede" style={{marginBottom:20}}>Nypreparerte spor og sol på fjelltoppene på Kvamskogen lørdag 2. januar. Dette er bilder fra skiløypene, ikke direktekamera.</p>
+        <div style={{display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap:20, maxWidth:1080}}>
           {[
-            {src:'/assets/photos/winter/nyttaar-2026-sol-pa-fjellet.jpg', alt:'Sollys på snøkledde fjell over et hvitt vinterlandskap på Kvamskogen', caption:'Sol på fjelltoppene', flex:'1.777 1 320px', width:1536, height:1152},
-            {src:'/assets/photos/winter/nyttaar-2026-skispor.jpg', alt:'Skispor gjennom nysnø med fjell og hytter i bakgrunnen', caption:'Vinterføre og skispor', flex:'1 1 180px', width:1152, height:1536},
+            {src:'/assets/photos/winter/loypebilder-2027-01-02-1.webp', alt:'Nypreparerte klassiske skispor og skøytetrasé med solbelyste, snødekte fjell i bakgrunnen', caption:'Nypreparerte skispor', width:1536, height:1152},
+            {src:'/assets/photos/winter/loypebilder-2027-01-02-2.webp', alt:'Snødekte fjell i morgensol under blå himmel, sett fra skiløypen på Kvamskogen', caption:'Sol på fjelltoppene', width:1536, height:1152},
           ].map(photo => (
-            <figure key={photo.src} style={{margin:0, flex:photo.flex, minWidth:0}}>
+            <figure key={photo.src} style={{margin:0, minWidth:0}}>
               <a href={photo.src} target="_blank" rel="noopener" aria-label={`Se stort bilde: ${photo.caption}`}>
                 <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" style={{display:'block', width:'100%', height:'auto', borderRadius:8}}/>
               </a>
-              <figcaption style={{marginTop:8, fontSize:13, color:'var(--color-fg-muted)'}}>{photo.caption} · 31. desember</figcaption>
+              <figcaption style={{marginTop:8, fontSize:13, color:'var(--color-fg-muted)'}}>{photo.caption} · 2. januar</figcaption>
             </figure>
           ))}
         </div>
-        <p style={{marginTop:16, fontSize:14}}><Link to="/aktuelt/sak/loyper-og-nysno-til-nyttaar-2026" className="btn-ghost" style={{padding:0, fontWeight:600}}>Les dagens føremelding →</Link></p>
+        <p style={{marginTop:16, fontSize:14}}><Link to="/skiloyper" className="btn-ghost" style={{padding:0, fontWeight:600}}>Se oppdatert løypekart →</Link></p>
       </section>
 
       {CAMERAS.map((g, gi) => (
