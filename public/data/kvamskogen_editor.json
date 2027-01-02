@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T21:22:14+00:00",
+  "generated_at": "2027-01-02T12:20:03+00:00",
   "model": "gpt-5.4-mini",
   "source": "fallback etter API-feil",
   "summary": "Redaktørfilen er laget fra kilde, dato og viktighetsscore. Legg inn OPENAI_API_KEY for språk- og vinklingsvurdering.",
-  "rotation_seed": 2027001,
+  "rotation_seed": 2027002,
   "lead_story": {
     "id": "",
     "title": "Kan få eigne reglar for reklameskilt",
@@ -15,16 +15,6 @@
     "priority_score": 6
   },
   "featured_stories": [
-    {
-      "id": "",
-      "title": "(+) – Kunne ikkje fått det betre",
-      "url": "https://www.hf.no/sport/kunne-ikkje-fatt-det-betre/402337",
-      "source": "hf.no",
-      "reason": "Kildescore 5 for hf.no",
-      "angle": "Nyttårsaftan var det full aktivitet og vinterleg hjå Eikedalen Skisenter på Kvamskogen, etter ei våt romjul. I Furedalen vert det liv fredag.",
-      "lede": "",
-      "priority_score": 5
-    },
     {
       "id": "over-to-meter-sno-i-hoyden-nyttaarsdag-2027",
       "title": "Over to meter snø i høyden på Kvamskogen!",
@@ -46,12 +36,22 @@
       "priority_score": 5
     },
     {
-      "id": "sno-i-romjulen-2026",
-      "title": "Nå ser det enda mer lovende ut for snø til nyttår!",
-      "url": "",
-      "source": "visitkvamskogen.no",
-      "reason": "Prioritert etter kilde, dato og lokale temaord.",
-      "angle": "Nå antyder snøprognosen rundt en halv meter snø på Kvamskogen ved nyttår. Høyere opp i fjellet kan det bli enda mer. Etter snøfallet kan nyttårsaften by på minusgrader og oppholdsvær.",
+      "id": "",
+      "title": "(+) – Kunne ikkje fått det betre",
+      "url": "https://www.hf.no/sport/kunne-ikkje-fatt-det-betre/402337",
+      "source": "hf.no",
+      "reason": "Kildescore 5 for hf.no",
+      "angle": "Nyttårsaftan var det full aktivitet og vinterleg hjå Eikedalen Skisenter på Kvamskogen, etter ei våt romjul. I Furedalen vert det liv fredag.",
+      "lede": "",
+      "priority_score": 5
+    },
+    {
+      "id": "",
+      "title": "Værvarsel for Kvamskogen",
+      "url": "https://www.tv2.no/vaer/norge/hordaland/kvamskogen/I3U0c3B4Y2VqcHBmdCQzMjM0Nzk=?date=2027-01-01&warning=true",
+      "source": "tv2.no",
+      "reason": "Kildescore 5 for tv2.no",
+      "angle": "Lukk meny. Posisjon ikke tilgjengelig. Kvamskogen . Skogområde, Kvam, Hordaland, Norge. Visning: Været nå. 1. januar. Snø. −4°. Føles som −8°. 1 (2) ...",
       "lede": "",
       "priority_score": 5
     }

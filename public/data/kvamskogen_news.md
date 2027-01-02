@@ -55,6 +55,16 @@
 
 ## Siste saker
 
+### Byrkjefjell - webkamera, snødybde, vær og topptur
+- Kilde: visitkvamskogen.no
+- Feed: Google Alerts RSS
+- Publisert: 2027-01-01T12:51:07+00:00
+- Lenke: https://visitkvamskogen.no/byrkjefjell
+- Bilde: https://visitkvamskogen.no/assets/photos/winter/nyttaarsdag-2027-byrkjefjell-sol.jpg
+- Kort sammendrag/snippet: Topptur på Kvamskogen · 1 047 moh. Byrkjefjell. Byrkjefjellet er et klassisk turmål på Kvamskogen , både på ski og til fots. Se siste bilde fra ...
+- Viktighetsscore: 3
+- Hvorfor saken ble vurdert som viktig: Kildescore 3 for visitkvamskogen.no
+
 ### (+) – Kunne ikkje fått det betre
 - Kilde: hf.no
 - Feed: Google News RSS
@@ -64,6 +74,16 @@
 - Kort sammendrag/snippet: Nyttårsaftan var det full aktivitet og vinterleg hjå Eikedalen Skisenter på Kvamskogen, etter ei våt romjul. I Furedalen vert det liv fredag.
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
+
+### Værvarsel for Kvamskogen
+- Kilde: tv2.no
+- Feed: Google Alerts RSS
+- Publisert: 2027-01-01T00:50:37+00:00
+- Lenke: https://www.tv2.no/vaer/norge/hordaland/kvamskogen/I3U0c3B4Y2VqcHBmdCQzMjM0Nzk=?date=2027-01-01&warning=true
+- Bilde: https://aws15.tv2.no/weather/68/icons/weather-symbol/tv2/cloudy-light.svg
+- Kort sammendrag/snippet: Lukk meny. Posisjon ikke tilgjengelig. Kvamskogen . Skogområde, Kvam, Hordaland, Norge. Visning: Været nå. 1. januar. Snø. −4°. Føles som −8°. 1 (2) ...
+- Viktighetsscore: 5
+- Hvorfor saken ble vurdert som viktig: Kildescore 5 for tv2.no
 
 ### Kan få eigne reglar for reklameskilt
 - Kilde: hf.no
@@ -104,16 +124,6 @@
 - Kort sammendrag/snippet: Miljødirektoratet har trekt varselet om pålegg om ytterlegare opprydding ved det tidlegare skyte- og ...
 - Viktighetsscore: 5
 - Hvorfor saken ble vurdert som viktig: Kildescore 5 for hf.no
-
-### Kvamskogen 593 har skiftet eiere. Her er prisen.
-- Kilde: bt.no
-- Feed: Google News RSS
-- Publisert: 2026-12-21T08:00:00+00:00
-- Lenke: https://www.bt.no/husoghjem/hyttesalg/i/qOREe1/kvamskogen-593-har-skiftet-eiere-her-er-prisen
-- Bilde: https://cdn.bt.no/bt/BT-share.jpeg
-- Kort sammendrag/snippet: Kvamskogen 593 har skiftet eiere. Her er prisen. Bergens Tidende
-- Viktighetsscore: 5
-- Hvorfor saken ble vurdert som viktig: Kildescore 5 for bt.no
 
 ### Kvamskogen 675 har fått ny eier. Dette kostet fritidseiendommen.
 - Kilde: bt.no
