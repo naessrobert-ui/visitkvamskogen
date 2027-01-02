@@ -238,6 +238,7 @@ const Webkamera = () => {
         <p className="lede" style={{marginBottom:20}}>Nypreparerte spor og sol på fjelltoppene på Kvamskogen lørdag 2. januar. Dette er bilder fra skiløypene, ikke direktekamera.</p>
         <div style={{display:'grid', gridTemplateColumns:'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap:20, maxWidth:1080}}>
           {[
+            {src:'/assets/photos/winter/loypebilder-2027-01-02-3.webp', alt:'Skiløper på en snødekt skogsløype med lav vintersol mellom snøtunge trær', caption:'På ski i vintersola', width:1536, height:1152},
             {src:'/assets/photos/winter/loypebilder-2027-01-02-1.webp', alt:'Nypreparerte klassiske skispor og skøytetrasé med solbelyste, snødekte fjell i bakgrunnen', caption:'Nypreparerte skispor', width:1536, height:1152},
             {src:'/assets/photos/winter/loypebilder-2027-01-02-2.webp', alt:'Snødekte fjell i morgensol under blå himmel, sett fra skiløypen på Kvamskogen', caption:'Sol på fjelltoppene', width:1536, height:1152},
           ].map(photo => (
